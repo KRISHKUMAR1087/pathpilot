@@ -3,14 +3,14 @@ import json
 import requests
 
 GEMINI_API_KEY = "AQ.Ab8RN6LSVVC35dx00EEmWkKYpCQUyKQZbhWZ05GwMgOBFZtfxg"
-GEMINI_URL = "https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent?key=" + GEMINI_API_KEY
+GEMINI_URL = "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent?key=" + GEMINI_API_KEY
 
 def get_effective_url() -> str:
     # Fallback to GEMINI_API_KEY environment variable if the hardcoded value is the default placeholder.
     api_key = GEMINI_API_KEY
     if api_key == "YOUR_GEMINI_API_KEY_HERE" or not api_key:
         api_key = os.environ.get("GEMINI_API_KEY", "")
-    return "https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent?key=" + api_key
+    return "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent?key=" + api_key
 
 def analyze_career(student_data: dict) -> dict:
     prompt = f"""You are an expert career counselor for engineering students in India.
@@ -60,7 +60,7 @@ STRICT RULES:
         ],
         "generationConfig": {
             "temperature": 0.7,
-            "maxOutputTokens": 2048
+            "maxOutputTokens": 8192
         }
     }
     
@@ -133,7 +133,7 @@ STRICT RULES: exactly 3 careers, 5 roadmap steps each, 4 courses, 3-5 skill_gaps
         ],
         "generationConfig": {
             "temperature": 0.7,
-            "maxOutputTokens": 2048
+            "maxOutputTokens": 8192
         }
     }
     
