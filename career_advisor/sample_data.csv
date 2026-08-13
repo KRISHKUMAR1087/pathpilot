@@ -1,0 +1,1001 @@
+Student_ID,Name,Age,GPA,Degree,Year,Programming_Score,Problem_Solving_Score,Communication_Score,Creativity_Score,Leadership_Score,Analytical_Score,Technical_Score,Primary_Interest,Preferred_Work,Strongest_Skill,Certifications,Projects_Completed,Internship_Months,Preferred_Work_Mode,Career_Goal,Recommended_Career,Recommendation_Reason
+S0001,Aarav,18,6.83,B.Sc CS,4,45,43,59,48,82,51,47,Data Science,Data Analysis,Machine Learning,Python,3,9,Hybrid,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0002,Ananya,20,9.22,B.Sc CS,3,70,56,62,49,48,73,72,Software Development,Building Applications,Programming,Web Development,0,8,Hybrid,Software Developer,Software Developer,Strong programming and problem-solving profile
+S0003,Ananya,21,7.06,B.Tech CE,2,75,88,57,48,77,76,84,Technology,User Research,UX Research,Design,2,11,On-site,UI/UX Designer,UI/UX Designer,Strong creativity and communication profile
+S0004,Kavya,23,7.23,B.Tech IT,2,75,98,91,55,45,94,100,Data Science,Research,Machine Learning,Data Science,0,3,On-site,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0005,Ved,20,8.84,BCA,4,71,55,99,77,44,54,51,Technology,User Research,UX Research,UI/UX,4,7,Remote,UI/UX Designer,UI/UX Designer,Strong creativity and communication profile
+S0006,Sanya,22,6.96,B.Sc CS,2,54,68,55,90,78,53,55,Software Development,Building Applications,DSA,DSA,2,6,Remote,Software Developer,Software Developer,Strong programming and problem-solving profile
+S0007,Tanvi,22,6.76,B.Tech CE,2,43,61,100,51,82,62,36,Business,Leadership,Project Management,Product Management,0,5,Hybrid,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0008,Arjun,23,7.81,B.Sc CS,2,51,61,81,45,40,72,71,Research,Research,Machine Learning,AI,6,11,On-site,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0009,Kavya,18,7.28,B.Sc CS,4,100,87,87,81,58,98,100,AI/ML,Model Building,Python,Machine Learning,5,10,Remote,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0010,Ved,19,8.75,B.Sc CS,4,48,61,66,44,67,56,59,Research,Model Building,Mathematics,Deep Learning,1,1,Remote,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0011,Ananya,19,6.73,B.Sc CS,3,76,75,85,95,81,61,58,Business,Communication,Data Analysis,Excel,3,3,Remote,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0012,Shreya,21,6.81,BCA,2,68,77,93,74,96,68,70,Business,Leadership,Communication,Project Management,2,12,Hybrid,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0013,Yash,23,8.06,B.Tech CE,2,89,83,90,71,44,66,83,Cloud Computing,Deployment,Linux,AWS,4,1,Remote,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0014,Zoya,18,7.59,B.Sc CS,4,69,94,60,65,42,100,97,AI/ML,Research,Statistics,Machine Learning,5,5,Remote,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0015,Zoya,22,9.79,B.Tech IT,4,60,88,86,59,64,68,64,Cloud Computing,Deployment,Linux,Azure,0,3,Hybrid,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0016,Ved,20,9.54,B.Tech IT,2,65,81,79,85,54,62,78,Technology,Infrastructure,Cloud Computing,Cloud Computing,4,2,Hybrid,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0017,Krish,24,6.19,BCA,3,78,100,66,53,78,91,97,Cloud Computing,Infrastructure,Networking,AWS,5,4,Remote,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0018,Yash,22,6.56,B.Tech CSE,2,89,92,50,47,52,98,74,Management,Leadership,Communication,Project Management,1,10,Remote,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0019,Aarav,19,8.8,B.Tech CE,3,84,91,71,79,82,66,74,Data Science,Research,Statistics,Machine Learning,0,6,Remote,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0020,Ishaan,21,7.25,B.Tech IT,3,53,85,79,62,62,73,58,Management,Leadership,Problem Solving,Product Management,0,4,Remote,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0021,Tanvi,18,7.46,B.Sc CS,2,35,65,72,62,81,60,63,Technology,Infrastructure,DevOps,AWS,4,12,On-site,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0022,Rahul,20,7.53,B.Tech CE,4,86,55,87,61,74,79,69,AI/ML,Model Building,Mathematics,AI,3,10,On-site,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0023,Yash,22,8.49,BCA,3,100,86,70,75,88,83,97,Technology,Security Testing,Problem Solving,Ethical Hacking,1,10,Remote,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0024,Aarav,18,6.93,BCA,4,80,71,93,55,78,74,84,Cloud Computing,Deployment,DevOps,Cloud Computing,4,3,On-site,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0025,Tanvi,21,6.19,B.Tech CSE,2,83,75,62,81,79,75,67,Data Science,Business Analysis,Excel,Data Analysis,4,8,On-site,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0026,Kavya,24,8.42,B.Sc CS,3,87,71,89,80,45,84,88,Design,User Research,Figma,UI/UX,5,4,Remote,UI/UX Designer,UI/UX Designer,Strong creativity and communication profile
+S0027,Ishaan,18,7.58,B.Tech CE,4,68,86,79,45,43,58,76,Technology,Deployment,Cloud Computing,AWS,6,6,Hybrid,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0028,Zoya,19,7.86,B.Tech CE,3,98,94,45,62,54,93,100,Technology,Coding,Web Development,Web Development,5,10,Hybrid,Software Developer,Software Developer,Strong programming and problem-solving profile
+S0029,Arjun,24,7.75,B.Tech IT,3,64,93,79,41,60,91,66,Technology,Threat Analysis,Linux,Networking,2,5,Hybrid,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0030,Aditya,24,9.64,B.Tech IT,2,69,90,50,70,36,82,69,Cloud Computing,Infrastructure,Cloud Computing,Cloud Computing,1,3,Remote,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0031,Ananya,24,9.11,B.Tech CE,2,76,100,72,69,86,83,95,Business,Leadership,Project Management,Project Management,5,3,Remote,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0032,Nikhil,18,7.92,B.Tech CE,2,62,63,88,78,86,55,49,Research,Research,Python,Deep Learning,2,10,Hybrid,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0033,Krish,20,9.24,B.Tech IT,3,65,91,78,81,52,93,99,Technology,Security Testing,Problem Solving,Ethical Hacking,4,10,Hybrid,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0034,Krish,22,8.66,B.Tech CE,4,59,58,75,60,66,40,53,Design,Designing Interfaces,UI Design,UI/UX,5,6,Hybrid,UI/UX Designer,UI/UX Designer,Strong creativity and communication profile
+S0035,Riya,23,6.92,B.Sc CS,3,100,94,90,71,63,100,83,Research,Research,Mathematics,AI,4,5,Hybrid,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0036,Ishaan,19,8.81,B.Tech CE,4,63,62,72,47,87,56,67,Management,Product Planning,Leadership,Project Management,1,5,Remote,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0037,Shreya,18,9.32,B.Sc CS,3,61,49,62,42,38,50,55,Technology,Deployment,DevOps,Azure,1,0,Hybrid,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0038,Meera,18,9.78,B.Tech IT,4,38,63,83,44,78,60,40,Management,Product Planning,Project Management,Project Management,3,4,On-site,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0039,Aditya,19,6.91,B.Sc CS,2,82,77,56,79,82,70,62,Business,Business Analysis,Excel,Excel,5,9,Hybrid,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0040,Kavya,20,8.99,B.Sc CS,4,43,56,90,58,79,62,67,Cloud Computing,Deployment,Cloud Computing,Cloud Computing,1,10,Remote,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0041,Sanya,23,7.16,BCA,3,40,46,55,90,54,61,69,Technology,Deployment,Cloud Computing,Cloud Computing,0,6,On-site,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0042,Yash,18,8.9,B.Tech CSE,3,81,68,59,69,78,97,69,Technology,User Research,UX Research,Design,3,10,Hybrid,UI/UX Designer,UI/UX Designer,Strong creativity and communication profile
+S0043,Meera,23,9.59,B.Sc CS,2,79,85,66,60,77,76,81,AI/ML,Data Analysis,Data Analysis,Data Science,2,1,Hybrid,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0044,Sanya,24,6.2,B.Tech CE,4,100,98,71,43,47,91,100,Software Development,Building Applications,Web Development,Programming,3,1,Remote,Software Developer,Software Developer,Strong programming and problem-solving profile
+S0045,Ananya,23,9.16,BCA,4,90,84,80,40,70,97,92,Research,Research,Mathematics,Deep Learning,3,3,Hybrid,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0046,Neha,24,7.93,B.Tech IT,3,63,92,83,72,82,96,68,Technology,Threat Analysis,Linux,Networking,4,7,Hybrid,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0047,Kavya,24,8.95,B.Tech IT,3,96,77,85,74,90,74,80,Technology,User Research,Figma,Design,6,10,Remote,UI/UX Designer,UI/UX Designer,Strong creativity and communication profile
+S0048,Aarav,23,6.55,B.Tech CSE,2,37,60,95,61,96,38,60,Management,Leadership,Problem Solving,Agile,5,6,On-site,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0049,Aditya,19,8.4,B.Tech CE,2,82,77,65,80,80,95,87,Data Science,Research,Python,Machine Learning,5,1,Hybrid,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0050,Rahul,19,6.93,BCA,4,90,100,46,42,55,100,86,Cybersecurity,Security Testing,Linux,Cybersecurity,4,6,On-site,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0051,Meera,23,8.08,B.Tech IT,3,82,68,74,80,51,83,89,Research,Research,Mathematics,AI,2,7,Hybrid,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0052,Riya,20,6.03,B.Tech IT,4,90,57,60,64,71,73,87,Research,Research,Machine Learning,AI,6,5,Remote,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0053,Aanya,20,9.0,B.Tech IT,4,97,90,93,86,84,99,92,Research,Model Building,Python,Deep Learning,2,11,Hybrid,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0054,Meera,23,9.31,B.Tech IT,3,47,76,79,63,68,73,66,Cybersecurity,Security Testing,Linux,Ethical Hacking,5,10,Hybrid,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0055,Krish,22,7.45,B.Tech CE,2,57,35,76,89,42,52,58,Design,User Research,UI Design,Design,4,5,On-site,UI/UX Designer,UI/UX Designer,Strong creativity and communication profile
+S0056,Aanya,20,9.78,B.Tech IT,2,78,91,74,84,54,100,100,AI/ML,Model Building,Mathematics,Deep Learning,2,10,On-site,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0057,Aanya,23,7.41,BCA,3,73,100,82,81,41,100,98,Business,Communication,Communication,Data Analysis,2,8,On-site,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0058,Ishaan,23,8.43,B.Tech IT,2,55,41,72,53,89,62,62,Technology,Designing Interfaces,UX Research,Design,1,1,On-site,UI/UX Designer,UI/UX Designer,Strong creativity and communication profile
+S0059,Ved,20,9.03,B.Tech IT,4,86,93,59,61,84,81,74,AI/ML,Model Building,Python,Deep Learning,6,12,Remote,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0060,Shreya,21,8.96,B.Sc CS,4,39,39,54,54,82,47,64,Design,User Research,UX Research,Design,0,11,On-site,UI/UX Designer,UI/UX Designer,Strong creativity and communication profile
+S0061,Aditya,18,7.22,B.Tech CSE,2,57,72,75,94,60,75,77,Cloud Computing,Deployment,Networking,Azure,4,8,Hybrid,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0062,Rahul,20,9.14,BCA,3,86,73,100,84,53,92,75,Business,Leadership,Project Management,Project Management,5,4,Hybrid,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0063,Ved,18,8.23,B.Sc CS,4,100,85,50,93,40,85,100,Technology,Security Testing,Problem Solving,Networking,6,10,Hybrid,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0064,Ananya,20,9.21,B.Tech CE,2,79,71,51,76,67,57,65,Technology,Coding,Web Development,Programming,6,9,On-site,Software Developer,Software Developer,Strong programming and problem-solving profile
+S0065,Diya,24,6.54,BCA,2,92,78,56,57,79,95,92,Software Development,Coding,Programming,Programming,4,3,Hybrid,Software Developer,Software Developer,Strong programming and problem-solving profile
+S0066,Zoya,18,8.56,B.Tech CE,3,77,71,75,59,81,77,64,Data Science,Communication,Excel,Excel,2,3,On-site,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0067,Aanya,19,7.5,B.Sc CS,2,76,64,63,83,78,86,98,Data Science,Data Analysis,Data Analysis,Python,6,2,Hybrid,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0068,Kavya,22,8.12,B.Tech CE,2,54,63,76,87,62,58,69,Technology,Infrastructure,DevOps,AWS,3,1,Hybrid,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0069,Zoya,21,9.16,B.Tech CE,2,88,95,95,66,53,77,91,Data Science,Business Analysis,Data Analysis,Excel,4,6,On-site,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0070,Ananya,22,7.94,B.Tech CE,3,71,93,66,54,56,88,78,Data Science,Data Analysis,Python,Python,2,3,Remote,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0071,Zoya,20,9.28,B.Tech CE,2,72,90,94,80,66,100,100,Technology,Security Testing,Problem Solving,Networking,5,4,Hybrid,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0072,Aditya,22,8.26,BCA,3,91,63,64,69,63,56,61,Software Development,Building Applications,Problem Solving,Web Development,4,7,On-site,Software Developer,Software Developer,Strong programming and problem-solving profile
+S0073,Sanya,22,7.99,B.Tech CSE,3,58,44,66,85,40,64,49,Technology,Threat Analysis,Problem Solving,Networking,6,5,On-site,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0074,Zoya,24,6.57,B.Tech IT,4,97,81,66,46,70,94,100,Software Development,Building Applications,DSA,Programming,5,10,Hybrid,Software Developer,Software Developer,Strong programming and problem-solving profile
+S0075,Tanvi,18,8.45,BCA,4,70,92,80,64,76,100,96,Technology,Security Testing,Cybersecurity,Networking,1,3,Hybrid,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0076,Aanya,23,7.28,B.Sc CS,2,53,59,67,44,66,72,48,Management,Product Planning,Leadership,Product Management,6,11,On-site,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0077,Kavya,22,6.91,BCA,2,57,80,68,83,81,80,100,Technology,Threat Analysis,Problem Solving,Networking,6,6,On-site,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0078,Ved,18,8.7,B.Sc CS,2,49,75,95,48,90,66,43,Data Science,Business Analysis,Data Analysis,Excel,3,8,Remote,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0079,Kavya,21,9.78,B.Tech CE,2,46,71,86,62,36,62,38,Business,Communication,Communication,Data Analysis,5,5,Remote,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0080,Aditya,18,6.97,B.Tech CSE,4,47,75,75,84,88,44,74,Technology,Security Testing,Cybersecurity,Cybersecurity,2,1,Remote,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0081,Kavya,23,6.55,BCA,2,97,58,52,93,66,91,71,Research,Model Building,Mathematics,Machine Learning,5,10,Remote,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0082,Aanya,23,7.47,B.Tech CE,3,64,51,89,100,67,54,35,Design,User Research,UI Design,Figma,1,11,On-site,UI/UX Designer,UI/UX Designer,Strong creativity and communication profile
+S0083,Diya,24,6.51,BCA,2,85,83,47,62,69,95,90,AI/ML,Data Analysis,Python,Python,0,5,Hybrid,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0084,Neha,20,6.47,B.Tech CE,3,91,87,52,88,76,83,82,Data Science,Communication,Excel,Excel,1,7,On-site,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0085,Meera,20,6.39,B.Tech CE,4,83,74,57,86,76,58,80,Management,Leadership,Project Management,Agile,5,6,Remote,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0086,Aditya,23,8.42,B.Tech CE,4,77,58,100,95,66,74,79,Business,Product Planning,Leadership,Agile,5,12,Hybrid,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0087,Arjun,23,7.71,B.Tech CE,3,53,50,94,81,58,52,76,Technology,Coding,Problem Solving,Programming,2,6,Hybrid,Software Developer,Software Developer,Strong programming and problem-solving profile
+S0088,Krish,24,6.99,BCA,2,49,51,92,51,66,64,82,Technology,Deployment,Linux,AWS,1,1,Hybrid,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0089,Meera,20,9.24,B.Tech CSE,3,100,90,88,94,55,100,100,Cybersecurity,Security Testing,Linux,Cybersecurity,1,12,Hybrid,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0090,Meera,21,9.8,BCA,4,99,77,68,69,86,73,67,Technology,Building Applications,Programming,DSA,2,10,Remote,Software Developer,Software Developer,Strong programming and problem-solving profile
+S0091,Aanya,24,6.47,B.Tech CSE,3,89,83,64,93,91,79,70,Business,Product Planning,Problem Solving,Agile,1,5,On-site,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0092,Aditya,22,8.44,B.Sc CS,4,48,54,85,75,52,42,68,Cloud Computing,Infrastructure,Networking,Cloud Computing,0,0,Remote,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0093,Shreya,23,8.07,B.Tech CE,3,100,94,86,53,84,92,100,Software Development,Building Applications,DSA,Web Development,0,11,Remote,Software Developer,Software Developer,Strong programming and problem-solving profile
+S0094,Riya,19,8.89,B.Sc CS,4,81,83,74,53,56,90,77,Cybersecurity,Threat Analysis,Linux,Networking,0,4,Hybrid,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0095,Yash,23,7.19,B.Tech CSE,3,50,40,63,64,90,68,75,Research,Research,Deep Learning,Deep Learning,0,1,Hybrid,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0096,Shreya,20,8.04,B.Tech IT,3,55,78,82,43,52,57,76,Business,Leadership,Problem Solving,Project Management,2,0,Hybrid,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0097,Krish,24,9.76,B.Sc CS,2,100,84,68,75,53,71,100,Software Development,Coding,Web Development,Web Development,6,5,On-site,Software Developer,Software Developer,Strong programming and problem-solving profile
+S0098,Neha,24,7.8,BCA,2,48,58,84,70,67,43,41,Design,User Research,Creativity,UI/UX,3,9,On-site,UI/UX Designer,UI/UX Designer,Strong creativity and communication profile
+S0099,Nikhil,20,8.56,BCA,4,85,88,77,74,66,92,98,Technology,Infrastructure,DevOps,Azure,5,12,On-site,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0100,Aanya,22,9.6,B.Tech IT,2,67,38,78,80,81,70,65,AI/ML,Research,Deep Learning,Deep Learning,1,6,On-site,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0101,Ved,20,9.79,BCA,4,92,80,84,70,90,99,67,Research,Research,Machine Learning,Deep Learning,4,5,On-site,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0102,Meera,23,6.79,BCA,3,86,92,84,60,50,84,92,Technology,User Research,Creativity,Figma,0,9,On-site,UI/UX Designer,UI/UX Designer,Strong creativity and communication profile
+S0103,Sanya,23,6.97,BCA,2,74,95,100,91,44,76,57,Business,Communication,Problem Solving,Business Analysis,0,9,On-site,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0104,Shreya,18,8.59,B.Tech CSE,2,51,66,78,54,75,66,58,AI/ML,Research,Mathematics,Deep Learning,5,3,Hybrid,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0105,Diya,21,9.35,B.Tech CSE,2,48,77,99,58,76,69,62,Technology,User Research,UX Research,Design,6,4,Remote,UI/UX Designer,UI/UX Designer,Strong creativity and communication profile
+S0106,Sanya,20,6.73,B.Tech IT,3,94,75,51,61,53,66,95,Software Development,Building Applications,DSA,Programming,1,0,On-site,Software Developer,Software Developer,Strong programming and problem-solving profile
+S0107,Neha,18,7.52,B.Tech IT,2,81,69,100,63,46,70,73,Design,User Research,Creativity,UI/UX,0,4,Hybrid,UI/UX Designer,UI/UX Designer,Strong creativity and communication profile
+S0108,Kavya,18,8.54,BCA,3,81,88,66,59,72,99,68,AI/ML,Research,Deep Learning,AI,0,10,Hybrid,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0109,Shreya,24,8.04,B.Tech CSE,2,80,76,66,81,44,86,92,Design,User Research,Creativity,UI/UX,4,1,Remote,UI/UX Designer,UI/UX Designer,Strong creativity and communication profile
+S0110,Yash,21,6.35,B.Sc CS,3,100,70,55,60,89,100,100,AI/ML,Research,Machine Learning,AI,3,7,On-site,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0111,Aditya,18,7.61,B.Tech IT,4,96,94,64,86,36,80,95,Software Development,Coding,Web Development,DSA,2,6,Remote,Software Developer,Software Developer,Strong programming and problem-solving profile
+S0112,Ved,19,8.48,B.Tech CE,2,94,88,69,68,90,100,100,Cybersecurity,Threat Analysis,Linux,Ethical Hacking,1,0,Remote,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0113,Arjun,20,6.72,B.Tech IT,2,90,82,79,64,87,69,86,Technology,Infrastructure,Linux,AWS,0,1,On-site,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0114,Arjun,22,9.78,B.Tech CSE,4,71,73,92,42,60,75,77,Technology,Building Applications,Problem Solving,Web Development,1,10,On-site,Software Developer,Software Developer,Strong programming and problem-solving profile
+S0115,Ved,21,6.18,B.Tech CE,4,87,64,48,75,72,100,78,Research,Research,Mathematics,Deep Learning,1,4,Hybrid,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0116,Rahul,21,8.12,B.Tech CSE,3,91,76,59,59,89,100,85,Cybersecurity,Threat Analysis,Linux,Networking,5,1,Hybrid,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0117,Yash,23,8.55,B.Tech CSE,3,66,58,65,49,52,50,37,Design,User Research,Creativity,UI/UX,1,3,On-site,UI/UX Designer,UI/UX Designer,Strong creativity and communication profile
+S0118,Riya,21,8.03,B.Tech CE,3,72,91,83,85,48,88,85,AI/ML,Research,Machine Learning,Data Science,0,12,On-site,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0119,Ved,22,8.2,BCA,3,60,70,70,66,44,71,64,Business,Product Planning,Problem Solving,Product Management,3,9,Remote,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0120,Diya,19,8.74,BCA,2,83,83,100,92,78,98,96,Business,Product Planning,Communication,Agile,0,12,Remote,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0121,Zoya,23,8.53,B.Sc CS,3,49,45,100,49,35,59,70,Data Science,Business Analysis,Communication,Data Analysis,4,6,Remote,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0122,Tanvi,19,6.92,B.Sc CS,4,84,86,63,41,67,92,96,Technology,Building Applications,DSA,Web Development,0,5,Hybrid,Software Developer,Software Developer,Strong programming and problem-solving profile
+S0123,Aditya,21,7.44,B.Sc CS,3,78,93,74,59,93,95,71,Business,Product Planning,Leadership,Product Management,3,6,On-site,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0124,Aditya,23,9.52,B.Sc CS,4,69,94,83,51,49,75,96,Design,Designing Interfaces,Creativity,UI/UX,1,9,Remote,UI/UX Designer,UI/UX Designer,Strong creativity and communication profile
+S0125,Riya,24,8.81,B.Tech IT,4,50,49,94,55,71,78,58,Data Science,Business Analysis,Communication,Excel,1,1,Hybrid,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0126,Rahul,19,8.58,BCA,2,48,81,75,90,63,78,64,Data Science,Business Analysis,Communication,Business Analysis,2,2,Hybrid,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0127,Ananya,19,6.33,BCA,3,71,75,51,45,35,96,85,Technology,Security Testing,Networking,Cybersecurity,2,8,Remote,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0128,Diya,23,7.45,B.Tech CSE,3,51,63,84,78,84,59,69,Technology,User Research,Figma,UI/UX,0,2,Hybrid,UI/UX Designer,UI/UX Designer,Strong creativity and communication profile
+S0129,Zoya,22,6.74,B.Tech IT,2,72,83,95,44,58,67,86,Technology,Infrastructure,DevOps,Azure,6,9,Hybrid,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0130,Shreya,20,6.68,BCA,3,76,71,94,92,43,70,78,Technology,User Research,UX Research,Figma,3,4,Hybrid,UI/UX Designer,UI/UX Designer,Strong creativity and communication profile
+S0131,Sanya,24,7.11,B.Tech IT,3,70,43,90,86,46,61,38,Technology,Designing Interfaces,Creativity,UI/UX,2,10,Remote,UI/UX Designer,UI/UX Designer,Strong creativity and communication profile
+S0132,Nikhil,23,9.4,B.Sc CS,4,55,73,96,70,72,80,86,Business,Business Analysis,Data Analysis,Data Analysis,5,5,Remote,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0133,Kavya,22,8.84,B.Sc CS,4,93,100,93,61,85,82,81,Software Development,Building Applications,DSA,Web Development,3,12,On-site,Software Developer,Software Developer,Strong programming and problem-solving profile
+S0134,Meera,20,7.73,B.Tech CSE,4,50,74,51,58,61,94,63,Technology,Threat Analysis,Problem Solving,Cybersecurity,3,11,On-site,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0135,Diya,23,6.93,B.Tech CSE,4,51,65,62,91,90,56,51,Business,Leadership,Project Management,Project Management,1,12,Hybrid,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0136,Riya,18,8.68,B.Tech CSE,3,65,67,46,87,74,83,65,Cybersecurity,Security Testing,Linux,Networking,2,3,Hybrid,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0137,Nikhil,24,7.74,B.Tech CSE,4,74,72,85,60,73,75,77,AI/ML,Data Analysis,Statistics,Data Science,0,3,Hybrid,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0138,Diya,21,8.41,B.Tech CSE,4,61,74,54,72,59,71,60,Data Science,Research,Data Analysis,Python,1,5,Hybrid,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0139,Shreya,21,8.7,BCA,3,64,79,53,52,87,67,95,Software Development,Coding,Programming,DSA,2,0,Hybrid,Software Developer,Software Developer,Strong programming and problem-solving profile
+S0140,Yash,18,7.02,B.Sc CS,3,92,69,94,69,71,100,100,AI/ML,Research,Machine Learning,Deep Learning,0,11,On-site,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0141,Ishaan,24,8.8,B.Tech CE,4,60,63,61,62,90,84,62,Research,Model Building,Machine Learning,Machine Learning,6,3,Remote,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0142,Krish,24,7.95,B.Tech IT,2,78,83,93,59,55,89,82,Technology,Designing Interfaces,Creativity,Design,1,11,Remote,UI/UX Designer,UI/UX Designer,Strong creativity and communication profile
+S0143,Krish,23,7.57,BCA,2,68,65,60,88,88,70,78,AI/ML,Research,Deep Learning,AI,2,7,Hybrid,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0144,Nikhil,24,6.24,B.Sc CS,3,64,94,100,100,81,72,96,Design,User Research,UX Research,Figma,2,5,Hybrid,UI/UX Designer,UI/UX Designer,Strong creativity and communication profile
+S0145,Aanya,18,8.38,BCA,2,98,69,86,100,66,93,86,Design,Designing Interfaces,Figma,Figma,0,6,Remote,UI/UX Designer,UI/UX Designer,Strong creativity and communication profile
+S0146,Diya,18,7.51,B.Tech CE,4,87,86,62,45,76,100,93,Cybersecurity,Threat Analysis,Networking,Ethical Hacking,0,0,Remote,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0147,Rahul,23,6.5,B.Tech IT,2,39,58,69,73,83,51,34,Management,Product Planning,Communication,Product Management,2,5,Hybrid,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0148,Sanya,20,8.75,B.Tech CSE,3,59,89,88,49,39,80,68,Technology,Security Testing,Networking,Cybersecurity,1,12,Remote,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0149,Zoya,23,8.31,B.Tech IT,4,76,76,100,48,50,71,57,Data Science,Business Analysis,Data Analysis,Data Analysis,3,4,On-site,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0150,Neha,19,7.47,B.Sc CS,3,86,62,52,55,66,68,59,Technology,Coding,Web Development,DSA,0,9,Remote,Software Developer,Software Developer,Strong programming and problem-solving profile
+S0151,Rahul,23,7.53,B.Sc CS,4,71,60,48,90,60,65,75,Software Development,Building Applications,Programming,Web Development,0,8,Remote,Software Developer,Software Developer,Strong programming and problem-solving profile
+S0152,Aanya,19,6.33,BCA,2,81,87,82,80,83,100,77,Technology,Security Testing,Cybersecurity,Ethical Hacking,5,10,On-site,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0153,Krish,19,7.41,B.Tech CE,4,34,72,53,84,35,58,78,Cybersecurity,Security Testing,Cybersecurity,Networking,2,8,Remote,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0154,Yash,19,7.4,B.Tech CE,2,100,100,49,71,64,94,100,Cloud Computing,Infrastructure,Cloud Computing,AWS,6,0,Remote,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0155,Rahul,23,7.22,B.Tech IT,4,88,82,54,51,89,64,94,Technology,Coding,Programming,DSA,1,12,On-site,Software Developer,Software Developer,Strong programming and problem-solving profile
+S0156,Sanya,18,7.4,B.Tech CE,4,66,89,74,95,53,82,87,Technology,Coding,Web Development,Web Development,4,7,Remote,Software Developer,Software Developer,Strong programming and problem-solving profile
+S0157,Aarav,24,8.5,B.Tech CE,2,51,68,71,41,49,64,71,AI/ML,Model Building,Mathematics,Deep Learning,0,2,On-site,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0158,Yash,18,7.92,BCA,2,34,70,59,94,68,51,70,Cloud Computing,Deployment,Linux,AWS,2,4,Hybrid,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0159,Arjun,18,6.62,BCA,3,91,90,87,57,49,86,86,Data Science,Business Analysis,Problem Solving,Business Analysis,3,4,Hybrid,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0160,Arjun,18,8.7,B.Tech CE,3,39,52,88,59,87,62,47,Cloud Computing,Deployment,Networking,AWS,0,6,Hybrid,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0161,Riya,20,8.61,B.Tech IT,4,70,39,95,48,42,46,47,Research,Model Building,Python,Machine Learning,1,10,Hybrid,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0162,Riya,23,7.62,B.Tech CE,2,53,50,47,69,38,48,73,Cybersecurity,Threat Analysis,Cybersecurity,Networking,1,0,On-site,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0163,Rahul,19,8.44,B.Sc CS,2,95,86,71,75,65,86,83,AI/ML,Research,Deep Learning,Deep Learning,4,12,Hybrid,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0164,Aarav,24,8.96,B.Tech IT,3,95,76,77,71,46,69,86,Technology,Designing Interfaces,UX Research,UI/UX,1,10,Remote,UI/UX Designer,UI/UX Designer,Strong creativity and communication profile
+S0165,Diya,19,8.25,B.Tech CE,4,64,95,59,76,89,92,98,Cloud Computing,Deployment,Linux,Cloud Computing,1,12,Hybrid,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0166,Shreya,18,7.26,B.Sc CS,2,69,55,50,43,49,63,60,Cloud Computing,Deployment,Linux,Azure,0,0,Remote,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0167,Meera,20,6.52,B.Tech CSE,4,67,70,68,44,58,72,76,Technology,Threat Analysis,Cybersecurity,Cybersecurity,5,8,On-site,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0168,Yash,21,9.23,B.Sc CS,2,52,56,69,93,79,56,52,Design,User Research,UX Research,Design,4,1,Hybrid,UI/UX Designer,UI/UX Designer,Strong creativity and communication profile
+S0169,Sanya,18,7.01,B.Tech CSE,4,52,73,67,60,45,84,71,Cybersecurity,Threat Analysis,Cybersecurity,Cybersecurity,5,0,Remote,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0170,Kavya,19,7.71,B.Tech IT,3,81,77,83,71,59,78,82,Business,Communication,Problem Solving,Business Analysis,0,5,Remote,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0171,Diya,22,9.38,B.Tech CSE,2,41,72,61,61,73,67,70,Business,Communication,Data Analysis,Business Analysis,3,11,On-site,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0172,Nikhil,18,7.62,B.Tech CE,4,87,86,60,46,38,87,100,Technology,Infrastructure,Cloud Computing,AWS,1,2,On-site,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0173,Krish,18,8.44,BCA,2,62,77,52,59,85,50,77,Technology,Deployment,Networking,AWS,3,0,Hybrid,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0174,Ved,21,9.69,B.Sc CS,2,72,76,77,76,44,66,65,Business,Leadership,Project Management,Agile,5,7,On-site,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0175,Zoya,19,6.46,BCA,2,90,62,70,94,80,77,100,AI/ML,Model Building,Machine Learning,Machine Learning,0,6,Remote,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0176,Riya,22,7.24,B.Tech CE,4,48,81,94,56,55,80,46,Data Science,Business Analysis,Excel,Business Analysis,3,2,Remote,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0177,Shreya,22,8.31,B.Tech IT,2,69,71,51,90,53,77,67,AI/ML,Research,Statistics,Machine Learning,4,10,On-site,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0178,Neha,24,9.02,B.Tech CE,3,54,65,76,84,50,45,62,Data Science,Business Analysis,Data Analysis,Business Analysis,2,11,Hybrid,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0179,Tanvi,24,7.42,B.Tech IT,4,70,66,98,56,47,64,60,Design,Designing Interfaces,Creativity,Design,4,6,Remote,UI/UX Designer,UI/UX Designer,Strong creativity and communication profile
+S0180,Ishaan,20,7.4,BCA,4,62,74,57,93,38,51,53,Technology,Coding,Programming,DSA,2,7,On-site,Software Developer,Software Developer,Strong programming and problem-solving profile
+S0181,Riya,18,6.62,B.Sc CS,2,68,64,89,62,63,49,57,Business,Product Planning,Leadership,Project Management,5,6,On-site,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0182,Meera,23,9.67,B.Tech CE,3,78,97,53,81,46,95,87,Technology,Building Applications,Web Development,Web Development,1,7,Hybrid,Software Developer,Software Developer,Strong programming and problem-solving profile
+S0183,Zoya,20,7.13,B.Tech IT,3,70,81,92,82,88,100,90,Business,Communication,Problem Solving,Data Analysis,2,4,Hybrid,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0184,Arjun,23,6.1,BCA,3,48,68,93,55,38,70,82,Technology,Deployment,DevOps,Azure,5,0,On-site,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0185,Ved,19,7.12,BCA,2,75,72,79,80,85,78,80,Research,Model Building,Deep Learning,AI,0,3,Hybrid,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0186,Aanya,24,8.41,B.Sc CS,4,84,74,66,63,51,76,79,AI/ML,Research,Machine Learning,AI,0,10,Hybrid,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0187,Arjun,20,9.28,B.Tech CSE,2,56,95,54,48,47,69,96,Technology,Deployment,Linux,Azure,5,0,Remote,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0188,Zoya,21,8.41,BCA,3,57,78,100,50,83,74,57,Management,Leadership,Communication,Product Management,4,3,On-site,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0189,Kavya,23,9.33,B.Tech CE,2,47,54,86,67,36,54,30,Design,User Research,Creativity,UI/UX,0,0,Hybrid,UI/UX Designer,UI/UX Designer,Strong creativity and communication profile
+S0190,Nikhil,24,6.72,BCA,2,89,90,78,61,62,90,77,Cloud Computing,Infrastructure,Linux,AWS,5,0,On-site,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0191,Zoya,18,8.52,B.Tech IT,2,57,73,86,90,37,57,66,Cybersecurity,Threat Analysis,Problem Solving,Networking,0,8,Hybrid,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0192,Tanvi,20,8.37,B.Tech CSE,3,80,86,100,83,86,77,93,Business,Product Planning,Problem Solving,Product Management,6,1,Hybrid,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0193,Aanya,22,7.89,B.Tech CSE,4,88,92,61,93,68,86,97,Research,Research,Machine Learning,Machine Learning,0,10,Remote,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0194,Sanya,20,7.0,B.Tech IT,2,94,78,50,89,67,80,87,Data Science,Data Analysis,Data Analysis,Data Science,6,10,Hybrid,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0195,Neha,20,9.4,B.Sc CS,3,40,71,100,42,35,82,45,Business,Communication,Problem Solving,Business Analysis,0,6,Hybrid,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0196,Diya,18,7.58,B.Sc CS,3,68,74,82,91,67,70,57,Management,Product Planning,Project Management,Project Management,4,0,On-site,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0197,Tanvi,24,8.83,B.Sc CS,2,88,73,71,68,37,70,91,Technology,Security Testing,Problem Solving,Ethical Hacking,5,3,Hybrid,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0198,Shreya,24,6.63,BCA,3,93,76,92,92,38,75,82,Design,User Research,Creativity,UI/UX,4,3,On-site,UI/UX Designer,UI/UX Designer,Strong creativity and communication profile
+S0199,Neha,18,9.73,B.Tech IT,2,67,69,86,68,86,82,83,Data Science,Communication,Communication,Data Analysis,4,0,Remote,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0200,Kavya,24,7.73,B.Sc CS,4,94,73,86,82,64,95,93,Technology,Deployment,DevOps,AWS,0,12,On-site,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0201,Diya,21,6.53,BCA,2,58,41,85,91,53,56,68,Research,Model Building,Machine Learning,Machine Learning,6,6,Remote,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0202,Yash,22,6.51,BCA,2,60,60,100,66,49,74,49,Business,Leadership,Project Management,Agile,6,2,On-site,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0203,Zoya,23,8.9,B.Tech CE,3,41,61,87,78,73,80,71,Technology,Threat Analysis,Problem Solving,Cybersecurity,1,6,On-site,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0204,Zoya,23,7.1,B.Tech CE,4,100,100,65,85,82,100,95,Cloud Computing,Infrastructure,Networking,Cloud Computing,0,12,Hybrid,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0205,Ananya,18,7.45,B.Tech IT,4,100,100,92,85,72,91,85,Business,Product Planning,Problem Solving,Product Management,2,10,Hybrid,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0206,Ved,24,6.85,B.Sc CS,3,48,53,93,74,37,62,67,Cybersecurity,Threat Analysis,Networking,Networking,3,6,On-site,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0207,Nikhil,24,8.24,B.Sc CS,2,65,65,100,64,47,87,93,Design,User Research,Figma,UI/UX,5,1,Remote,UI/UX Designer,UI/UX Designer,Strong creativity and communication profile
+S0208,Krish,18,7.26,B.Tech CSE,2,66,81,47,67,52,96,85,Cybersecurity,Threat Analysis,Networking,Ethical Hacking,4,10,Hybrid,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0209,Aditya,24,7.92,BCA,4,98,90,56,90,88,79,99,Management,Product Planning,Problem Solving,Product Management,1,10,Hybrid,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0210,Nikhil,21,6.91,B.Sc CS,4,68,59,100,85,68,71,53,Design,Designing Interfaces,Creativity,Figma,6,1,Hybrid,UI/UX Designer,UI/UX Designer,Strong creativity and communication profile
+S0211,Shreya,18,7.13,B.Tech CSE,3,79,76,78,92,84,78,100,Cloud Computing,Infrastructure,Linux,Cloud Computing,4,0,On-site,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0212,Aditya,23,8.61,B.Tech IT,3,53,85,88,67,88,62,67,AI/ML,Data Analysis,Python,Python,0,2,Hybrid,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0213,Riya,23,6.45,B.Tech IT,4,77,100,61,66,59,94,100,Data Science,Data Analysis,Python,Data Science,4,1,Hybrid,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0214,Ved,19,6.52,BCA,4,70,84,93,68,59,83,81,Technology,Infrastructure,Networking,Cloud Computing,6,11,On-site,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0215,Riya,22,8.08,B.Tech IT,3,62,57,94,63,42,34,30,Design,User Research,UX Research,Figma,5,8,Remote,UI/UX Designer,UI/UX Designer,Strong creativity and communication profile
+S0216,Ved,18,7.1,B.Tech IT,3,52,72,61,52,42,64,57,Cybersecurity,Security Testing,Problem Solving,Networking,2,2,On-site,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0217,Meera,23,8.22,B.Sc CS,4,61,55,49,52,55,68,79,Research,Research,Mathematics,Machine Learning,0,5,Remote,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0218,Nikhil,24,7.16,B.Sc CS,2,100,83,68,48,78,100,100,AI/ML,Model Building,Deep Learning,Machine Learning,4,3,Hybrid,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0219,Ved,20,8.07,B.Sc CS,3,32,66,77,80,36,77,67,Data Science,Research,Machine Learning,Python,6,9,On-site,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0220,Kavya,24,9.66,B.Sc CS,4,64,69,77,45,60,52,75,Cloud Computing,Infrastructure,DevOps,AWS,1,9,On-site,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0221,Aanya,23,6.79,B.Tech CE,3,79,71,59,88,66,78,73,Technology,Threat Analysis,Networking,Cybersecurity,5,5,Remote,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0222,Aditya,22,6.96,B.Tech CSE,4,77,79,56,64,76,61,83,Technology,Deployment,Networking,Azure,6,7,On-site,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0223,Diya,20,8.29,B.Tech IT,4,75,83,55,54,39,81,86,Software Development,Building Applications,DSA,Programming,0,7,On-site,Software Developer,Software Developer,Strong programming and problem-solving profile
+S0224,Yash,22,6.61,B.Sc CS,2,70,85,60,81,96,76,61,Business,Product Planning,Leadership,Project Management,1,8,Hybrid,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0225,Rahul,22,6.54,B.Sc CS,2,99,100,50,53,63,94,100,Technology,Coding,DSA,Web Development,4,9,Remote,Software Developer,Software Developer,Strong programming and problem-solving profile
+S0226,Zoya,18,6.67,B.Sc CS,4,90,58,51,41,47,84,93,AI/ML,Model Building,Python,Deep Learning,5,2,On-site,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0227,Riya,20,8.24,B.Sc CS,2,100,97,71,63,90,77,100,Technology,Coding,DSA,Web Development,6,3,Remote,Software Developer,Software Developer,Strong programming and problem-solving profile
+S0228,Ananya,22,6.03,B.Tech CSE,4,99,94,61,52,35,93,82,Technology,Deployment,Networking,AWS,1,6,On-site,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0229,Ved,24,8.12,B.Tech CSE,3,77,70,81,63,74,57,79,Technology,Deployment,Networking,Cloud Computing,2,12,On-site,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0230,Riya,24,7.29,B.Sc CS,4,42,74,67,68,85,69,48,Business,Business Analysis,Excel,Data Analysis,0,12,Remote,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0231,Riya,22,8.49,B.Tech CE,4,84,67,49,56,49,85,79,Cybersecurity,Security Testing,Problem Solving,Networking,0,3,On-site,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0232,Aanya,20,6.91,B.Tech IT,2,41,74,83,72,68,67,70,Cloud Computing,Deployment,DevOps,Azure,5,6,Hybrid,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0233,Nikhil,24,7.05,B.Sc CS,2,73,86,90,44,40,97,91,Research,Research,Python,Deep Learning,1,6,On-site,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0234,Krish,23,7.68,BCA,4,66,95,63,61,42,100,100,AI/ML,Data Analysis,Data Analysis,Data Science,5,7,On-site,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0235,Rahul,20,7.96,B.Tech IT,4,79,76,49,64,75,88,84,Technology,Coding,DSA,DSA,3,10,On-site,Software Developer,Software Developer,Strong programming and problem-solving profile
+S0236,Diya,23,8.6,B.Tech CSE,3,66,63,65,84,55,48,47,Design,Designing Interfaces,UX Research,Figma,1,3,Remote,UI/UX Designer,UI/UX Designer,Strong creativity and communication profile
+S0237,Zoya,18,8.9,B.Sc CS,2,100,73,94,46,42,100,86,Research,Research,Deep Learning,Deep Learning,4,4,Hybrid,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0238,Ved,18,7.91,BCA,4,76,85,59,88,71,81,78,Cybersecurity,Threat Analysis,Networking,Ethical Hacking,4,7,Hybrid,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0239,Kavya,20,7.79,B.Sc CS,3,47,55,82,46,55,44,55,Technology,Coding,Web Development,Web Development,1,6,On-site,Software Developer,Software Developer,Strong programming and problem-solving profile
+S0240,Kavya,22,7.64,BCA,2,75,61,82,57,71,60,67,Design,Designing Interfaces,Figma,UI/UX,1,6,Hybrid,UI/UX Designer,UI/UX Designer,Strong creativity and communication profile
+S0241,Aanya,21,6.38,B.Tech CSE,2,100,100,91,60,85,100,98,Cybersecurity,Threat Analysis,Problem Solving,Ethical Hacking,0,7,On-site,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0242,Ananya,20,9.3,B.Sc CS,2,66,57,91,80,86,57,68,Design,User Research,Creativity,Figma,5,8,Hybrid,UI/UX Designer,UI/UX Designer,Strong creativity and communication profile
+S0243,Rahul,23,8.33,BCA,2,56,64,78,69,82,68,44,Business,Product Planning,Problem Solving,Product Management,2,5,On-site,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0244,Tanvi,21,7.57,B.Tech CSE,2,89,100,86,65,52,100,100,Cloud Computing,Infrastructure,Networking,Cloud Computing,5,11,Remote,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0245,Aditya,18,7.0,B.Tech CSE,2,67,43,51,44,65,71,56,Research,Research,Machine Learning,Machine Learning,5,4,Hybrid,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0246,Ved,20,8.08,B.Tech CSE,4,68,76,55,41,37,74,70,Cybersecurity,Threat Analysis,Problem Solving,Ethical Hacking,5,10,On-site,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0247,Krish,19,7.15,B.Tech IT,4,79,80,59,91,40,69,81,Cloud Computing,Deployment,Networking,Azure,4,0,On-site,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0248,Ishaan,21,9.35,BCA,3,76,70,100,67,91,72,74,Business,Product Planning,Project Management,Project Management,1,4,Remote,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0249,Krish,21,6.71,B.Tech IT,2,82,99,100,91,74,100,87,Business,Communication,Communication,Data Analysis,3,9,Hybrid,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0250,Meera,20,6.48,BCA,4,100,86,65,41,44,78,82,Cloud Computing,Infrastructure,Cloud Computing,AWS,0,7,Remote,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0251,Arjun,18,7.01,BCA,2,72,81,82,73,64,81,58,Technology,Designing Interfaces,UX Research,Figma,6,6,Remote,UI/UX Designer,UI/UX Designer,Strong creativity and communication profile
+S0252,Tanvi,23,9.73,BCA,3,87,93,94,68,50,100,89,AI/ML,Research,Statistics,Machine Learning,5,0,On-site,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0253,Kavya,23,7.65,B.Tech IT,2,73,72,64,52,58,92,57,AI/ML,Data Analysis,Machine Learning,Python,0,0,On-site,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0254,Neha,24,8.38,B.Tech IT,3,80,99,100,45,56,82,100,Business,Product Planning,Leadership,Project Management,1,5,On-site,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0255,Shreya,23,7.66,B.Tech CE,4,67,58,94,73,57,84,66,Technology,Designing Interfaces,UX Research,Design,2,5,On-site,UI/UX Designer,UI/UX Designer,Strong creativity and communication profile
+S0256,Sanya,18,8.95,B.Sc CS,3,79,62,62,73,53,64,65,Business,Product Planning,Problem Solving,Agile,1,5,On-site,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0257,Meera,20,7.56,B.Tech CE,2,100,100,69,52,68,100,100,Data Science,Data Analysis,Python,Python,1,0,Remote,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0258,Zoya,23,8.24,B.Tech IT,3,70,77,47,76,76,100,97,Data Science,Data Analysis,Python,Python,5,7,Remote,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0259,Tanvi,18,8.79,B.Tech CE,2,70,90,94,87,66,99,93,Business,Product Planning,Communication,Agile,1,8,Hybrid,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0260,Ananya,24,8.43,B.Tech CE,4,85,63,60,76,75,88,64,Research,Research,Python,Machine Learning,6,2,On-site,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0261,Nikhil,21,8.9,BCA,4,80,93,68,74,73,89,84,Data Science,Business Analysis,Data Analysis,Excel,6,8,On-site,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0262,Tanvi,19,9.77,B.Tech CE,2,78,72,70,40,81,57,85,Technology,Infrastructure,Linux,Azure,0,12,On-site,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0263,Arjun,19,7.01,B.Sc CS,2,94,92,81,76,44,71,79,Cloud Computing,Deployment,Networking,AWS,4,6,On-site,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0264,Aanya,23,9.07,BCA,2,65,59,75,51,66,78,49,AI/ML,Research,Deep Learning,Deep Learning,3,1,Remote,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0265,Arjun,18,8.56,BCA,3,100,84,64,73,37,83,87,Software Development,Coding,Web Development,Web Development,6,6,Remote,Software Developer,Software Developer,Strong programming and problem-solving profile
+S0266,Tanvi,21,8.94,B.Tech CSE,2,53,72,81,87,38,82,85,Technology,Security Testing,Problem Solving,Networking,5,9,Remote,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0267,Rahul,20,7.32,B.Tech CE,3,52,53,94,67,55,84,61,AI/ML,Research,Machine Learning,Deep Learning,4,12,Hybrid,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0268,Kavya,22,9.52,B.Tech CE,2,57,93,59,52,78,77,73,Technology,Security Testing,Cybersecurity,Networking,3,0,Hybrid,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0269,Aarav,21,8.22,B.Sc CS,2,88,70,79,73,83,82,100,Research,Model Building,Python,Deep Learning,1,12,On-site,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0270,Nikhil,24,6.41,B.Tech CE,4,59,68,45,44,59,57,65,Technology,Infrastructure,DevOps,Cloud Computing,5,1,Hybrid,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0271,Kavya,22,7.16,BCA,3,99,75,61,52,80,100,97,Business,Product Planning,Problem Solving,Agile,2,5,On-site,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0272,Krish,19,6.58,BCA,4,74,66,48,80,51,76,74,Cloud Computing,Infrastructure,DevOps,Cloud Computing,5,9,On-site,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0273,Ishaan,23,6.53,B.Sc CS,4,80,74,54,67,54,100,84,AI/ML,Model Building,Deep Learning,AI,5,8,Remote,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0274,Aarav,24,7.21,BCA,3,72,75,65,60,39,66,46,Data Science,Communication,Problem Solving,Business Analysis,6,3,Remote,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0275,Aarav,20,6.3,BCA,2,39,73,84,79,52,71,69,Technology,Threat Analysis,Linux,Networking,3,7,Remote,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0276,Ishaan,24,6.78,B.Tech CSE,3,53,51,71,88,35,89,70,Technology,Threat Analysis,Problem Solving,Cybersecurity,3,6,Remote,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0277,Ananya,21,7.74,B.Tech IT,2,72,82,97,76,73,85,83,Data Science,Business Analysis,Excel,Data Analysis,6,10,Remote,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0278,Zoya,18,8.62,B.Tech CSE,3,80,60,64,89,87,71,86,Research,Model Building,Python,Machine Learning,6,9,On-site,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0279,Neha,23,8.46,B.Tech CSE,4,78,71,73,41,46,81,79,Cybersecurity,Security Testing,Networking,Ethical Hacking,3,10,Hybrid,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0280,Aanya,24,6.65,B.Tech CE,4,84,97,95,72,74,100,86,Data Science,Data Analysis,Statistics,Python,6,11,Remote,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0281,Aarav,22,8.91,B.Tech IT,3,65,80,100,68,53,78,60,Data Science,Communication,Communication,Data Analysis,3,3,Remote,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0282,Ved,24,9.14,B.Tech IT,2,82,87,59,78,86,62,74,Business,Product Planning,Problem Solving,Product Management,1,0,On-site,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0283,Zoya,22,8.99,B.Tech CSE,3,53,67,51,66,46,59,83,Technology,Infrastructure,Cloud Computing,Azure,2,5,Hybrid,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0284,Tanvi,19,8.64,B.Sc CS,2,89,70,63,70,43,73,87,Data Science,Data Analysis,Machine Learning,Machine Learning,5,9,On-site,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0285,Shreya,22,8.77,BCA,3,74,79,78,76,74,71,79,Cloud Computing,Infrastructure,Networking,AWS,0,1,Remote,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0286,Ved,24,8.42,B.Tech IT,4,74,100,68,91,79,86,96,Business,Leadership,Problem Solving,Product Management,2,4,On-site,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0287,Neha,24,7.28,BCA,3,34,51,74,68,60,56,31,Design,Designing Interfaces,Figma,UI/UX,5,7,On-site,UI/UX Designer,UI/UX Designer,Strong creativity and communication profile
+S0288,Neha,22,8.04,B.Tech CSE,4,82,88,100,57,88,78,78,Technology,User Research,UI Design,UI/UX,2,0,Hybrid,UI/UX Designer,UI/UX Designer,Strong creativity and communication profile
+S0289,Neha,23,6.12,BCA,2,100,100,61,76,73,99,81,Data Science,Business Analysis,Problem Solving,Excel,6,4,Remote,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0290,Aarav,24,7.83,B.Sc CS,2,45,65,95,42,84,50,58,Cloud Computing,Deployment,DevOps,Cloud Computing,6,8,Hybrid,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0291,Tanvi,18,6.02,B.Tech IT,4,42,65,89,95,43,48,41,Design,User Research,Figma,UI/UX,0,8,On-site,UI/UX Designer,UI/UX Designer,Strong creativity and communication profile
+S0292,Krish,22,7.21,BCA,4,64,64,64,80,48,44,51,Cloud Computing,Deployment,Linux,AWS,2,1,Remote,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0293,Aditya,20,8.33,B.Tech CE,4,74,61,80,60,52,64,69,AI/ML,Data Analysis,Statistics,Python,3,10,Remote,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0294,Neha,24,6.75,B.Sc CS,2,54,65,72,65,46,93,92,AI/ML,Data Analysis,Python,Machine Learning,3,1,Hybrid,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0295,Diya,23,9.49,B.Tech CE,3,99,99,59,54,44,100,99,Technology,Deployment,Cloud Computing,AWS,3,1,Hybrid,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0296,Ananya,20,8.11,B.Tech IT,3,66,79,100,62,86,80,67,Management,Leadership,Project Management,Product Management,4,3,On-site,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0297,Ved,23,6.9,B.Tech IT,4,81,76,66,53,87,95,98,Technology,Security Testing,Problem Solving,Networking,4,1,Hybrid,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0298,Aanya,18,6.83,B.Tech CSE,4,71,63,83,46,78,93,83,Cybersecurity,Security Testing,Linux,Networking,4,4,Hybrid,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0299,Yash,18,8.32,B.Sc CS,3,52,69,75,59,82,70,61,Business,Leadership,Communication,Project Management,4,0,Remote,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0300,Riya,21,7.45,B.Sc CS,2,52,64,56,70,62,62,62,Design,User Research,UX Research,UI/UX,4,6,Hybrid,UI/UX Designer,UI/UX Designer,Strong creativity and communication profile
+S0301,Shreya,23,7.66,B.Tech CSE,2,54,73,92,48,43,57,43,Business,Communication,Excel,Data Analysis,4,6,On-site,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0302,Zoya,18,8.2,B.Tech CSE,4,88,79,80,92,63,85,89,Technology,Threat Analysis,Cybersecurity,Cybersecurity,0,9,Hybrid,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0303,Tanvi,18,7.99,B.Sc CS,2,64,67,100,54,44,63,70,Design,User Research,UI Design,Design,5,8,On-site,UI/UX Designer,UI/UX Designer,Strong creativity and communication profile
+S0304,Shreya,22,8.79,BCA,3,69,100,66,74,84,72,100,Technology,Deployment,Linux,AWS,5,9,On-site,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0305,Zoya,18,7.09,B.Tech IT,2,79,76,85,70,72,74,84,Cloud Computing,Deployment,Networking,AWS,4,4,Hybrid,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0306,Krish,24,8.66,BCA,2,34,56,56,77,82,37,68,Cloud Computing,Deployment,Cloud Computing,AWS,4,2,Hybrid,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0307,Krish,24,9.11,B.Tech IT,2,66,80,83,86,75,76,67,Data Science,Communication,Excel,Excel,3,11,On-site,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0308,Riya,23,7.2,B.Sc CS,4,80,69,61,49,68,93,93,AI/ML,Model Building,Deep Learning,Deep Learning,4,10,Hybrid,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0309,Kavya,23,8.55,B.Tech CSE,4,61,72,66,68,76,68,72,Technology,Designing Interfaces,Creativity,Design,0,10,Remote,UI/UX Designer,UI/UX Designer,Strong creativity and communication profile
+S0310,Ishaan,18,6.09,B.Tech IT,2,53,42,78,46,78,55,61,Data Science,Data Analysis,Python,Python,6,9,Remote,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0311,Aditya,23,7.72,B.Tech CE,3,100,100,68,47,79,89,88,Data Science,Communication,Data Analysis,Business Analysis,2,12,Remote,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0312,Zoya,21,6.68,BCA,2,72,63,73,92,51,68,82,Business,Communication,Data Analysis,Data Analysis,5,1,Hybrid,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0313,Arjun,23,8.43,B.Tech IT,4,35,50,49,76,81,47,69,Technology,Deployment,Linux,Cloud Computing,2,6,On-site,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0314,Riya,23,9.11,BCA,2,100,85,72,65,89,88,71,Technology,Building Applications,DSA,Web Development,0,10,On-site,Software Developer,Software Developer,Strong programming and problem-solving profile
+S0315,Ved,18,9.68,B.Tech CSE,3,84,87,66,45,88,85,79,AI/ML,Data Analysis,Data Analysis,Data Science,0,10,Hybrid,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0316,Meera,21,8.03,BCA,2,48,44,46,86,72,54,82,AI/ML,Research,Python,Deep Learning,6,11,Remote,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0317,Aanya,23,6.54,B.Tech IT,3,47,68,94,82,68,68,46,Business,Business Analysis,Data Analysis,Business Analysis,1,10,Remote,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0318,Zoya,24,8.34,B.Tech IT,2,62,67,55,93,72,41,48,Technology,Deployment,DevOps,Azure,0,10,On-site,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0319,Rahul,19,8.65,B.Sc CS,2,60,83,47,77,46,70,60,Technology,Security Testing,Networking,Cybersecurity,0,12,On-site,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0320,Meera,21,8.64,BCA,4,38,82,91,45,35,49,51,Business,Business Analysis,Data Analysis,Data Analysis,2,8,Hybrid,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0321,Meera,20,7.59,B.Sc CS,2,53,79,95,42,73,67,76,Business,Business Analysis,Communication,Data Analysis,2,12,On-site,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0322,Diya,19,8.55,B.Tech IT,2,84,67,48,52,42,99,80,Research,Research,Machine Learning,Deep Learning,2,5,On-site,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0323,Aditya,19,8.74,B.Sc CS,4,35,61,61,74,58,40,33,Management,Leadership,Leadership,Agile,5,5,Remote,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0324,Shreya,22,7.84,BCA,2,61,59,60,87,61,91,70,Data Science,Research,Statistics,Data Science,2,2,Hybrid,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0325,Sanya,21,7.59,B.Tech CE,2,98,78,57,61,43,81,79,Research,Model Building,Machine Learning,AI,4,3,Remote,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0326,Kavya,19,7.24,B.Sc CS,2,91,100,63,77,65,100,92,Business,Business Analysis,Excel,Business Analysis,0,7,On-site,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0327,Aditya,22,8.86,BCA,2,99,81,75,91,86,82,71,Software Development,Building Applications,DSA,DSA,5,1,Remote,Software Developer,Software Developer,Strong programming and problem-solving profile
+S0328,Riya,19,9.0,B.Tech CE,4,88,84,100,69,100,93,73,Management,Product Planning,Communication,Project Management,5,5,On-site,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0329,Neha,23,9.54,B.Sc CS,4,87,78,62,84,74,68,75,Technology,Coding,Programming,Web Development,2,7,On-site,Software Developer,Software Developer,Strong programming and problem-solving profile
+S0330,Ved,18,8.47,B.Sc CS,4,80,68,86,75,80,58,74,Software Development,Coding,DSA,Web Development,2,8,On-site,Software Developer,Software Developer,Strong programming and problem-solving profile
+S0331,Ved,23,9.14,B.Tech CE,3,47,61,74,62,63,78,79,Data Science,Business Analysis,Data Analysis,Excel,0,1,Hybrid,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0332,Tanvi,23,6.09,BCA,4,49,58,55,57,42,81,69,Cybersecurity,Threat Analysis,Cybersecurity,Networking,3,11,On-site,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0333,Yash,20,8.49,B.Tech CE,3,72,60,46,95,86,58,92,Technology,Building Applications,DSA,Programming,1,12,Hybrid,Software Developer,Software Developer,Strong programming and problem-solving profile
+S0334,Sanya,19,8.35,B.Tech CSE,4,57,71,68,58,84,85,56,Technology,Security Testing,Linux,Ethical Hacking,5,10,Remote,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0335,Ved,23,6.13,B.Tech CE,3,49,53,65,76,43,70,71,Cybersecurity,Threat Analysis,Problem Solving,Ethical Hacking,1,8,Hybrid,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0336,Ved,22,7.26,B.Tech CE,3,53,65,76,89,44,74,67,AI/ML,Data Analysis,Machine Learning,Data Science,5,1,On-site,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0337,Nikhil,18,7.24,B.Sc CS,4,37,65,88,47,68,35,57,Business,Product Planning,Problem Solving,Product Management,0,1,On-site,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0338,Riya,19,8.72,BCA,3,75,99,85,52,71,86,100,Management,Leadership,Communication,Project Management,2,5,Hybrid,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0339,Rahul,19,9.17,B.Sc CS,2,67,82,98,68,91,81,93,Business,Product Planning,Problem Solving,Project Management,6,8,Hybrid,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0340,Sanya,23,8.16,B.Tech CSE,2,88,82,45,66,75,100,91,Data Science,Research,Data Analysis,Machine Learning,3,0,Hybrid,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0341,Meera,23,9.17,BCA,2,93,93,74,54,36,89,68,Technology,Deployment,Linux,Azure,5,10,Remote,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0342,Shreya,23,9.11,B.Tech CE,4,65,63,49,78,82,51,76,Software Development,Building Applications,Problem Solving,Programming,0,2,Hybrid,Software Developer,Software Developer,Strong programming and problem-solving profile
+S0343,Meera,20,8.01,B.Tech IT,4,79,90,65,43,67,88,100,Business,Product Planning,Communication,Agile,6,2,On-site,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0344,Nikhil,24,6.55,B.Tech CSE,4,66,58,100,97,79,64,56,Technology,User Research,Figma,Figma,2,2,Remote,UI/UX Designer,UI/UX Designer,Strong creativity and communication profile
+S0345,Rahul,21,9.48,B.Tech IT,2,81,46,57,90,70,74,78,AI/ML,Research,Deep Learning,Deep Learning,5,5,Remote,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0346,Arjun,23,6.86,B.Tech CSE,2,98,99,74,51,86,80,69,Business,Product Planning,Project Management,Agile,6,12,Remote,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0347,Aanya,21,6.45,B.Tech CE,2,58,69,72,42,47,52,46,Data Science,Research,Python,Python,6,1,On-site,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0348,Nikhil,19,9.25,B.Sc CS,2,85,72,87,62,36,86,86,AI/ML,Model Building,Python,AI,1,11,Remote,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0349,Yash,19,7.67,B.Tech IT,2,71,50,91,46,48,72,84,Technology,Deployment,DevOps,AWS,4,3,Hybrid,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0350,Aditya,20,7.88,BCA,3,54,69,52,73,43,77,86,AI/ML,Research,Machine Learning,Python,4,6,Hybrid,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0351,Ananya,21,7.66,B.Tech IT,2,43,85,87,83,58,65,42,Business,Communication,Excel,Data Analysis,4,1,On-site,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0352,Shreya,20,8.91,B.Sc CS,4,54,48,66,52,73,75,65,Technology,Threat Analysis,Cybersecurity,Networking,5,9,Hybrid,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0353,Arjun,18,6.38,B.Tech IT,2,76,74,100,69,53,68,78,Management,Product Planning,Leadership,Project Management,4,10,Hybrid,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0354,Shreya,21,7.92,B.Sc CS,3,52,81,49,82,83,77,92,Cybersecurity,Security Testing,Problem Solving,Cybersecurity,3,7,Hybrid,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0355,Arjun,20,8.72,BCA,2,84,70,59,51,70,89,77,Data Science,Communication,Excel,Data Analysis,6,2,On-site,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0356,Aarav,22,6.17,B.Tech CE,3,77,80,82,64,74,79,82,Software Development,Building Applications,Web Development,DSA,3,5,Hybrid,Software Developer,Software Developer,Strong programming and problem-solving profile
+S0357,Meera,18,7.28,B.Tech IT,4,52,79,66,55,50,89,71,Data Science,Business Analysis,Excel,Data Analysis,6,6,On-site,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0358,Yash,18,9.07,B.Tech IT,4,45,79,86,77,36,74,71,Business,Communication,Excel,Data Analysis,6,12,On-site,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0359,Meera,20,6.18,B.Sc CS,3,56,51,80,65,66,63,44,Design,Designing Interfaces,UI Design,Design,2,4,Remote,UI/UX Designer,UI/UX Designer,Strong creativity and communication profile
+S0360,Ved,20,6.76,BCA,3,67,79,100,44,89,86,76,Management,Product Planning,Communication,Agile,5,8,Remote,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0361,Tanvi,19,7.38,B.Tech CSE,2,69,56,100,74,100,65,70,Business,Leadership,Project Management,Project Management,2,1,On-site,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0362,Arjun,19,6.11,B.Tech CE,3,81,82,63,81,45,75,77,Research,Research,Mathematics,AI,0,3,Remote,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0363,Shreya,24,6.08,B.Tech IT,3,36,51,95,91,52,62,64,Technology,Infrastructure,DevOps,Azure,5,10,Remote,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0364,Tanvi,20,7.89,B.Tech IT,2,50,55,96,87,67,83,45,Business,Communication,Problem Solving,Data Analysis,5,6,On-site,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0365,Aanya,21,8.03,B.Tech IT,3,78,61,51,51,48,77,99,Research,Research,Machine Learning,Deep Learning,6,2,Hybrid,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0366,Kavya,20,8.1,B.Tech CE,4,95,100,69,41,91,100,77,Management,Product Planning,Leadership,Project Management,3,0,Hybrid,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0367,Neha,24,8.91,BCA,2,51,93,93,55,54,58,71,Technology,Infrastructure,DevOps,Azure,5,6,Hybrid,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0368,Sanya,23,6.1,B.Tech IT,4,43,68,74,72,39,64,62,Business,Communication,Data Analysis,Business Analysis,3,3,On-site,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0369,Rahul,24,9.57,BCA,3,83,67,52,50,50,69,72,Cloud Computing,Deployment,Linux,Cloud Computing,4,5,Hybrid,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0370,Zoya,23,6.87,B.Tech IT,3,63,46,56,65,59,73,62,AI/ML,Research,Machine Learning,Machine Learning,3,9,Hybrid,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0371,Sanya,24,8.56,B.Tech IT,2,41,80,68,50,71,45,52,Cloud Computing,Infrastructure,Networking,Azure,5,7,Hybrid,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0372,Arjun,18,7.1,B.Tech CE,2,67,83,58,92,53,94,80,Technology,Security Testing,Cybersecurity,Ethical Hacking,5,10,Hybrid,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0373,Krish,18,6.36,B.Tech IT,2,57,48,65,84,60,65,54,AI/ML,Data Analysis,Machine Learning,Data Science,4,10,On-site,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0374,Yash,19,6.99,B.Sc CS,3,50,59,84,64,54,45,58,Technology,Building Applications,Problem Solving,DSA,2,11,On-site,Software Developer,Software Developer,Strong programming and problem-solving profile
+S0375,Krish,22,9.15,B.Tech CE,4,52,51,76,42,43,67,56,Data Science,Communication,Data Analysis,Excel,5,7,Remote,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0376,Rahul,18,9.78,BCA,2,42,49,55,54,55,37,63,Management,Leadership,Project Management,Project Management,3,1,On-site,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0377,Yash,19,8.22,B.Tech IT,4,56,48,58,95,53,59,60,Cybersecurity,Threat Analysis,Networking,Cybersecurity,6,7,On-site,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0378,Arjun,18,6.31,BCA,3,49,70,88,83,42,80,80,AI/ML,Data Analysis,Data Analysis,Python,5,9,Hybrid,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0379,Ved,22,7.45,BCA,3,71,72,54,96,76,78,86,Design,Designing Interfaces,Figma,UI/UX,0,3,Remote,UI/UX Designer,UI/UX Designer,Strong creativity and communication profile
+S0380,Zoya,19,7.36,B.Tech IT,3,70,84,100,81,44,73,74,Business,Communication,Excel,Excel,3,4,On-site,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0381,Neha,21,8.57,B.Tech CSE,3,59,73,73,79,46,57,62,Business,Communication,Excel,Excel,0,12,Hybrid,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0382,Aanya,22,6.29,B.Tech IT,4,44,74,64,93,50,58,75,Cloud Computing,Deployment,DevOps,AWS,3,10,On-site,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0383,Diya,24,6.69,BCA,2,65,82,50,89,67,55,74,Cloud Computing,Deployment,Networking,Azure,4,11,Hybrid,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0384,Ved,18,6.02,B.Tech IT,2,82,90,62,53,61,74,85,Business,Leadership,Project Management,Agile,3,10,On-site,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0385,Aarav,19,6.43,B.Tech IT,4,69,78,95,84,84,64,68,Business,Product Planning,Leadership,Project Management,5,2,On-site,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0386,Ananya,19,9.43,BCA,3,100,63,50,59,84,85,71,Research,Model Building,Mathematics,AI,1,3,Hybrid,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0387,Zoya,23,8.11,B.Tech CE,2,51,47,63,80,89,69,60,Data Science,Communication,Excel,Data Analysis,4,11,On-site,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0388,Shreya,18,7.88,B.Tech CE,3,44,71,61,67,80,57,48,Management,Product Planning,Leadership,Project Management,5,3,Hybrid,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0389,Riya,21,9.17,B.Tech CE,3,69,74,68,84,78,71,87,Design,Designing Interfaces,Creativity,Design,5,1,On-site,UI/UX Designer,UI/UX Designer,Strong creativity and communication profile
+S0390,Ishaan,22,6.18,B.Tech IT,3,46,52,64,78,78,44,64,Management,Leadership,Leadership,Product Management,6,8,Remote,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0391,Nikhil,24,6.18,B.Sc CS,3,75,64,84,54,42,83,74,Data Science,Data Analysis,Python,Data Science,6,7,Remote,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0392,Nikhil,19,8.77,BCA,4,72,100,80,42,67,90,85,AI/ML,Data Analysis,Statistics,Machine Learning,2,5,Remote,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0393,Diya,18,7.01,BCA,3,67,68,94,89,35,62,81,Data Science,Data Analysis,Machine Learning,Python,1,12,Hybrid,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0394,Tanvi,18,6.32,B.Tech CE,3,82,91,85,90,78,82,57,Business,Communication,Communication,Excel,6,0,On-site,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0395,Ved,24,7.16,B.Tech CE,3,66,97,90,91,77,100,100,Cybersecurity,Threat Analysis,Linux,Ethical Hacking,3,7,On-site,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0396,Aanya,22,7.27,B.Tech CSE,4,97,86,67,91,85,96,95,Research,Model Building,Python,AI,4,4,On-site,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0397,Rahul,22,6.42,B.Tech IT,3,77,70,55,98,69,91,86,Technology,User Research,UI Design,UI/UX,6,10,Remote,UI/UX Designer,UI/UX Designer,Strong creativity and communication profile
+S0398,Yash,23,6.53,BCA,4,82,81,54,69,66,59,63,Business,Product Planning,Problem Solving,Agile,4,3,Hybrid,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0399,Shreya,19,7.7,B.Tech CE,4,42,65,83,93,66,41,41,Management,Leadership,Problem Solving,Agile,3,10,Hybrid,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0400,Arjun,23,7.95,B.Sc CS,2,100,100,83,92,52,81,100,Business,Leadership,Project Management,Product Management,5,2,On-site,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0401,Ananya,20,7.16,B.Tech CE,3,60,40,59,76,71,49,39,Technology,User Research,UI Design,UI/UX,1,12,On-site,UI/UX Designer,UI/UX Designer,Strong creativity and communication profile
+S0402,Nikhil,18,9.31,BCA,3,49,74,69,53,46,67,64,Data Science,Communication,Problem Solving,Excel,3,11,On-site,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0403,Zoya,23,8.37,BCA,2,67,68,74,88,63,68,73,Technology,Threat Analysis,Networking,Ethical Hacking,3,11,Hybrid,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0404,Ved,18,6.73,B.Sc CS,4,38,64,85,90,84,78,74,Data Science,Data Analysis,Machine Learning,Machine Learning,0,1,On-site,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0405,Neha,21,8.24,BCA,2,45,69,58,55,88,70,65,Technology,Threat Analysis,Linux,Networking,0,8,Hybrid,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0406,Arjun,20,9.62,B.Tech CSE,2,48,55,60,74,45,65,55,Data Science,Business Analysis,Communication,Data Analysis,0,4,Hybrid,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0407,Zoya,22,6.9,B.Sc CS,4,56,71,65,56,59,88,65,AI/ML,Data Analysis,Data Analysis,Python,2,7,On-site,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0408,Ananya,19,8.9,B.Tech CSE,3,61,48,84,80,49,75,35,Data Science,Communication,Communication,Data Analysis,4,3,Remote,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0409,Sanya,24,8.36,B.Tech CSE,2,71,89,65,79,62,97,92,Design,User Research,Creativity,Design,2,10,Hybrid,UI/UX Designer,UI/UX Designer,Strong creativity and communication profile
+S0410,Riya,23,6.47,B.Tech CSE,4,80,88,83,67,37,78,74,Technology,User Research,UX Research,Design,4,12,Hybrid,UI/UX Designer,UI/UX Designer,Strong creativity and communication profile
+S0411,Sanya,22,7.25,B.Tech CSE,4,83,94,98,78,52,80,90,Design,User Research,UI Design,UI/UX,5,2,Hybrid,UI/UX Designer,UI/UX Designer,Strong creativity and communication profile
+S0412,Ananya,20,9.69,BCA,4,86,72,100,81,91,60,56,Management,Leadership,Leadership,Agile,0,1,Hybrid,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0413,Ishaan,18,9.1,B.Tech CE,4,67,42,69,100,36,69,59,Design,Designing Interfaces,Figma,Figma,0,4,Hybrid,UI/UX Designer,UI/UX Designer,Strong creativity and communication profile
+S0414,Diya,22,6.74,B.Sc CS,4,53,56,85,65,42,73,59,AI/ML,Model Building,Machine Learning,AI,0,2,Hybrid,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0415,Aarav,21,8.44,B.Tech IT,3,92,69,88,41,79,100,91,Research,Research,Deep Learning,Machine Learning,5,8,Hybrid,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0416,Neha,18,7.49,B.Tech CE,2,83,89,60,86,60,57,70,Business,Product Planning,Project Management,Product Management,1,3,Remote,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0417,Neha,24,6.95,B.Tech IT,3,50,69,99,51,36,67,76,Design,User Research,UI Design,Figma,4,12,Remote,UI/UX Designer,UI/UX Designer,Strong creativity and communication profile
+S0418,Riya,20,9.38,B.Tech IT,2,93,97,51,80,63,95,80,Data Science,Research,Python,Data Science,4,10,Hybrid,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0419,Kavya,24,8.28,B.Sc CS,2,36,64,48,58,89,57,75,AI/ML,Research,Machine Learning,Data Science,4,9,Remote,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0420,Zoya,23,6.26,B.Tech CSE,4,69,85,83,67,72,80,77,Design,User Research,Creativity,Figma,3,11,On-site,UI/UX Designer,UI/UX Designer,Strong creativity and communication profile
+S0421,Meera,22,9.36,B.Tech CSE,2,53,55,62,43,56,53,68,Management,Leadership,Problem Solving,Project Management,2,0,On-site,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0422,Ishaan,24,6.26,B.Tech CSE,4,45,57,80,94,38,64,63,Technology,Threat Analysis,Cybersecurity,Ethical Hacking,4,5,On-site,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0423,Aarav,23,6.85,B.Tech CSE,3,74,69,51,69,85,88,70,Cloud Computing,Infrastructure,DevOps,Cloud Computing,6,5,On-site,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0424,Arjun,20,7.67,B.Sc CS,3,65,54,58,63,35,53,65,Business,Business Analysis,Data Analysis,Business Analysis,2,2,Remote,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0425,Ananya,18,9.16,B.Tech CSE,3,59,77,80,55,46,50,49,Cloud Computing,Deployment,Linux,Azure,3,3,Hybrid,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0426,Arjun,19,9.02,B.Tech CSE,4,79,100,84,97,74,100,99,Technology,User Research,Creativity,Design,3,10,Remote,UI/UX Designer,UI/UX Designer,Strong creativity and communication profile
+S0427,Krish,24,6.48,B.Sc CS,4,86,100,79,58,85,76,100,Technology,Coding,Programming,Web Development,6,10,On-site,Software Developer,Software Developer,Strong programming and problem-solving profile
+S0428,Diya,20,8.71,B.Sc CS,4,69,64,93,81,83,71,76,AI/ML,Research,Machine Learning,Data Science,4,6,On-site,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0429,Riya,22,6.6,B.Tech CE,3,62,80,57,68,90,53,79,Software Development,Coding,Programming,Web Development,3,8,Hybrid,Software Developer,Software Developer,Strong programming and problem-solving profile
+S0430,Nikhil,24,7.89,B.Tech CE,3,78,81,77,79,56,94,100,AI/ML,Model Building,Mathematics,Machine Learning,2,10,Remote,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0431,Ananya,18,6.27,B.Tech IT,4,50,61,85,81,69,58,40,Design,User Research,UX Research,Design,2,4,Hybrid,UI/UX Designer,UI/UX Designer,Strong creativity and communication profile
+S0432,Meera,24,7.32,BCA,3,47,78,93,85,82,62,63,Cloud Computing,Deployment,Linux,Azure,1,3,On-site,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0433,Neha,24,6.71,BCA,2,83,76,82,90,70,97,95,Research,Research,Python,Deep Learning,1,9,Remote,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0434,Riya,24,8.96,B.Sc CS,3,58,66,87,93,57,43,55,Technology,Infrastructure,Cloud Computing,AWS,1,5,On-site,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0435,Yash,21,8.43,B.Tech CE,2,64,94,76,44,69,81,66,Business,Business Analysis,Data Analysis,Business Analysis,6,11,On-site,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0436,Aditya,21,6.22,B.Sc CS,2,39,50,64,64,62,40,45,Business,Leadership,Project Management,Project Management,1,1,Remote,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0437,Diya,22,8.19,B.Tech CE,4,61,84,73,48,90,80,79,Business,Communication,Problem Solving,Business Analysis,0,2,Hybrid,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0438,Meera,23,9.35,BCA,3,67,77,66,76,66,86,89,AI/ML,Research,Statistics,Data Science,1,2,On-site,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0439,Diya,20,9.35,B.Sc CS,3,80,96,92,51,79,91,65,Business,Business Analysis,Excel,Excel,6,8,Remote,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0440,Ishaan,22,6.17,B.Tech IT,2,37,50,100,96,55,50,62,Technology,User Research,Creativity,Design,3,3,Hybrid,UI/UX Designer,UI/UX Designer,Strong creativity and communication profile
+S0441,Aditya,22,8.5,BCA,2,55,45,90,48,55,54,65,Technology,Building Applications,Problem Solving,DSA,6,0,On-site,Software Developer,Software Developer,Strong programming and problem-solving profile
+S0442,Krish,19,7.67,B.Tech CSE,2,56,59,79,87,60,64,50,Data Science,Data Analysis,Machine Learning,Machine Learning,0,10,On-site,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0443,Kavya,19,6.35,BCA,2,70,78,48,78,35,66,86,Data Science,Research,Statistics,Machine Learning,5,1,Remote,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0444,Ishaan,22,6.79,B.Sc CS,3,79,100,55,42,61,100,88,AI/ML,Data Analysis,Statistics,Python,0,5,Hybrid,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0445,Krish,23,8.37,B.Tech IT,2,52,56,65,40,59,54,67,Cybersecurity,Threat Analysis,Cybersecurity,Ethical Hacking,3,1,On-site,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0446,Neha,24,8.53,B.Tech IT,3,49,72,65,80,79,76,64,Cybersecurity,Threat Analysis,Problem Solving,Ethical Hacking,5,11,Remote,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0447,Aanya,19,7.42,B.Tech CE,2,50,77,93,47,54,54,77,Software Development,Building Applications,Problem Solving,Programming,0,3,On-site,Software Developer,Software Developer,Strong programming and problem-solving profile
+S0448,Meera,24,6.09,B.Tech CE,3,56,74,76,81,98,78,53,Business,Product Planning,Communication,Agile,1,12,On-site,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0449,Ishaan,18,8.41,B.Tech CSE,2,95,84,65,51,63,100,74,AI/ML,Model Building,Machine Learning,AI,4,12,Remote,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0450,Zoya,19,7.15,B.Sc CS,3,72,75,91,69,54,81,81,AI/ML,Research,Mathematics,Machine Learning,2,6,Hybrid,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0451,Rahul,24,6.32,B.Tech CE,4,85,78,77,79,82,87,81,Cybersecurity,Security Testing,Cybersecurity,Networking,3,4,Hybrid,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0452,Ishaan,18,6.05,B.Sc CS,4,86,80,75,44,56,61,92,Technology,Deployment,DevOps,Azure,3,11,Hybrid,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0453,Diya,19,8.9,B.Tech CE,4,77,95,93,44,61,98,63,Data Science,Communication,Problem Solving,Data Analysis,0,10,Hybrid,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0454,Krish,22,7.73,B.Tech CSE,3,57,67,62,92,58,83,46,Business,Business Analysis,Communication,Business Analysis,6,1,On-site,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0455,Ved,23,9.37,B.Sc CS,3,57,84,66,67,45,93,82,Data Science,Business Analysis,Communication,Data Analysis,4,12,Hybrid,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0456,Ananya,18,8.94,BCA,4,57,88,92,65,79,64,54,Technology,Threat Analysis,Problem Solving,Cybersecurity,1,5,Remote,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0457,Diya,24,8.88,B.Tech CE,3,70,55,77,47,63,68,62,Technology,Security Testing,Linux,Cybersecurity,2,1,Hybrid,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0458,Aanya,20,8.86,B.Tech IT,4,48,62,46,77,50,80,84,Data Science,Data Analysis,Statistics,Machine Learning,6,0,Hybrid,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0459,Neha,24,6.91,B.Tech CE,4,88,95,66,78,62,74,99,Technology,Deployment,Cloud Computing,Azure,6,5,Remote,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0460,Sanya,22,8.61,BCA,4,90,90,53,41,73,65,100,Technology,Coding,Programming,Programming,6,5,Remote,Software Developer,Software Developer,Strong programming and problem-solving profile
+S0461,Nikhil,21,9.57,BCA,4,49,53,79,68,73,50,57,Design,User Research,Creativity,Design,1,11,Remote,UI/UX Designer,UI/UX Designer,Strong creativity and communication profile
+S0462,Shreya,23,8.05,B.Tech CSE,2,73,75,50,59,88,62,73,Software Development,Coding,Programming,Web Development,5,0,Remote,Software Developer,Software Developer,Strong programming and problem-solving profile
+S0463,Ved,23,8.76,B.Tech IT,4,68,61,98,71,77,72,61,Technology,Designing Interfaces,UI Design,Design,2,6,On-site,UI/UX Designer,UI/UX Designer,Strong creativity and communication profile
+S0464,Ananya,18,7.29,B.Sc CS,2,100,100,81,91,49,87,87,Business,Communication,Data Analysis,Excel,3,9,On-site,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0465,Arjun,22,8.52,B.Sc CS,2,59,77,79,52,89,64,91,Software Development,Building Applications,Programming,Programming,6,7,Hybrid,Software Developer,Software Developer,Strong programming and problem-solving profile
+S0466,Zoya,20,7.17,B.Tech IT,3,59,78,88,69,44,75,73,Technology,Security Testing,Problem Solving,Networking,5,6,Remote,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0467,Riya,20,9.74,B.Tech CSE,2,49,66,100,98,49,64,42,Technology,User Research,Figma,Design,3,5,Hybrid,UI/UX Designer,UI/UX Designer,Strong creativity and communication profile
+S0468,Arjun,20,8.86,B.Sc CS,2,64,63,74,58,79,79,46,Data Science,Communication,Data Analysis,Data Analysis,1,7,On-site,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0469,Arjun,21,9.61,BCA,4,54,60,72,91,92,57,48,Business,Product Planning,Communication,Project Management,3,2,Remote,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0470,Kavya,21,7.86,B.Sc CS,2,80,86,72,49,75,96,92,AI/ML,Data Analysis,Machine Learning,Machine Learning,3,4,On-site,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0471,Yash,22,7.82,B.Tech IT,4,50,70,57,45,50,71,85,Business,Leadership,Project Management,Agile,5,6,Hybrid,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0472,Ved,24,8.04,B.Sc CS,3,53,43,90,95,85,67,58,Cybersecurity,Security Testing,Linux,Ethical Hacking,0,2,On-site,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0473,Ved,20,9.24,B.Tech IT,2,62,51,65,47,37,43,58,Cybersecurity,Threat Analysis,Cybersecurity,Ethical Hacking,1,6,On-site,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0474,Neha,22,9.46,B.Tech CE,4,68,60,78,90,53,69,85,Software Development,Coding,Programming,DSA,0,3,Remote,Software Developer,Software Developer,Strong programming and problem-solving profile
+S0475,Rahul,18,8.09,B.Tech CE,3,48,76,80,53,72,57,67,Cloud Computing,Deployment,DevOps,AWS,2,10,Hybrid,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0476,Tanvi,22,6.62,B.Tech CSE,3,74,80,85,86,52,100,86,Technology,Threat Analysis,Networking,Ethical Hacking,1,1,Hybrid,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0477,Arjun,24,9.03,B.Tech CE,2,68,94,80,66,39,87,79,Data Science,Research,Statistics,Data Science,0,12,Remote,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0478,Ananya,18,6.65,BCA,2,79,90,76,46,68,91,94,Technology,Threat Analysis,Problem Solving,Ethical Hacking,1,4,Remote,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0479,Zoya,21,8.69,B.Tech CSE,3,77,86,69,76,82,91,90,Technology,Threat Analysis,Cybersecurity,Networking,3,8,On-site,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0480,Kavya,18,6.63,B.Tech IT,2,66,79,64,66,84,68,60,Research,Research,Python,Deep Learning,5,8,On-site,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0481,Ishaan,24,8.83,BCA,4,88,81,88,83,69,99,78,Technology,Security Testing,Networking,Ethical Hacking,3,2,On-site,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0482,Diya,20,9.68,B.Tech CE,4,53,52,53,72,57,86,55,AI/ML,Model Building,Deep Learning,Deep Learning,3,4,Hybrid,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0483,Aanya,20,6.02,BCA,3,75,42,58,59,76,63,44,Research,Research,Python,Machine Learning,2,11,Remote,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0484,Ananya,21,6.03,B.Tech CE,2,49,66,79,71,47,70,85,Data Science,Communication,Problem Solving,Excel,2,6,Remote,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0485,Ishaan,18,6.72,B.Tech IT,2,61,67,73,50,43,50,68,Technology,Deployment,Networking,AWS,1,10,Remote,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0486,Riya,19,6.42,B.Tech IT,2,86,88,82,71,80,90,80,Business,Product Planning,Problem Solving,Agile,0,12,On-site,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0487,Aditya,24,7.63,B.Sc CS,2,60,46,83,87,35,58,75,AI/ML,Model Building,Deep Learning,Machine Learning,6,4,On-site,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0488,Ishaan,24,8.25,B.Tech CSE,2,100,78,75,85,85,100,85,AI/ML,Model Building,Mathematics,Machine Learning,2,3,Remote,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0489,Neha,21,7.82,B.Sc CS,3,40,41,56,64,61,65,50,Business,Communication,Communication,Excel,2,4,Hybrid,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0490,Meera,21,7.06,B.Sc CS,2,62,81,58,51,37,63,48,Data Science,Business Analysis,Problem Solving,Excel,2,5,Hybrid,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0491,Tanvi,22,7.41,B.Tech CE,2,33,71,80,89,90,53,67,AI/ML,Data Analysis,Python,Python,5,11,On-site,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0492,Ved,23,6.58,B.Tech CSE,2,41,46,90,68,41,46,65,AI/ML,Research,Data Analysis,Data Science,3,10,On-site,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0493,Arjun,20,6.17,B.Sc CS,2,58,81,71,73,67,92,72,Data Science,Research,Machine Learning,Machine Learning,4,8,Remote,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0494,Diya,22,6.83,B.Tech IT,4,87,77,80,89,59,78,83,Technology,Threat Analysis,Cybersecurity,Cybersecurity,2,11,Hybrid,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0495,Aanya,23,9.72,B.Tech CSE,4,51,50,79,55,53,53,56,Data Science,Data Analysis,Data Analysis,Machine Learning,4,5,Hybrid,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0496,Aarav,24,7.35,B.Tech CE,2,100,98,91,48,61,100,98,AI/ML,Data Analysis,Python,Machine Learning,5,11,Hybrid,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0497,Riya,19,7.7,BCA,3,100,91,73,54,55,81,97,Cloud Computing,Deployment,Cloud Computing,Azure,1,7,Remote,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0498,Riya,23,8.31,B.Tech IT,2,75,64,91,51,76,61,52,Cybersecurity,Threat Analysis,Linux,Networking,5,6,Remote,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0499,Kavya,24,6.32,B.Tech CSE,4,33,47,69,41,42,66,45,Cybersecurity,Security Testing,Networking,Ethical Hacking,5,5,On-site,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0500,Arjun,19,6.21,B.Tech CE,4,47,69,93,76,63,80,62,Data Science,Data Analysis,Python,Python,4,4,Remote,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0501,Meera,19,9.5,BCA,4,36,83,69,41,49,62,63,Business,Communication,Data Analysis,Business Analysis,1,1,Hybrid,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0502,Tanvi,20,8.28,BCA,2,52,37,79,52,37,56,43,Technology,User Research,Creativity,UI/UX,2,7,On-site,UI/UX Designer,UI/UX Designer,Strong creativity and communication profile
+S0503,Riya,21,8.74,BCA,2,47,71,52,100,44,73,55,Design,User Research,Creativity,UI/UX,0,5,Remote,UI/UX Designer,UI/UX Designer,Strong creativity and communication profile
+S0504,Arjun,24,9.59,B.Tech CSE,3,73,79,76,67,65,89,94,Technology,Threat Analysis,Problem Solving,Ethical Hacking,4,3,Hybrid,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0505,Aarav,19,9.78,B.Tech IT,3,90,93,81,89,79,100,89,AI/ML,Data Analysis,Python,Python,2,5,Remote,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0506,Ananya,23,8.68,BCA,4,65,92,80,66,50,68,78,Cloud Computing,Deployment,Networking,AWS,5,1,On-site,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0507,Rahul,19,8.91,BCA,4,67,74,54,63,44,71,80,Data Science,Research,Machine Learning,Data Science,5,5,Hybrid,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0508,Riya,24,7.61,BCA,4,65,59,48,81,37,70,64,Technology,Building Applications,Problem Solving,Web Development,1,4,Remote,Software Developer,Software Developer,Strong programming and problem-solving profile
+S0509,Sanya,21,7.19,BCA,3,48,56,98,43,49,66,49,Business,Business Analysis,Problem Solving,Data Analysis,3,3,Hybrid,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0510,Ved,18,6.25,B.Sc CS,2,37,54,83,89,89,57,46,AI/ML,Data Analysis,Statistics,Machine Learning,0,3,Hybrid,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0511,Aarav,20,8.86,BCA,4,99,76,81,90,65,80,75,Data Science,Research,Machine Learning,Machine Learning,2,2,On-site,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0512,Shreya,22,9.3,B.Tech IT,3,74,90,92,72,41,75,74,Data Science,Data Analysis,Machine Learning,Python,5,1,On-site,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0513,Neha,20,7.37,BCA,2,59,67,90,50,67,74,83,Research,Model Building,Machine Learning,AI,4,1,Remote,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0514,Neha,19,9.55,B.Tech CSE,2,33,52,100,95,66,56,41,Management,Leadership,Problem Solving,Product Management,0,2,On-site,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0515,Aanya,20,9.26,BCA,3,73,66,100,68,82,78,54,Business,Leadership,Problem Solving,Agile,6,9,Hybrid,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0516,Aarav,19,9.24,B.Tech CE,3,58,51,86,64,78,39,38,Design,User Research,UI Design,UI/UX,3,7,On-site,UI/UX Designer,UI/UX Designer,Strong creativity and communication profile
+S0517,Riya,24,7.65,BCA,3,78,72,86,74,87,75,65,Data Science,Research,Data Analysis,Machine Learning,3,3,On-site,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0518,Neha,22,6.12,B.Sc CS,3,51,59,62,74,51,70,67,Business,Leadership,Project Management,Project Management,1,0,Remote,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0519,Aditya,20,9.32,BCA,3,100,90,61,80,46,78,93,Software Development,Building Applications,Problem Solving,DSA,0,6,Hybrid,Software Developer,Software Developer,Strong programming and problem-solving profile
+S0520,Yash,21,9.13,B.Sc CS,4,49,61,71,70,65,60,61,Cloud Computing,Infrastructure,Linux,Azure,5,11,On-site,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0521,Rahul,20,7.98,B.Tech IT,3,36,58,89,55,66,60,50,Design,User Research,UI Design,UI/UX,1,11,Remote,UI/UX Designer,UI/UX Designer,Strong creativity and communication profile
+S0522,Yash,18,7.41,B.Tech CE,2,100,100,63,78,59,91,96,Data Science,Communication,Communication,Data Analysis,3,10,Hybrid,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0523,Rahul,20,6.67,B.Sc CS,2,75,79,86,67,68,89,77,Data Science,Communication,Problem Solving,Data Analysis,5,10,Hybrid,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0524,Zoya,22,6.38,BCA,4,77,88,51,45,76,77,100,Cloud Computing,Deployment,DevOps,AWS,1,12,Hybrid,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0525,Aarav,20,8.97,B.Sc CS,3,46,75,90,47,57,81,66,Data Science,Communication,Problem Solving,Excel,5,3,Remote,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0526,Diya,22,9.77,B.Tech CSE,4,29,42,64,90,58,75,65,Data Science,Business Analysis,Excel,Business Analysis,6,9,Hybrid,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0527,Arjun,22,6.45,B.Sc CS,3,91,100,56,65,55,95,91,Technology,Security Testing,Cybersecurity,Cybersecurity,0,1,Remote,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0528,Arjun,21,8.41,B.Tech CE,2,36,35,95,85,69,76,35,Business,Business Analysis,Problem Solving,Business Analysis,4,3,On-site,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0529,Ananya,18,6.54,B.Tech CE,2,46,68,62,49,75,55,52,Business,Business Analysis,Excel,Excel,6,3,Hybrid,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0530,Neha,23,9.45,B.Tech CSE,2,59,85,49,71,75,81,85,AI/ML,Data Analysis,Statistics,Machine Learning,4,10,On-site,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0531,Ananya,19,8.3,B.Sc CS,2,62,61,75,79,73,57,46,Software Development,Coding,DSA,DSA,1,0,Hybrid,Software Developer,Software Developer,Strong programming and problem-solving profile
+S0532,Ved,23,7.12,BCA,3,46,73,89,48,52,65,82,Technology,Security Testing,Cybersecurity,Cybersecurity,1,10,On-site,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0533,Rahul,21,7.61,B.Tech CE,3,58,85,95,89,72,67,73,Cloud Computing,Deployment,DevOps,AWS,4,5,Hybrid,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0534,Tanvi,20,7.51,B.Tech IT,2,65,100,47,72,51,88,98,AI/ML,Research,Statistics,Data Science,1,1,Remote,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0535,Sanya,22,9.02,B.Tech CSE,4,59,77,73,57,35,66,53,Design,User Research,Creativity,Design,1,8,Remote,UI/UX Designer,UI/UX Designer,Strong creativity and communication profile
+S0536,Rahul,20,9.09,B.Tech CSE,2,79,98,83,91,90,100,84,Data Science,Research,Machine Learning,Python,2,6,Remote,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0537,Yash,18,9.46,B.Tech CE,2,65,92,65,77,59,77,64,AI/ML,Data Analysis,Python,Data Science,5,0,Remote,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0538,Neha,21,8.33,BCA,3,59,72,70,57,66,63,58,Management,Leadership,Communication,Project Management,4,1,Remote,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0539,Ishaan,23,9.43,B.Tech CE,4,38,37,51,60,90,65,66,AI/ML,Model Building,Deep Learning,Machine Learning,0,0,Hybrid,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0540,Sanya,18,6.48,B.Tech CSE,4,64,82,84,90,86,68,70,AI/ML,Research,Python,Machine Learning,4,3,On-site,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0541,Aditya,20,8.12,B.Tech CSE,4,100,89,74,89,87,90,86,Business,Product Planning,Communication,Project Management,0,3,Remote,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0542,Sanya,23,6.59,B.Sc CS,2,93,65,76,46,56,78,100,AI/ML,Model Building,Deep Learning,Deep Learning,3,9,On-site,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0543,Arjun,21,9.33,B.Tech IT,2,78,57,62,67,45,94,80,AI/ML,Research,Machine Learning,Deep Learning,0,7,On-site,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0544,Rahul,22,7.27,BCA,3,65,68,91,45,64,68,65,Management,Product Planning,Communication,Agile,3,11,Hybrid,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0545,Aanya,23,6.95,B.Tech IT,2,70,60,56,78,52,78,85,AI/ML,Model Building,Python,AI,2,3,Remote,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0546,Krish,21,6.78,B.Tech CSE,3,58,83,84,84,80,73,78,AI/ML,Research,Python,Python,1,8,On-site,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0547,Aarav,23,7.8,B.Tech CE,2,61,61,77,83,49,57,60,Business,Leadership,Communication,Product Management,5,12,Remote,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0548,Meera,24,6.87,B.Sc CS,2,57,75,75,84,42,64,61,Design,Designing Interfaces,UI Design,Figma,6,11,Hybrid,UI/UX Designer,UI/UX Designer,Strong creativity and communication profile
+S0549,Meera,23,7.27,B.Sc CS,4,80,88,66,82,78,72,84,Management,Product Planning,Problem Solving,Agile,4,11,On-site,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0550,Rahul,20,6.78,B.Tech IT,2,67,74,59,82,44,53,84,Technology,Coding,DSA,Programming,5,8,Hybrid,Software Developer,Software Developer,Strong programming and problem-solving profile
+S0551,Yash,22,8.67,B.Sc CS,2,65,82,66,65,72,67,72,Technology,Threat Analysis,Cybersecurity,Networking,0,0,Hybrid,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0552,Aditya,24,7.12,BCA,2,65,87,63,79,70,92,78,Cybersecurity,Threat Analysis,Networking,Cybersecurity,3,4,Remote,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0553,Arjun,18,8.71,B.Tech CSE,4,49,66,76,48,57,96,70,Business,Communication,Communication,Excel,1,0,Hybrid,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0554,Diya,22,7.66,B.Tech CE,4,66,58,79,60,51,77,64,Design,Designing Interfaces,Creativity,UI/UX,3,8,Remote,UI/UX Designer,UI/UX Designer,Strong creativity and communication profile
+S0555,Ananya,19,8.0,B.Tech CE,4,51,69,81,80,64,69,71,Technology,Deployment,Networking,Azure,3,6,Hybrid,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0556,Yash,22,7.42,B.Sc CS,4,63,39,100,66,54,58,39,Management,Product Planning,Project Management,Product Management,3,10,Remote,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0557,Meera,22,7.83,B.Tech CE,2,89,95,62,45,48,74,69,Business,Product Planning,Leadership,Agile,1,8,On-site,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0558,Shreya,22,8.61,B.Tech IT,2,49,71,97,80,100,45,57,Business,Product Planning,Communication,Agile,0,3,Remote,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0559,Diya,24,6.89,B.Sc CS,3,58,98,77,68,60,73,78,AI/ML,Data Analysis,Machine Learning,Python,5,0,Remote,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0560,Meera,23,6.38,B.Sc CS,3,84,89,77,87,79,100,96,Technology,Threat Analysis,Problem Solving,Networking,5,12,Remote,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0561,Aanya,23,8.47,B.Sc CS,3,80,69,60,58,69,62,80,Business,Leadership,Leadership,Project Management,5,7,Hybrid,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0562,Diya,23,6.58,B.Sc CS,3,70,69,77,53,57,71,79,Technology,Coding,DSA,Programming,2,6,Remote,Software Developer,Software Developer,Strong programming and problem-solving profile
+S0563,Arjun,23,7.23,B.Sc CS,3,81,82,100,51,86,79,86,Management,Product Planning,Communication,Product Management,6,11,Remote,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0564,Riya,24,9.7,B.Tech IT,2,47,51,88,70,55,69,57,Research,Model Building,Python,AI,0,7,Hybrid,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0565,Sanya,23,7.09,B.Tech CSE,4,66,53,89,68,59,48,65,Software Development,Building Applications,Problem Solving,DSA,4,0,On-site,Software Developer,Software Developer,Strong programming and problem-solving profile
+S0566,Neha,19,8.59,B.Sc CS,3,42,74,53,40,58,84,82,Data Science,Data Analysis,Machine Learning,Machine Learning,2,5,On-site,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0567,Ananya,18,7.9,B.Tech IT,4,59,60,85,64,90,48,46,Technology,Security Testing,Linux,Networking,6,4,Hybrid,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0568,Tanvi,20,7.52,B.Tech IT,4,41,64,77,57,69,55,49,Design,User Research,Creativity,Design,0,0,Hybrid,UI/UX Designer,UI/UX Designer,Strong creativity and communication profile
+S0569,Shreya,18,9.06,B.Sc CS,4,55,64,98,43,43,70,67,Business,Communication,Communication,Excel,4,11,On-site,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0570,Kavya,23,7.33,BCA,3,92,100,53,57,81,74,83,Data Science,Data Analysis,Python,Python,6,12,Remote,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0571,Ved,19,6.44,B.Tech IT,4,71,100,86,43,59,100,97,Data Science,Communication,Data Analysis,Excel,3,0,Remote,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0572,Aditya,18,6.48,B.Tech CSE,3,37,42,71,87,83,74,42,AI/ML,Research,Deep Learning,AI,5,3,Hybrid,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0573,Shreya,23,8.79,B.Tech CE,2,90,96,87,47,77,81,81,Technology,Threat Analysis,Cybersecurity,Ethical Hacking,2,10,Remote,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0574,Krish,18,6.77,B.Tech CSE,4,81,78,51,43,57,81,90,Cloud Computing,Deployment,Linux,AWS,2,11,Remote,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0575,Yash,21,7.14,B.Tech IT,2,75,74,93,69,42,48,85,Technology,Building Applications,Web Development,DSA,6,6,Hybrid,Software Developer,Software Developer,Strong programming and problem-solving profile
+S0576,Ved,24,7.32,B.Tech IT,4,43,43,78,51,92,48,35,Management,Leadership,Leadership,Product Management,2,11,On-site,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0577,Yash,23,8.16,B.Sc CS,3,57,93,63,75,59,100,75,Business,Communication,Excel,Data Analysis,1,2,Remote,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0578,Aanya,22,7.04,B.Tech CE,4,87,86,60,89,69,85,100,Technology,Infrastructure,Cloud Computing,Azure,4,10,Hybrid,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0579,Ved,19,7.55,B.Sc CS,2,66,67,46,68,35,58,53,Technology,Deployment,Cloud Computing,Azure,1,4,Hybrid,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0580,Aanya,19,8.6,BCA,4,66,74,85,51,44,91,72,Technology,Infrastructure,Linux,AWS,5,4,Hybrid,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0581,Sanya,18,7.94,B.Tech CSE,2,98,96,90,42,73,83,100,Technology,Building Applications,Web Development,DSA,5,6,Hybrid,Software Developer,Software Developer,Strong programming and problem-solving profile
+S0582,Aarav,19,7.4,B.Tech CE,2,48,59,95,63,56,61,66,Cybersecurity,Security Testing,Linux,Networking,4,11,On-site,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0583,Aditya,18,9.64,B.Tech CSE,4,64,69,97,53,77,69,52,Technology,Designing Interfaces,UI Design,Design,3,10,On-site,UI/UX Designer,UI/UX Designer,Strong creativity and communication profile
+S0584,Neha,23,9.7,B.Tech CSE,3,64,68,89,58,60,63,65,Management,Leadership,Communication,Project Management,4,8,Remote,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0585,Ved,19,8.95,BCA,4,98,90,66,82,85,87,85,Design,User Research,Creativity,Figma,2,1,Remote,UI/UX Designer,UI/UX Designer,Strong creativity and communication profile
+S0586,Diya,18,7.59,B.Sc CS,4,85,65,93,71,75,94,68,Data Science,Business Analysis,Data Analysis,Business Analysis,6,6,Remote,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0587,Meera,18,7.28,B.Tech CE,4,39,63,78,64,62,56,53,Cybersecurity,Security Testing,Networking,Ethical Hacking,2,7,Hybrid,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0588,Arjun,18,8.26,B.Tech CE,4,72,87,88,84,57,83,68,Management,Leadership,Problem Solving,Project Management,1,8,On-site,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0589,Tanvi,24,9.53,B.Tech CE,3,47,59,76,61,38,57,82,Technology,Deployment,Linux,AWS,0,11,On-site,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0590,Meera,20,7.85,B.Tech CSE,2,96,65,81,79,55,70,85,Research,Research,Python,Machine Learning,5,4,Remote,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0591,Aarav,21,9.16,B.Tech IT,3,75,77,77,88,45,59,58,Data Science,Research,Machine Learning,Machine Learning,3,8,Remote,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0592,Arjun,20,8.78,B.Tech IT,3,52,76,99,94,54,65,75,Business,Product Planning,Communication,Project Management,1,8,Hybrid,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0593,Ananya,23,9.02,B.Tech CE,2,88,91,94,44,80,84,84,Cloud Computing,Infrastructure,Linux,AWS,4,6,Remote,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0594,Aditya,22,9.26,B.Tech CSE,2,82,50,76,92,46,79,85,Research,Model Building,Mathematics,AI,4,3,On-site,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0595,Tanvi,23,9.63,B.Tech CE,2,55,64,61,79,59,67,62,Technology,Threat Analysis,Problem Solving,Ethical Hacking,3,9,Hybrid,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0596,Rahul,18,6.67,B.Tech CE,4,51,63,62,88,95,60,74,Business,Leadership,Project Management,Agile,1,12,Hybrid,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0597,Ved,24,7.23,B.Tech CE,3,91,94,71,41,61,79,100,Management,Leadership,Project Management,Project Management,2,0,Hybrid,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0598,Ishaan,24,8.38,B.Sc CS,4,62,77,54,59,77,60,58,Management,Product Planning,Communication,Agile,0,12,Hybrid,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0599,Ishaan,20,8.03,B.Tech CSE,4,93,100,67,89,84,100,84,AI/ML,Data Analysis,Data Analysis,Python,2,5,Hybrid,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0600,Shreya,18,6.6,B.Tech CE,2,83,95,45,42,89,81,100,AI/ML,Model Building,Python,Deep Learning,5,1,Hybrid,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0601,Zoya,19,6.36,B.Sc CS,3,52,78,55,44,39,62,64,Business,Communication,Problem Solving,Excel,4,11,Remote,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0602,Rahul,18,6.84,BCA,4,73,62,51,56,76,68,88,Technology,Deployment,Networking,Cloud Computing,4,8,Remote,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0603,Aarav,21,8.93,BCA,3,59,68,78,63,83,63,37,Data Science,Business Analysis,Problem Solving,Excel,1,12,On-site,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0604,Zoya,24,7.8,B.Sc CS,2,68,52,58,95,66,63,58,Data Science,Research,Data Analysis,Data Science,2,11,Hybrid,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0605,Shreya,22,7.9,B.Tech CSE,3,49,62,81,78,61,75,41,Technology,Threat Analysis,Networking,Cybersecurity,3,11,Remote,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0606,Rahul,21,6.65,B.Sc CS,3,35,48,84,87,42,58,50,Business,Communication,Excel,Business Analysis,2,1,Hybrid,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0607,Tanvi,23,6.78,B.Sc CS,4,87,98,65,79,58,94,90,Technology,Deployment,DevOps,Azure,1,5,On-site,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0608,Aarav,20,8.67,B.Tech CSE,4,70,74,75,40,55,62,58,Cybersecurity,Threat Analysis,Cybersecurity,Cybersecurity,0,9,Hybrid,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0609,Rahul,22,8.77,B.Tech CE,4,53,63,80,54,57,66,42,Technology,Threat Analysis,Linux,Cybersecurity,4,2,Remote,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0610,Neha,22,8.93,B.Sc CS,4,69,55,81,46,43,90,91,Research,Research,Machine Learning,Machine Learning,0,12,Remote,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0611,Tanvi,24,7.67,BCA,3,47,39,55,70,90,43,62,Research,Model Building,Machine Learning,AI,3,6,Hybrid,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0612,Arjun,24,7.66,BCA,3,68,87,93,60,75,57,65,Management,Product Planning,Project Management,Agile,2,2,Remote,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0613,Diya,23,9.78,B.Tech CSE,3,78,82,82,64,74,79,71,Technology,Designing Interfaces,UI Design,Design,2,5,Remote,UI/UX Designer,UI/UX Designer,Strong creativity and communication profile
+S0614,Riya,18,9.78,B.Tech CE,3,75,75,57,93,52,50,63,Design,Designing Interfaces,Figma,Design,5,7,Hybrid,UI/UX Designer,UI/UX Designer,Strong creativity and communication profile
+S0615,Rahul,24,9.21,B.Tech IT,3,91,92,51,42,58,69,76,Cybersecurity,Threat Analysis,Networking,Ethical Hacking,2,3,On-site,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0616,Riya,21,9.18,B.Tech IT,2,81,84,90,50,72,77,89,Software Development,Coding,DSA,DSA,1,7,Remote,Software Developer,Software Developer,Strong programming and problem-solving profile
+S0617,Ved,20,6.45,BCA,4,77,99,77,66,46,91,77,Cloud Computing,Deployment,Cloud Computing,AWS,0,2,On-site,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0618,Sanya,18,9.33,B.Tech CSE,3,58,69,85,41,84,57,56,Data Science,Data Analysis,Data Analysis,Python,3,11,Hybrid,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0619,Meera,20,8.65,B.Tech CE,2,52,73,65,66,49,83,68,Technology,Threat Analysis,Cybersecurity,Networking,6,10,On-site,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0620,Meera,19,7.3,B.Sc CS,4,77,86,92,64,55,90,83,Management,Product Planning,Leadership,Project Management,1,7,Hybrid,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0621,Yash,21,8.5,B.Tech IT,3,81,68,85,51,65,44,76,Software Development,Building Applications,Programming,DSA,3,7,Hybrid,Software Developer,Software Developer,Strong programming and problem-solving profile
+S0622,Zoya,21,8.26,BCA,4,74,76,79,64,45,88,82,Technology,User Research,UX Research,Figma,5,5,On-site,UI/UX Designer,UI/UX Designer,Strong creativity and communication profile
+S0623,Rahul,24,7.02,B.Sc CS,3,82,69,58,60,83,92,92,Design,Designing Interfaces,UX Research,Figma,4,11,On-site,UI/UX Designer,UI/UX Designer,Strong creativity and communication profile
+S0624,Nikhil,21,7.5,BCA,2,77,70,87,61,85,100,76,AI/ML,Model Building,Machine Learning,Deep Learning,2,1,Remote,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0625,Nikhil,18,7.79,BCA,4,72,45,91,55,44,79,73,AI/ML,Research,Mathematics,Deep Learning,5,3,Remote,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0626,Riya,22,6.27,BCA,4,55,76,64,65,84,66,56,Business,Business Analysis,Data Analysis,Business Analysis,2,5,Hybrid,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0627,Meera,21,6.35,BCA,4,99,100,49,81,49,76,100,Software Development,Building Applications,Problem Solving,Web Development,2,6,On-site,Software Developer,Software Developer,Strong programming and problem-solving profile
+S0628,Nikhil,23,8.78,BCA,2,45,68,83,51,51,47,65,Business,Leadership,Leadership,Agile,4,6,On-site,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0629,Ananya,22,9.07,BCA,4,58,59,98,65,71,57,33,Management,Leadership,Problem Solving,Agile,2,1,Remote,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0630,Tanvi,24,8.34,BCA,3,85,99,97,45,44,81,85,Business,Communication,Problem Solving,Business Analysis,0,7,Hybrid,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0631,Diya,20,7.36,B.Tech IT,3,53,41,81,74,78,45,34,Technology,User Research,UI Design,Design,0,5,On-site,UI/UX Designer,UI/UX Designer,Strong creativity and communication profile
+S0632,Rahul,20,7.31,BCA,4,93,86,56,45,69,70,84,Software Development,Building Applications,Programming,DSA,2,5,Remote,Software Developer,Software Developer,Strong programming and problem-solving profile
+S0633,Diya,23,6.98,B.Tech IT,3,71,91,77,86,40,86,98,Cybersecurity,Security Testing,Cybersecurity,Networking,4,8,On-site,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0634,Tanvi,23,6.17,BCA,2,83,85,81,70,48,100,100,Research,Research,Python,Deep Learning,1,0,Hybrid,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0635,Neha,19,6.24,B.Tech CE,4,61,69,83,90,75,65,61,Technology,Threat Analysis,Cybersecurity,Ethical Hacking,3,7,On-site,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0636,Diya,23,7.48,BCA,2,81,69,67,92,63,58,93,Software Development,Building Applications,DSA,DSA,1,11,On-site,Software Developer,Software Developer,Strong programming and problem-solving profile
+S0637,Yash,19,8.37,B.Sc CS,3,64,73,79,75,78,66,50,Technology,Designing Interfaces,Creativity,Design,5,7,Remote,UI/UX Designer,UI/UX Designer,Strong creativity and communication profile
+S0638,Yash,20,6.68,B.Tech CSE,4,69,82,91,94,42,78,89,Data Science,Communication,Problem Solving,Business Analysis,3,9,Hybrid,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0639,Ved,21,6.86,BCA,3,56,74,100,93,83,76,73,Technology,User Research,Figma,UI/UX,6,2,Hybrid,UI/UX Designer,UI/UX Designer,Strong creativity and communication profile
+S0640,Riya,22,8.48,BCA,3,61,62,66,88,64,53,56,Cloud Computing,Infrastructure,Linux,AWS,4,9,On-site,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0641,Shreya,23,6.35,B.Tech CE,2,100,100,71,41,55,97,97,AI/ML,Data Analysis,Statistics,Data Science,2,11,Remote,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0642,Sanya,19,8.6,BCA,2,69,84,53,58,39,100,69,Cybersecurity,Threat Analysis,Networking,Ethical Hacking,6,5,Remote,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0643,Aditya,24,7.58,B.Tech CE,4,73,59,92,42,78,95,96,AI/ML,Model Building,Mathematics,Deep Learning,6,11,Remote,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0644,Ananya,19,9.22,B.Sc CS,2,54,72,70,85,67,78,94,Cloud Computing,Deployment,DevOps,Cloud Computing,2,2,Remote,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0645,Neha,20,8.62,B.Tech CE,3,56,55,74,81,91,48,72,Management,Leadership,Communication,Product Management,1,8,Hybrid,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0646,Shreya,23,7.67,B.Tech CE,2,78,77,68,85,53,56,63,Software Development,Coding,DSA,Web Development,2,10,Remote,Software Developer,Software Developer,Strong programming and problem-solving profile
+S0647,Zoya,19,9.7,B.Tech CSE,4,72,58,82,40,51,57,87,Technology,Building Applications,Web Development,Web Development,5,2,On-site,Software Developer,Software Developer,Strong programming and problem-solving profile
+S0648,Ishaan,19,6.57,B.Sc CS,4,68,78,77,40,87,74,45,Business,Product Planning,Problem Solving,Project Management,3,9,On-site,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0649,Tanvi,18,7.03,B.Sc CS,4,89,92,57,63,77,67,98,Software Development,Coding,Web Development,Programming,4,3,Remote,Software Developer,Software Developer,Strong programming and problem-solving profile
+S0650,Ved,20,6.35,B.Tech CSE,4,53,57,89,85,64,49,57,Cloud Computing,Infrastructure,Networking,AWS,1,3,Remote,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0651,Sanya,18,7.81,B.Tech IT,4,62,82,100,43,63,87,63,Business,Leadership,Problem Solving,Agile,0,9,Hybrid,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0652,Krish,21,8.4,B.Tech CE,4,67,90,85,79,83,84,69,AI/ML,Research,Data Analysis,Data Science,6,8,Remote,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0653,Neha,22,7.79,B.Tech CSE,2,79,63,69,92,63,53,58,Design,User Research,Creativity,UI/UX,6,7,Hybrid,UI/UX Designer,UI/UX Designer,Strong creativity and communication profile
+S0654,Ananya,23,7.14,B.Sc CS,2,45,79,59,53,54,73,71,Cybersecurity,Threat Analysis,Linux,Cybersecurity,6,6,Remote,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0655,Shreya,24,9.17,B.Tech CE,2,76,87,78,70,76,100,100,Technology,Threat Analysis,Cybersecurity,Ethical Hacking,2,7,Hybrid,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0656,Arjun,21,8.91,B.Tech IT,4,88,100,82,40,83,100,91,Business,Business Analysis,Problem Solving,Excel,6,5,Remote,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0657,Sanya,24,7.04,B.Tech IT,2,78,67,93,89,82,66,70,Design,User Research,Figma,Design,4,7,Remote,UI/UX Designer,UI/UX Designer,Strong creativity and communication profile
+S0658,Neha,20,8.04,BCA,3,100,96,67,78,72,95,77,Business,Communication,Data Analysis,Data Analysis,0,5,On-site,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0659,Yash,22,8.9,B.Tech CE,4,45,67,72,76,47,71,44,Data Science,Business Analysis,Data Analysis,Business Analysis,6,12,On-site,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0660,Neha,19,8.58,B.Tech CE,3,78,76,68,63,55,70,67,Design,Designing Interfaces,UI Design,Design,3,6,Hybrid,UI/UX Designer,UI/UX Designer,Strong creativity and communication profile
+S0661,Ved,21,7.07,B.Tech CE,4,63,44,90,63,41,54,60,Business,Product Planning,Communication,Agile,6,1,On-site,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0662,Sanya,21,9.38,B.Tech CSE,4,64,91,74,79,76,80,81,Technology,Security Testing,Linux,Ethical Hacking,4,5,Hybrid,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0663,Neha,21,6.57,B.Tech CSE,4,53,57,68,40,74,65,55,Data Science,Communication,Data Analysis,Data Analysis,2,11,On-site,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0664,Aditya,20,9.31,B.Tech CSE,4,48,61,64,51,41,55,51,Cybersecurity,Security Testing,Cybersecurity,Cybersecurity,3,4,Remote,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0665,Riya,18,7.7,BCA,2,55,56,73,47,88,97,84,AI/ML,Research,Python,Machine Learning,1,8,On-site,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0666,Aditya,24,7.93,BCA,3,50,51,76,87,73,65,68,Data Science,Research,Python,Python,3,12,Hybrid,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0667,Riya,21,6.06,B.Tech CE,4,55,62,70,93,39,60,55,Data Science,Business Analysis,Data Analysis,Business Analysis,1,9,Remote,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0668,Meera,20,8.35,B.Tech CSE,3,69,75,89,70,83,82,80,Cybersecurity,Security Testing,Linux,Ethical Hacking,6,12,On-site,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0669,Krish,22,7.22,B.Tech IT,3,57,93,55,41,66,72,83,Cybersecurity,Threat Analysis,Networking,Ethical Hacking,6,2,Hybrid,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0670,Kavya,18,7.6,B.Tech IT,2,91,93,83,86,68,72,84,Technology,Building Applications,Web Development,Programming,3,2,On-site,Software Developer,Software Developer,Strong programming and problem-solving profile
+S0671,Shreya,21,8.85,B.Sc CS,2,90,79,61,48,55,73,78,Software Development,Coding,Problem Solving,DSA,1,10,Remote,Software Developer,Software Developer,Strong programming and problem-solving profile
+S0672,Neha,23,9.7,B.Sc CS,4,97,93,84,46,50,92,100,AI/ML,Data Analysis,Data Analysis,Data Science,2,10,Remote,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0673,Neha,18,8.17,BCA,3,62,86,57,51,35,61,67,Software Development,Building Applications,Web Development,DSA,3,9,Hybrid,Software Developer,Software Developer,Strong programming and problem-solving profile
+S0674,Ved,21,8.52,B.Tech CE,4,51,69,100,72,65,50,48,Management,Product Planning,Problem Solving,Project Management,5,0,On-site,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0675,Sanya,21,8.1,B.Tech IT,4,47,60,52,47,70,70,61,Cybersecurity,Threat Analysis,Linux,Cybersecurity,6,10,Remote,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0676,Nikhil,22,6.88,B.Sc CS,2,74,63,83,89,44,63,88,Technology,Coding,Programming,Programming,1,10,On-site,Software Developer,Software Developer,Strong programming and problem-solving profile
+S0677,Riya,22,9.69,BCA,3,86,92,84,67,89,95,100,Research,Model Building,Deep Learning,Machine Learning,0,4,On-site,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0678,Riya,24,6.61,BCA,3,44,52,93,66,43,50,80,Cloud Computing,Infrastructure,Networking,AWS,1,4,Remote,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0679,Tanvi,20,7.99,B.Sc CS,3,43,49,88,49,78,53,57,Business,Communication,Problem Solving,Business Analysis,4,11,On-site,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0680,Ananya,23,7.77,B.Sc CS,2,40,76,100,86,61,70,56,Management,Leadership,Leadership,Agile,0,1,On-site,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0681,Krish,23,7.93,BCA,4,73,71,98,76,61,49,51,Technology,User Research,UI Design,UI/UX,0,11,Hybrid,UI/UX Designer,UI/UX Designer,Strong creativity and communication profile
+S0682,Yash,21,8.31,BCA,2,100,74,82,67,77,91,87,AI/ML,Model Building,Python,Machine Learning,6,3,Hybrid,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0683,Riya,24,9.06,BCA,4,54,71,99,90,63,99,84,Business,Business Analysis,Data Analysis,Business Analysis,5,5,Remote,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0684,Krish,21,8.98,B.Tech CE,3,54,87,74,94,51,70,88,Technology,Infrastructure,Linux,Cloud Computing,6,8,On-site,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0685,Zoya,22,8.81,B.Tech CSE,3,74,79,66,100,66,85,60,Technology,Designing Interfaces,UI Design,Design,3,5,On-site,UI/UX Designer,UI/UX Designer,Strong creativity and communication profile
+S0686,Nikhil,24,6.61,B.Tech CSE,3,78,100,79,52,61,100,100,Business,Product Planning,Leadership,Agile,2,8,On-site,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0687,Zoya,23,7.54,B.Tech CE,2,96,76,70,79,79,70,83,Technology,Deployment,DevOps,AWS,3,1,On-site,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0688,Arjun,23,9.77,B.Tech IT,3,100,84,65,54,63,98,79,Cloud Computing,Infrastructure,Linux,AWS,3,10,Remote,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0689,Yash,19,7.57,B.Sc CS,4,45,50,46,94,74,61,69,Technology,Threat Analysis,Cybersecurity,Ethical Hacking,6,5,Hybrid,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0690,Ved,22,6.49,B.Sc CS,4,73,89,70,60,69,74,57,Data Science,Communication,Communication,Data Analysis,1,11,Hybrid,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0691,Diya,18,8.13,B.Sc CS,4,87,77,48,69,74,87,96,AI/ML,Research,Mathematics,AI,1,1,On-site,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0692,Riya,19,8.51,B.Tech CE,4,48,52,68,97,36,59,65,Technology,User Research,UX Research,Design,6,8,Hybrid,UI/UX Designer,UI/UX Designer,Strong creativity and communication profile
+S0693,Zoya,18,8.01,B.Tech CSE,4,81,97,45,79,38,95,100,Cybersecurity,Security Testing,Linux,Cybersecurity,0,10,Hybrid,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0694,Arjun,24,7.3,B.Tech IT,3,53,66,70,76,79,95,86,AI/ML,Data Analysis,Machine Learning,Data Science,3,1,Remote,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0695,Tanvi,20,6.08,B.Sc CS,2,64,68,67,81,75,60,88,Cloud Computing,Deployment,Cloud Computing,AWS,0,8,Remote,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0696,Zoya,21,6.69,B.Tech CSE,3,77,66,46,91,71,71,81,Software Development,Coding,DSA,Programming,1,7,On-site,Software Developer,Software Developer,Strong programming and problem-solving profile
+S0697,Nikhil,23,6.69,B.Sc CS,2,68,97,73,41,74,72,78,Cybersecurity,Threat Analysis,Linux,Ethical Hacking,1,9,Hybrid,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0698,Neha,19,7.39,B.Tech CSE,3,100,100,82,90,78,100,79,Business,Leadership,Communication,Project Management,0,7,On-site,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0699,Ishaan,20,7.22,BCA,2,65,99,86,60,68,95,100,AI/ML,Research,Machine Learning,Data Science,3,1,Hybrid,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0700,Aanya,22,9.16,B.Tech CSE,2,76,80,80,70,74,76,95,Technology,Coding,DSA,Programming,0,8,Remote,Software Developer,Software Developer,Strong programming and problem-solving profile
+S0701,Tanvi,20,8.59,B.Tech IT,2,83,68,67,74,38,78,83,Software Development,Building Applications,Problem Solving,DSA,5,5,Remote,Software Developer,Software Developer,Strong programming and problem-solving profile
+S0702,Aarav,19,8.51,B.Tech CE,2,79,79,85,79,35,71,94,Research,Model Building,Deep Learning,Deep Learning,0,2,Remote,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0703,Rahul,23,6.04,BCA,3,90,97,72,83,71,100,97,Research,Model Building,Mathematics,Deep Learning,4,0,On-site,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0704,Aditya,19,8.04,B.Tech CSE,4,57,48,94,84,49,43,39,Data Science,Communication,Problem Solving,Data Analysis,2,4,On-site,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0705,Tanvi,18,7.78,B.Tech IT,2,40,55,57,45,70,66,75,Cloud Computing,Infrastructure,DevOps,AWS,0,12,On-site,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0706,Tanvi,24,9.7,B.Tech CSE,4,69,79,68,68,82,66,78,AI/ML,Data Analysis,Python,Python,2,4,Remote,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0707,Aditya,19,6.7,B.Tech CSE,3,68,87,99,52,60,74,68,Technology,Designing Interfaces,Figma,UI/UX,6,3,On-site,UI/UX Designer,UI/UX Designer,Strong creativity and communication profile
+S0708,Ved,18,8.35,B.Tech CSE,4,72,82,80,60,38,71,80,Technology,Deployment,Cloud Computing,AWS,0,10,Remote,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0709,Yash,22,6.28,BCA,4,59,87,48,92,59,81,66,Technology,Building Applications,Web Development,Web Development,5,3,On-site,Software Developer,Software Developer,Strong programming and problem-solving profile
+S0710,Kavya,19,7.09,B.Tech CSE,3,82,90,98,69,77,100,78,Management,Product Planning,Problem Solving,Agile,0,6,Hybrid,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0711,Ishaan,21,7.6,BCA,3,58,60,90,74,89,52,64,Technology,Threat Analysis,Problem Solving,Networking,2,5,Hybrid,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0712,Sanya,22,9.28,BCA,3,68,54,74,53,80,62,50,Data Science,Business Analysis,Excel,Business Analysis,3,1,On-site,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0713,Rahul,19,9.58,B.Tech IT,4,72,63,68,53,71,69,59,Business,Leadership,Leadership,Project Management,5,10,On-site,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0714,Arjun,24,9.54,B.Tech CE,4,93,100,95,91,47,86,100,Cybersecurity,Security Testing,Networking,Cybersecurity,0,0,Remote,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0715,Nikhil,22,9.46,B.Sc CS,3,52,64,73,61,82,42,48,Technology,User Research,UX Research,Figma,2,1,On-site,UI/UX Designer,UI/UX Designer,Strong creativity and communication profile
+S0716,Shreya,23,9.74,B.Tech CSE,2,46,65,52,74,74,70,62,Cybersecurity,Threat Analysis,Networking,Cybersecurity,1,6,Hybrid,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0717,Diya,21,9.4,BCA,4,67,98,60,77,79,100,83,Data Science,Communication,Communication,Excel,0,2,Remote,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0718,Meera,23,9.01,B.Tech IT,3,95,100,54,47,85,100,100,Technology,Infrastructure,DevOps,AWS,2,4,Remote,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0719,Sanya,21,7.28,B.Tech CE,4,61,87,65,50,38,86,87,Technology,Infrastructure,Networking,Cloud Computing,0,2,On-site,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0720,Riya,20,7.39,B.Sc CS,3,69,90,69,52,65,81,99,Technology,Building Applications,Problem Solving,Web Development,5,4,On-site,Software Developer,Software Developer,Strong programming and problem-solving profile
+S0721,Arjun,24,8.9,B.Tech CSE,2,89,69,50,68,77,72,86,AI/ML,Research,Python,Machine Learning,4,12,Remote,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0722,Sanya,23,9.32,B.Tech IT,4,31,72,45,87,86,54,52,Data Science,Data Analysis,Statistics,Python,5,1,Remote,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0723,Neha,23,8.01,BCA,2,77,86,72,90,78,90,94,AI/ML,Data Analysis,Machine Learning,Data Science,5,10,On-site,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0724,Ishaan,23,6.47,B.Tech IT,2,73,87,45,45,46,67,88,Software Development,Building Applications,Problem Solving,DSA,3,10,On-site,Software Developer,Software Developer,Strong programming and problem-solving profile
+S0725,Tanvi,18,8.49,B.Tech CE,3,91,92,85,58,48,84,94,Cloud Computing,Infrastructure,Cloud Computing,AWS,3,5,On-site,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0726,Yash,24,9.48,B.Tech CE,4,100,77,88,88,80,86,79,Software Development,Building Applications,DSA,Web Development,2,11,Hybrid,Software Developer,Software Developer,Strong programming and problem-solving profile
+S0727,Diya,18,8.63,BCA,3,77,85,90,68,69,87,73,Technology,User Research,Figma,Figma,6,7,Hybrid,UI/UX Designer,UI/UX Designer,Strong creativity and communication profile
+S0728,Riya,20,6.05,B.Tech CSE,2,60,67,46,95,43,74,70,Cybersecurity,Security Testing,Networking,Cybersecurity,3,7,Remote,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0729,Shreya,22,8.75,BCA,3,60,59,76,65,45,63,76,Cloud Computing,Deployment,Cloud Computing,Azure,0,1,Hybrid,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0730,Meera,23,6.6,B.Tech CE,4,83,77,72,73,77,96,81,Management,Product Planning,Leadership,Agile,2,5,On-site,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0731,Kavya,19,9.59,B.Tech CSE,3,79,85,92,80,39,77,100,Technology,User Research,Creativity,Design,6,5,On-site,UI/UX Designer,UI/UX Designer,Strong creativity and communication profile
+S0732,Shreya,18,7.19,B.Tech IT,3,63,63,85,76,49,75,67,AI/ML,Research,Python,AI,3,7,On-site,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0733,Aanya,21,6.94,B.Tech IT,3,59,56,94,52,85,61,58,Technology,Deployment,Linux,Azure,2,7,Hybrid,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0734,Meera,19,9.0,BCA,4,88,100,83,78,42,96,87,AI/ML,Research,Deep Learning,Machine Learning,1,4,Remote,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0735,Ved,19,8.26,B.Tech CE,2,100,88,68,69,84,100,91,Technology,Building Applications,DSA,DSA,5,9,Hybrid,Software Developer,Software Developer,Strong programming and problem-solving profile
+S0736,Nikhil,19,7.2,BCA,4,45,62,46,47,38,70,73,Cloud Computing,Deployment,Networking,Azure,1,5,On-site,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0737,Aditya,18,6.53,B.Tech IT,4,91,88,81,88,71,75,100,Software Development,Coding,Programming,Web Development,2,5,Remote,Software Developer,Software Developer,Strong programming and problem-solving profile
+S0738,Ved,24,6.34,B.Tech CSE,3,52,73,81,74,38,85,77,Business,Business Analysis,Problem Solving,Business Analysis,1,0,On-site,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0739,Neha,20,7.47,BCA,2,51,55,47,42,49,60,60,Technology,Building Applications,Programming,Programming,5,11,Hybrid,Software Developer,Software Developer,Strong programming and problem-solving profile
+S0740,Yash,20,7.93,B.Tech CSE,3,41,56,47,53,49,58,73,Data Science,Data Analysis,Python,Machine Learning,5,9,Hybrid,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0741,Neha,20,7.49,B.Tech CE,3,85,89,69,50,88,74,91,Cloud Computing,Deployment,DevOps,AWS,1,1,Remote,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0742,Meera,20,7.76,B.Tech CSE,4,46,56,100,76,82,77,55,Data Science,Business Analysis,Communication,Excel,0,3,Remote,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0743,Diya,21,7.82,B.Sc CS,3,71,73,100,75,81,56,72,Design,Designing Interfaces,UI Design,UI/UX,6,0,On-site,UI/UX Designer,UI/UX Designer,Strong creativity and communication profile
+S0744,Ishaan,23,6.72,BCA,4,50,64,45,59,63,45,50,Technology,Coding,DSA,Web Development,5,0,Hybrid,Software Developer,Software Developer,Strong programming and problem-solving profile
+S0745,Aarav,21,6.66,B.Tech IT,2,59,56,61,69,86,69,65,Software Development,Building Applications,DSA,Web Development,0,11,On-site,Software Developer,Software Developer,Strong programming and problem-solving profile
+S0746,Sanya,21,6.67,B.Tech IT,4,40,51,61,65,83,49,35,Business,Product Planning,Problem Solving,Agile,2,11,Hybrid,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0747,Yash,24,9.26,B.Sc CS,4,50,68,62,95,47,72,80,Research,Model Building,Python,Deep Learning,2,1,On-site,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0748,Arjun,20,8.79,B.Tech CE,3,86,76,68,76,77,90,82,Design,User Research,Creativity,Figma,2,12,Hybrid,UI/UX Designer,UI/UX Designer,Strong creativity and communication profile
+S0749,Arjun,20,9.51,BCA,3,100,100,79,66,58,100,100,Cybersecurity,Security Testing,Cybersecurity,Ethical Hacking,6,10,Remote,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0750,Rahul,18,9.76,B.Sc CS,2,71,91,87,59,87,92,77,Design,Designing Interfaces,Creativity,Design,5,2,On-site,UI/UX Designer,UI/UX Designer,Strong creativity and communication profile
+S0751,Riya,19,8.19,BCA,4,100,88,52,60,81,100,100,AI/ML,Model Building,Mathematics,Machine Learning,6,11,Remote,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0752,Ishaan,22,8.43,B.Tech CSE,2,73,88,54,44,79,95,90,Software Development,Coding,DSA,DSA,1,2,On-site,Software Developer,Software Developer,Strong programming and problem-solving profile
+S0753,Neha,21,7.42,B.Tech CE,3,47,57,52,67,57,63,73,AI/ML,Data Analysis,Machine Learning,Python,3,5,Hybrid,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0754,Nikhil,23,7.86,B.Tech IT,3,84,87,69,88,69,73,66,Software Development,Building Applications,Programming,Web Development,2,8,Remote,Software Developer,Software Developer,Strong programming and problem-solving profile
+S0755,Ved,24,8.68,BCA,2,48,68,69,87,56,60,85,AI/ML,Data Analysis,Python,Machine Learning,1,9,On-site,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0756,Krish,22,6.45,B.Sc CS,3,100,79,77,51,64,73,91,Software Development,Building Applications,DSA,DSA,0,4,On-site,Software Developer,Software Developer,Strong programming and problem-solving profile
+S0757,Aarav,21,8.95,B.Tech CSE,3,61,78,62,100,39,66,87,Design,User Research,UX Research,UI/UX,2,10,On-site,UI/UX Designer,UI/UX Designer,Strong creativity and communication profile
+S0758,Aarav,21,7.89,BCA,2,69,83,100,47,48,52,52,Management,Product Planning,Project Management,Project Management,0,4,Hybrid,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0759,Ananya,18,6.62,B.Sc CS,2,35,43,69,82,57,65,59,Business,Communication,Problem Solving,Data Analysis,2,7,Remote,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0760,Aarav,20,6.23,B.Tech IT,2,90,77,80,42,49,87,85,Technology,Security Testing,Cybersecurity,Cybersecurity,2,3,Hybrid,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0761,Ved,24,9.05,B.Tech CSE,4,82,57,75,53,41,65,81,AI/ML,Model Building,Python,Deep Learning,4,1,On-site,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0762,Aanya,24,7.22,BCA,2,68,76,85,63,49,85,72,Cybersecurity,Threat Analysis,Problem Solving,Networking,4,3,On-site,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0763,Meera,21,8.94,BCA,4,89,100,71,81,90,100,78,Cybersecurity,Threat Analysis,Networking,Ethical Hacking,0,11,Remote,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0764,Neha,20,9.25,BCA,4,76,78,62,69,76,81,88,Technology,Building Applications,Problem Solving,Web Development,2,1,On-site,Software Developer,Software Developer,Strong programming and problem-solving profile
+S0765,Tanvi,19,7.19,B.Tech CE,2,82,81,93,80,48,62,68,Business,Leadership,Problem Solving,Product Management,6,5,On-site,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0766,Nikhil,23,8.06,B.Tech CE,2,60,81,80,82,77,65,55,Data Science,Business Analysis,Communication,Data Analysis,5,4,On-site,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0767,Yash,21,8.04,B.Tech CSE,3,72,48,86,91,66,69,67,AI/ML,Research,Python,Deep Learning,6,8,Hybrid,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0768,Ishaan,20,6.19,BCA,4,56,73,61,71,64,66,62,Technology,Coding,Web Development,Web Development,3,5,Remote,Software Developer,Software Developer,Strong programming and problem-solving profile
+S0769,Ved,20,6.48,B.Tech IT,4,45,58,93,91,38,58,54,Technology,Security Testing,Networking,Ethical Hacking,4,0,Remote,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0770,Arjun,18,8.1,B.Tech CE,2,65,68,72,55,49,74,78,Data Science,Research,Statistics,Machine Learning,4,0,Remote,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0771,Zoya,19,9.39,B.Tech CSE,3,80,100,76,47,41,84,100,Data Science,Data Analysis,Statistics,Machine Learning,2,6,On-site,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0772,Zoya,24,7.44,B.Sc CS,3,68,76,58,94,40,86,86,Business,Communication,Excel,Data Analysis,2,5,Remote,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0773,Riya,19,8.99,B.Tech CSE,2,83,100,87,78,54,76,71,Management,Leadership,Project Management,Project Management,1,11,Hybrid,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0774,Yash,20,7.37,B.Tech IT,3,93,84,46,83,71,69,69,Research,Research,Mathematics,Machine Learning,3,4,Hybrid,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0775,Zoya,22,9.08,B.Tech IT,3,81,76,61,70,45,70,74,Research,Model Building,Machine Learning,Machine Learning,5,2,Remote,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0776,Kavya,21,7.18,B.Sc CS,2,59,71,61,68,44,58,62,Software Development,Coding,Programming,Programming,5,12,On-site,Software Developer,Software Developer,Strong programming and problem-solving profile
+S0777,Ananya,20,9.11,B.Tech CSE,4,80,69,72,50,50,57,74,Cybersecurity,Threat Analysis,Cybersecurity,Ethical Hacking,1,2,On-site,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0778,Riya,19,6.63,BCA,2,42,68,55,89,52,69,59,Cybersecurity,Security Testing,Cybersecurity,Ethical Hacking,6,4,Hybrid,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0779,Aarav,20,7.75,BCA,4,73,81,52,85,50,78,68,Research,Research,Mathematics,AI,4,5,On-site,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0780,Aditya,22,9.78,B.Tech CE,2,76,83,76,50,67,83,77,Data Science,Communication,Excel,Excel,2,0,Hybrid,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0781,Meera,21,6.93,B.Tech IT,2,40,55,86,89,87,69,51,Management,Leadership,Project Management,Project Management,3,11,Hybrid,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0782,Meera,20,6.2,BCA,3,69,47,77,58,50,76,52,Technology,Designing Interfaces,Creativity,Figma,6,8,On-site,UI/UX Designer,UI/UX Designer,Strong creativity and communication profile
+S0783,Arjun,23,8.7,B.Tech CE,2,59,40,72,61,54,44,64,Business,Product Planning,Problem Solving,Product Management,3,6,Hybrid,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0784,Tanvi,18,8.53,B.Sc CS,4,69,72,80,43,98,71,59,Business,Product Planning,Project Management,Project Management,5,11,Hybrid,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0785,Aanya,18,7.15,B.Tech CSE,2,45,71,57,45,74,54,67,Technology,Infrastructure,DevOps,AWS,3,8,On-site,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0786,Sanya,19,9.51,BCA,2,40,53,55,94,37,54,79,Cloud Computing,Deployment,Networking,Cloud Computing,5,5,Hybrid,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0787,Yash,22,8.59,B.Sc CS,2,98,90,92,61,75,90,99,Cloud Computing,Infrastructure,DevOps,Azure,2,5,On-site,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0788,Ved,19,9.21,B.Tech CSE,2,83,69,82,59,86,91,83,Technology,Infrastructure,Cloud Computing,Cloud Computing,4,8,Hybrid,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0789,Aditya,24,7.19,B.Tech IT,3,78,88,78,59,40,79,65,Data Science,Communication,Data Analysis,Excel,3,0,Hybrid,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0790,Kavya,20,6.92,B.Tech CSE,3,53,44,87,82,60,58,50,Design,User Research,Figma,UI/UX,0,1,Remote,UI/UX Designer,UI/UX Designer,Strong creativity and communication profile
+S0791,Diya,18,6.51,B.Tech CE,4,75,57,76,45,85,67,60,Technology,Coding,Programming,DSA,2,5,Remote,Software Developer,Software Developer,Strong programming and problem-solving profile
+S0792,Ananya,20,8.25,B.Sc CS,4,76,79,84,40,87,99,91,Software Development,Building Applications,Problem Solving,DSA,3,9,Hybrid,Software Developer,Software Developer,Strong programming and problem-solving profile
+S0793,Diya,23,7.8,BCA,3,100,85,76,78,49,100,94,Technology,Threat Analysis,Problem Solving,Networking,6,3,Hybrid,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0794,Ananya,19,6.41,BCA,2,55,57,68,90,44,47,48,Design,Designing Interfaces,Creativity,Figma,5,5,On-site,UI/UX Designer,UI/UX Designer,Strong creativity and communication profile
+S0795,Aanya,20,6.59,B.Tech CSE,3,100,88,71,47,76,100,100,AI/ML,Model Building,Python,Deep Learning,3,2,Hybrid,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0796,Neha,24,8.15,B.Tech CSE,2,94,100,100,95,65,89,80,Business,Leadership,Project Management,Product Management,3,5,Remote,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0797,Aarav,23,7.37,B.Tech CE,4,57,65,83,71,52,70,55,Technology,Building Applications,Programming,DSA,3,12,On-site,Software Developer,Software Developer,Strong programming and problem-solving profile
+S0798,Tanvi,22,8.33,B.Sc CS,2,58,53,88,82,89,82,86,Research,Model Building,Mathematics,AI,4,8,Hybrid,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0799,Zoya,22,6.88,B.Tech CE,4,47,54,57,66,84,55,36,Business,Leadership,Problem Solving,Project Management,5,0,Remote,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0800,Aarav,21,6.18,B.Tech IT,3,68,66,78,54,37,65,91,Technology,Infrastructure,Networking,Cloud Computing,5,0,Hybrid,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0801,Ved,23,6.76,BCA,2,100,73,94,47,89,84,95,Research,Model Building,Mathematics,Machine Learning,0,2,On-site,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0802,Nikhil,18,8.91,B.Tech CE,3,55,68,61,66,45,71,75,Cloud Computing,Infrastructure,Linux,AWS,6,0,Remote,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0803,Ananya,21,8.54,B.Tech CE,2,55,63,93,68,56,66,91,AI/ML,Data Analysis,Data Analysis,Python,3,12,Remote,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0804,Shreya,24,8.4,B.Tech IT,3,33,41,55,49,56,39,77,Technology,Deployment,Cloud Computing,Cloud Computing,6,12,Hybrid,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0805,Ved,24,7.74,B.Tech CE,4,57,59,85,70,84,76,56,Research,Model Building,Python,Machine Learning,3,3,Remote,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0806,Aditya,19,9.2,B.Sc CS,4,51,51,78,76,82,60,31,Design,Designing Interfaces,Figma,Figma,4,8,On-site,UI/UX Designer,UI/UX Designer,Strong creativity and communication profile
+S0807,Ananya,18,9.57,B.Tech CSE,4,36,62,90,69,50,49,64,Technology,User Research,UX Research,Figma,2,6,Remote,UI/UX Designer,UI/UX Designer,Strong creativity and communication profile
+S0808,Diya,23,6.35,B.Tech CSE,4,62,43,100,68,61,37,35,Design,User Research,UI Design,UI/UX,2,12,Hybrid,UI/UX Designer,UI/UX Designer,Strong creativity and communication profile
+S0809,Meera,24,8.89,B.Sc CS,2,45,55,67,82,86,42,51,Technology,User Research,UI Design,Figma,6,0,Hybrid,UI/UX Designer,UI/UX Designer,Strong creativity and communication profile
+S0810,Shreya,18,7.78,B.Tech CE,3,53,49,97,43,43,54,41,Business,Communication,Data Analysis,Data Analysis,4,12,Remote,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0811,Ishaan,23,8.69,B.Tech CSE,4,58,68,86,76,79,96,62,Data Science,Research,Python,Machine Learning,4,4,On-site,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0812,Nikhil,19,7.54,B.Sc CS,3,100,68,48,67,48,96,94,Research,Research,Machine Learning,AI,6,1,On-site,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0813,Yash,18,9.68,B.Tech CSE,2,74,53,66,65,72,62,62,Business,Business Analysis,Data Analysis,Data Analysis,0,11,Remote,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0814,Ananya,20,6.78,B.Tech CSE,2,48,57,57,76,35,67,51,Business,Communication,Problem Solving,Excel,3,10,On-site,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0815,Kavya,21,7.86,B.Tech CE,3,67,100,85,49,48,73,88,Cloud Computing,Deployment,Cloud Computing,Azure,3,2,Remote,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0816,Diya,21,8.92,BCA,4,96,77,58,66,42,90,86,Software Development,Building Applications,DSA,Web Development,5,3,Hybrid,Software Developer,Software Developer,Strong programming and problem-solving profile
+S0817,Aarav,24,6.89,BCA,3,96,100,75,64,52,94,100,AI/ML,Model Building,Python,Deep Learning,5,5,On-site,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0818,Yash,18,6.92,B.Tech CE,3,77,88,87,73,86,86,100,Cloud Computing,Infrastructure,DevOps,Cloud Computing,0,2,Remote,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0819,Meera,23,8.9,B.Tech CE,4,100,87,87,68,35,92,86,Technology,Designing Interfaces,Figma,Design,6,9,On-site,UI/UX Designer,UI/UX Designer,Strong creativity and communication profile
+S0820,Shreya,24,6.92,B.Tech CE,3,57,51,94,62,50,49,38,Design,User Research,UI Design,Design,0,1,On-site,UI/UX Designer,UI/UX Designer,Strong creativity and communication profile
+S0821,Sanya,23,6.52,B.Tech CSE,2,67,86,47,53,64,73,54,Technology,Security Testing,Networking,Networking,0,9,Hybrid,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0822,Krish,24,8.27,B.Tech CSE,2,72,81,58,45,56,93,68,AI/ML,Research,Statistics,Machine Learning,6,11,On-site,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0823,Krish,18,7.62,B.Tech CE,3,85,94,71,61,41,66,100,Technology,Coding,Programming,Programming,0,10,On-site,Software Developer,Software Developer,Strong programming and problem-solving profile
+S0824,Ishaan,19,7.12,B.Tech IT,4,93,86,56,92,45,82,82,Technology,Coding,Problem Solving,DSA,0,11,On-site,Software Developer,Software Developer,Strong programming and problem-solving profile
+S0825,Aarav,19,7.42,B.Sc CS,2,76,79,88,67,44,90,68,Research,Model Building,Python,Machine Learning,1,1,Remote,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0826,Yash,22,9.74,BCA,2,60,56,100,92,45,60,69,Business,Communication,Excel,Business Analysis,4,12,Hybrid,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0827,Meera,21,8.94,BCA,2,63,80,58,86,86,77,59,Cloud Computing,Infrastructure,Cloud Computing,AWS,5,11,On-site,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0828,Ved,19,9.04,B.Tech CSE,2,92,84,86,77,80,96,86,Data Science,Data Analysis,Python,Data Science,4,8,Remote,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0829,Arjun,24,9.0,B.Tech IT,4,64,71,53,92,46,50,85,Cloud Computing,Deployment,Cloud Computing,Azure,5,10,On-site,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0830,Aarav,24,9.08,B.Tech IT,2,76,60,88,57,89,68,56,AI/ML,Data Analysis,Python,Python,5,3,Hybrid,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0831,Riya,23,6.44,B.Sc CS,4,89,88,68,43,85,88,69,AI/ML,Research,Data Analysis,Python,0,8,Remote,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0832,Neha,21,7.78,B.Sc CS,3,76,69,100,44,57,56,66,Management,Product Planning,Communication,Agile,0,0,On-site,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0833,Arjun,21,7.44,B.Tech IT,2,66,69,85,61,40,59,87,Technology,Infrastructure,Networking,Cloud Computing,1,5,Hybrid,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0834,Shreya,18,7.55,B.Tech CSE,3,82,84,55,90,71,68,70,Technology,Building Applications,Programming,Programming,6,10,On-site,Software Developer,Software Developer,Strong programming and problem-solving profile
+S0835,Ananya,22,9.48,B.Tech IT,3,39,48,62,91,38,83,56,Technology,Security Testing,Problem Solving,Networking,1,8,Remote,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0836,Arjun,23,7.52,B.Tech CE,4,84,97,100,44,60,93,90,Business,Communication,Excel,Excel,1,0,Remote,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0837,Krish,18,7.76,B.Tech IT,3,80,95,97,86,89,100,100,Data Science,Communication,Data Analysis,Excel,6,5,Hybrid,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0838,Meera,19,9.65,B.Tech IT,4,76,81,59,86,78,55,69,Software Development,Building Applications,Web Development,Web Development,3,12,Hybrid,Software Developer,Software Developer,Strong programming and problem-solving profile
+S0839,Kavya,22,8.65,B.Sc CS,2,95,100,78,72,36,89,82,Technology,Deployment,Linux,Azure,4,11,Remote,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0840,Ishaan,24,9.13,B.Tech CSE,4,47,53,93,51,89,44,47,Technology,User Research,UI Design,Figma,5,3,Remote,UI/UX Designer,UI/UX Designer,Strong creativity and communication profile
+S0841,Ishaan,19,8.25,B.Tech CSE,3,38,71,83,69,68,65,47,Data Science,Data Analysis,Machine Learning,Machine Learning,2,3,Remote,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0842,Ananya,21,9.65,BCA,4,33,73,60,88,74,71,64,Business,Business Analysis,Data Analysis,Business Analysis,6,0,Remote,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0843,Neha,21,8.42,BCA,3,74,65,80,48,88,78,92,AI/ML,Data Analysis,Machine Learning,Python,4,10,Remote,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0844,Yash,20,6.41,B.Tech CE,2,72,72,61,44,54,81,57,Business,Communication,Excel,Excel,6,0,On-site,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0845,Sanya,20,7.27,BCA,2,65,67,91,50,48,86,95,Cybersecurity,Threat Analysis,Networking,Ethical Hacking,5,11,Hybrid,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0846,Riya,21,7.65,B.Tech IT,4,94,84,92,42,88,89,74,Cybersecurity,Security Testing,Linux,Networking,6,0,Remote,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0847,Sanya,18,7.22,B.Tech CSE,2,68,61,58,63,59,59,45,AI/ML,Model Building,Deep Learning,Deep Learning,2,0,Hybrid,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0848,Zoya,19,9.74,B.Tech CE,3,90,75,76,80,89,82,97,Cybersecurity,Security Testing,Linux,Networking,4,0,On-site,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0849,Ishaan,19,8.45,B.Sc CS,4,60,56,71,70,97,66,75,Business,Product Planning,Communication,Agile,2,7,On-site,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0850,Diya,18,8.72,BCA,3,77,93,68,76,72,93,86,Software Development,Building Applications,Web Development,Programming,4,12,Hybrid,Software Developer,Software Developer,Strong programming and problem-solving profile
+S0851,Yash,19,6.56,B.Sc CS,2,91,78,78,58,44,85,100,Technology,Infrastructure,Networking,Cloud Computing,4,12,Remote,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0852,Yash,22,9.65,B.Tech IT,3,45,58,94,91,87,63,67,Cybersecurity,Threat Analysis,Linux,Networking,5,1,Hybrid,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0853,Neha,23,8.52,B.Tech CE,4,56,44,100,53,54,64,45,Business,Business Analysis,Communication,Excel,6,0,Hybrid,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0854,Riya,22,8.9,B.Sc CS,4,76,83,100,76,74,93,93,Business,Communication,Problem Solving,Business Analysis,6,8,Hybrid,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0855,Arjun,24,6.72,B.Sc CS,3,75,87,55,93,48,66,82,Data Science,Business Analysis,Problem Solving,Business Analysis,6,4,Hybrid,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0856,Kavya,18,6.02,B.Sc CS,3,61,79,77,57,75,88,52,Technology,Threat Analysis,Networking,Cybersecurity,0,12,Hybrid,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0857,Tanvi,18,8.33,B.Tech CE,2,41,55,57,92,74,53,46,Research,Model Building,Deep Learning,Machine Learning,3,6,Remote,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0858,Krish,18,9.4,BCA,3,100,87,71,80,44,86,99,Research,Research,Machine Learning,Machine Learning,5,7,Remote,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0859,Riya,18,9.73,B.Sc CS,4,61,87,68,62,36,88,61,Business,Communication,Communication,Excel,4,10,On-site,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0860,Diya,19,7.31,BCA,2,43,50,57,69,49,39,52,Technology,Infrastructure,DevOps,AWS,1,2,On-site,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0861,Neha,19,7.78,B.Sc CS,4,42,50,69,47,49,70,75,AI/ML,Research,Python,Python,1,7,Remote,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0862,Riya,20,7.94,B.Tech IT,3,62,74,48,86,45,79,74,Technology,Deployment,Cloud Computing,AWS,3,3,On-site,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0863,Tanvi,19,9.48,B.Tech IT,2,58,66,79,46,44,67,77,Cloud Computing,Infrastructure,DevOps,Cloud Computing,4,2,Remote,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0864,Sanya,19,8.88,B.Tech CSE,4,88,75,71,50,71,81,81,AI/ML,Model Building,Machine Learning,AI,5,5,Hybrid,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0865,Rahul,21,8.59,B.Tech IT,3,76,82,93,68,82,54,97,Technology,Coding,Web Development,Web Development,1,6,On-site,Software Developer,Software Developer,Strong programming and problem-solving profile
+S0866,Kavya,23,7.33,B.Tech CSE,2,50,61,45,64,69,44,50,Technology,Threat Analysis,Networking,Networking,4,7,Remote,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0867,Arjun,20,8.16,BCA,4,88,73,91,44,68,78,72,Cloud Computing,Deployment,Linux,Azure,4,9,On-site,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0868,Kavya,23,9.2,BCA,4,62,100,55,48,37,94,90,Technology,Deployment,Linux,Azure,4,5,On-site,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0869,Sanya,18,7.36,B.Tech CSE,2,73,95,67,68,75,100,100,AI/ML,Research,Machine Learning,Data Science,1,8,On-site,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0870,Shreya,22,8.02,BCA,4,56,54,69,89,39,76,50,Cybersecurity,Threat Analysis,Problem Solving,Ethical Hacking,6,2,Remote,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0871,Aarav,21,8.45,B.Tech CSE,3,96,69,89,100,37,91,83,Design,User Research,UI Design,Design,6,5,Hybrid,UI/UX Designer,UI/UX Designer,Strong creativity and communication profile
+S0872,Diya,24,8.84,B.Tech CE,3,87,100,83,76,37,79,76,Data Science,Business Analysis,Excel,Excel,4,6,Remote,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0873,Krish,24,7.49,B.Tech CSE,2,67,70,85,55,75,99,75,Cybersecurity,Threat Analysis,Problem Solving,Cybersecurity,2,1,On-site,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0874,Yash,19,7.53,B.Sc CS,2,72,65,73,97,65,49,62,Design,User Research,Creativity,UI/UX,1,8,Remote,UI/UX Designer,UI/UX Designer,Strong creativity and communication profile
+S0875,Zoya,20,8.87,B.Tech CE,3,73,58,96,71,68,77,77,Business,Business Analysis,Data Analysis,Excel,5,9,Remote,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0876,Krish,24,6.14,B.Tech CE,2,64,64,75,50,38,56,84,AI/ML,Research,Python,Data Science,2,7,Remote,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0877,Tanvi,18,6.9,BCA,3,59,53,70,97,46,64,63,Technology,Designing Interfaces,UI Design,Design,2,2,On-site,UI/UX Designer,UI/UX Designer,Strong creativity and communication profile
+S0878,Yash,22,7.8,B.Tech IT,4,50,55,94,62,46,79,85,Data Science,Research,Python,Data Science,2,2,Remote,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0879,Neha,24,8.94,B.Sc CS,3,62,83,58,72,70,83,82,Technology,User Research,Creativity,Figma,6,2,Remote,UI/UX Designer,UI/UX Designer,Strong creativity and communication profile
+S0880,Neha,24,8.71,B.Sc CS,3,93,100,77,87,91,86,96,Business,Product Planning,Problem Solving,Agile,0,1,On-site,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0881,Yash,23,9.34,B.Tech IT,2,49,63,60,42,37,68,70,Business,Business Analysis,Problem Solving,Excel,0,3,Remote,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0882,Ananya,20,7.15,B.Sc CS,4,78,52,85,66,75,74,78,Technology,User Research,Figma,UI/UX,3,11,Remote,UI/UX Designer,UI/UX Designer,Strong creativity and communication profile
+S0883,Diya,20,7.09,B.Tech IT,4,83,94,73,81,61,72,58,Business,Business Analysis,Communication,Data Analysis,1,3,Remote,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0884,Aditya,22,6.93,B.Tech CE,3,48,81,86,40,75,59,52,Cybersecurity,Security Testing,Problem Solving,Networking,0,8,Remote,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0885,Neha,20,8.84,B.Tech CE,4,85,89,62,82,74,63,66,Management,Leadership,Leadership,Project Management,1,9,Remote,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0886,Ved,19,8.77,BCA,2,41,55,100,100,77,65,68,Design,User Research,UI Design,Design,3,2,Remote,UI/UX Designer,UI/UX Designer,Strong creativity and communication profile
+S0887,Diya,24,9.52,B.Tech CE,2,83,93,88,90,94,99,86,Business,Product Planning,Leadership,Agile,3,2,Remote,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0888,Nikhil,23,9.66,B.Sc CS,4,51,80,71,55,70,78,59,Business,Communication,Problem Solving,Excel,3,1,Hybrid,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0889,Krish,22,9.08,BCA,4,72,75,80,58,64,94,62,Business,Product Planning,Project Management,Agile,6,9,Hybrid,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0890,Sanya,24,8.0,BCA,4,82,61,73,44,45,45,76,Software Development,Coding,Web Development,Programming,6,5,Remote,Software Developer,Software Developer,Strong programming and problem-solving profile
+S0891,Ishaan,19,6.14,B.Tech IT,3,55,38,88,88,41,50,74,Research,Research,Mathematics,Deep Learning,5,3,On-site,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0892,Ishaan,18,7.06,B.Tech CE,2,100,83,61,60,75,92,97,Technology,Designing Interfaces,Creativity,UI/UX,3,1,Hybrid,UI/UX Designer,UI/UX Designer,Strong creativity and communication profile
+S0893,Aarav,18,7.15,BCA,3,76,81,50,41,84,65,67,Cybersecurity,Security Testing,Linux,Cybersecurity,4,6,Hybrid,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0894,Ananya,19,6.6,BCA,3,71,52,83,47,44,73,53,AI/ML,Data Analysis,Python,Python,4,12,On-site,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0895,Aanya,21,6.52,B.Tech CE,4,41,63,70,46,43,74,54,AI/ML,Data Analysis,Statistics,Machine Learning,5,11,Remote,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0896,Meera,24,7.98,B.Tech CSE,3,96,61,72,64,56,57,60,Software Development,Coding,Programming,Web Development,0,12,On-site,Software Developer,Software Developer,Strong programming and problem-solving profile
+S0897,Meera,21,6.49,B.Sc CS,2,100,88,73,95,35,98,90,Data Science,Communication,Excel,Business Analysis,6,11,On-site,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0898,Sanya,18,6.54,B.Tech CSE,3,81,68,67,48,84,68,82,Technology,Building Applications,DSA,Web Development,2,12,Remote,Software Developer,Software Developer,Strong programming and problem-solving profile
+S0899,Rahul,18,7.37,B.Tech CSE,3,51,61,49,87,84,50,37,AI/ML,Research,Deep Learning,Machine Learning,1,9,On-site,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0900,Meera,22,8.47,B.Tech IT,3,68,78,72,95,72,61,91,Technology,Building Applications,Problem Solving,Programming,5,10,Remote,Software Developer,Software Developer,Strong programming and problem-solving profile
+S0901,Sanya,20,7.61,B.Tech CE,4,100,75,60,43,42,89,100,AI/ML,Research,Mathematics,AI,5,12,Hybrid,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0902,Sanya,21,6.01,B.Tech IT,4,72,74,65,62,51,66,54,Design,Designing Interfaces,UI Design,UI/UX,1,0,On-site,UI/UX Designer,UI/UX Designer,Strong creativity and communication profile
+S0903,Tanvi,18,8.07,B.Sc CS,2,76,79,80,65,52,100,70,Data Science,Communication,Communication,Business Analysis,4,0,On-site,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0904,Aanya,21,8.71,B.Tech CE,2,51,73,50,52,67,67,83,Data Science,Research,Data Analysis,Machine Learning,2,7,Hybrid,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0905,Tanvi,23,7.35,BCA,4,70,58,90,52,36,68,95,Research,Research,Mathematics,Machine Learning,1,1,On-site,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0906,Riya,21,9.13,B.Tech IT,3,72,81,94,52,73,66,72,Software Development,Coding,Problem Solving,Programming,6,7,Remote,Software Developer,Software Developer,Strong programming and problem-solving profile
+S0907,Aditya,24,6.44,BCA,4,62,59,71,67,41,45,59,Technology,Building Applications,Programming,Web Development,0,0,On-site,Software Developer,Software Developer,Strong programming and problem-solving profile
+S0908,Neha,19,8.54,B.Tech IT,3,79,89,94,75,39,96,98,Cloud Computing,Infrastructure,Networking,Cloud Computing,4,8,Remote,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0909,Aditya,19,7.76,BCA,4,99,100,70,90,73,90,100,Cloud Computing,Deployment,DevOps,Cloud Computing,4,11,Hybrid,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0910,Yash,20,6.94,B.Tech CSE,3,77,98,51,49,48,79,86,AI/ML,Data Analysis,Statistics,Machine Learning,5,8,On-site,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0911,Diya,21,9.22,B.Tech CSE,2,100,100,52,79,63,95,73,Cloud Computing,Deployment,Cloud Computing,Cloud Computing,3,8,Remote,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0912,Krish,18,9.23,B.Sc CS,2,58,51,55,82,77,74,51,Data Science,Research,Machine Learning,Python,0,1,Hybrid,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0913,Krish,20,8.03,B.Tech CSE,2,99,97,82,58,77,83,76,Technology,Building Applications,Problem Solving,Programming,3,8,Hybrid,Software Developer,Software Developer,Strong programming and problem-solving profile
+S0914,Shreya,23,6.36,B.Tech CSE,2,61,45,60,91,47,41,32,Management,Product Planning,Problem Solving,Agile,3,1,On-site,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0915,Rahul,22,9.43,B.Tech CSE,3,69,83,76,83,87,68,71,AI/ML,Research,Python,Data Science,0,9,Hybrid,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0916,Aanya,21,9.42,B.Tech CSE,2,85,83,95,45,85,100,100,Research,Research,Machine Learning,Deep Learning,5,6,Hybrid,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0917,Riya,21,8.08,B.Tech CE,4,81,78,63,80,37,100,94,AI/ML,Data Analysis,Data Analysis,Data Science,4,4,Remote,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0918,Kavya,24,8.4,B.Tech CE,4,55,76,80,61,41,80,77,Data Science,Data Analysis,Statistics,Data Science,4,6,On-site,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0919,Zoya,22,6.26,B.Tech IT,4,75,97,72,48,51,97,100,AI/ML,Model Building,Deep Learning,Machine Learning,1,1,On-site,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0920,Aarav,20,6.71,B.Tech CSE,2,67,78,58,85,61,70,77,Research,Research,Python,Deep Learning,2,12,On-site,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0921,Ananya,21,7.21,B.Tech IT,2,69,75,62,88,54,58,63,Technology,Building Applications,Programming,Programming,3,6,Remote,Software Developer,Software Developer,Strong programming and problem-solving profile
+S0922,Riya,21,9.17,B.Tech CSE,2,61,89,91,48,92,71,62,Management,Product Planning,Project Management,Project Management,3,8,Remote,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0923,Ved,22,9.06,B.Tech CSE,4,71,79,70,80,59,94,80,Research,Research,Deep Learning,AI,3,9,Hybrid,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0924,Arjun,23,8.28,B.Tech CSE,2,68,82,61,60,86,80,59,AI/ML,Research,Statistics,Machine Learning,3,11,Remote,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0925,Ved,24,8.93,BCA,2,38,52,64,75,78,63,40,Technology,User Research,UX Research,Figma,5,10,Remote,UI/UX Designer,UI/UX Designer,Strong creativity and communication profile
+S0926,Zoya,23,8.48,B.Tech CE,2,75,77,68,78,38,82,98,AI/ML,Research,Statistics,Python,2,6,Hybrid,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0927,Aarav,24,9.0,B.Tech CE,3,89,85,76,66,38,78,100,Technology,Deployment,DevOps,Azure,2,8,Remote,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0928,Nikhil,20,9.04,BCA,2,66,87,66,52,96,68,50,Business,Leadership,Problem Solving,Agile,2,0,Remote,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0929,Diya,24,6.71,B.Tech CSE,2,88,100,98,62,49,100,73,Data Science,Business Analysis,Excel,Excel,3,11,On-site,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0930,Diya,20,8.69,B.Tech IT,2,71,59,99,60,79,54,73,Management,Leadership,Project Management,Product Management,0,12,On-site,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0931,Aditya,19,8.2,B.Tech CE,3,76,61,78,65,65,61,75,Software Development,Building Applications,Web Development,DSA,5,6,Hybrid,Software Developer,Software Developer,Strong programming and problem-solving profile
+S0932,Krish,19,8.79,BCA,3,94,80,54,86,42,100,85,Cybersecurity,Threat Analysis,Cybersecurity,Ethical Hacking,4,11,Hybrid,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0933,Ananya,23,8.12,B.Tech CSE,4,98,79,85,50,58,70,98,Technology,Building Applications,DSA,Web Development,0,0,On-site,Software Developer,Software Developer,Strong programming and problem-solving profile
+S0934,Ananya,19,9.59,B.Tech CSE,4,62,72,76,58,76,70,67,Data Science,Communication,Excel,Data Analysis,4,11,Remote,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0935,Ishaan,24,9.16,B.Sc CS,3,80,87,65,55,89,70,68,Business,Product Planning,Project Management,Project Management,5,0,On-site,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0936,Riya,22,9.78,B.Tech CSE,3,70,72,60,92,37,45,60,Software Development,Building Applications,Problem Solving,Web Development,6,3,Hybrid,Software Developer,Software Developer,Strong programming and problem-solving profile
+S0937,Tanvi,18,9.2,B.Tech CE,2,47,61,49,85,90,47,69,Technology,Building Applications,DSA,Programming,2,4,Hybrid,Software Developer,Software Developer,Strong programming and problem-solving profile
+S0938,Sanya,23,8.98,B.Tech IT,2,64,47,93,63,79,52,63,Data Science,Business Analysis,Communication,Business Analysis,4,7,On-site,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0939,Zoya,18,7.16,B.Tech CE,3,85,96,84,76,72,80,100,Cloud Computing,Deployment,Cloud Computing,Azure,6,7,On-site,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0940,Arjun,19,9.16,B.Tech CSE,4,67,60,47,91,40,85,79,Technology,Security Testing,Linux,Cybersecurity,4,12,Remote,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0941,Aanya,23,8.2,B.Tech CSE,2,69,65,46,65,87,58,57,Cybersecurity,Security Testing,Networking,Cybersecurity,0,2,Remote,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0942,Aarav,22,9.2,B.Sc CS,4,28,38,89,73,59,52,68,Technology,Threat Analysis,Networking,Cybersecurity,4,1,Hybrid,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0943,Kavya,23,9.58,B.Sc CS,4,87,78,50,58,38,94,78,AI/ML,Research,Deep Learning,Deep Learning,6,12,On-site,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0944,Aarav,21,9.17,BCA,2,59,56,71,95,72,63,53,Cybersecurity,Threat Analysis,Cybersecurity,Networking,5,9,Hybrid,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0945,Aditya,18,9.44,BCA,3,52,40,98,42,73,50,58,Management,Product Planning,Communication,Agile,6,3,Hybrid,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0946,Tanvi,22,6.06,B.Sc CS,2,100,80,51,65,74,87,80,Technology,Building Applications,Problem Solving,Web Development,4,2,Hybrid,Software Developer,Software Developer,Strong programming and problem-solving profile
+S0947,Ved,22,9.41,B.Sc CS,2,61,72,85,90,35,72,54,Data Science,Communication,Communication,Excel,0,5,On-site,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0948,Arjun,18,9.58,B.Tech CSE,3,61,63,63,76,64,77,65,Data Science,Communication,Data Analysis,Excel,0,4,Remote,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0949,Ananya,21,7.85,B.Tech CE,4,96,100,53,44,85,83,99,Software Development,Coding,Web Development,Web Development,3,9,Remote,Software Developer,Software Developer,Strong programming and problem-solving profile
+S0950,Arjun,21,7.01,B.Tech CSE,2,67,68,86,75,44,61,55,AI/ML,Research,Python,Data Science,0,12,On-site,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0951,Nikhil,21,9.17,B.Tech IT,3,67,91,53,46,87,73,90,Technology,Infrastructure,Cloud Computing,Cloud Computing,1,2,Hybrid,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0952,Krish,18,7.75,B.Tech CSE,2,63,41,100,43,47,53,55,Management,Leadership,Leadership,Agile,1,8,On-site,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0953,Krish,23,7.72,B.Tech IT,2,44,48,57,78,68,70,80,Technology,Designing Interfaces,Figma,Design,6,12,Hybrid,UI/UX Designer,UI/UX Designer,Strong creativity and communication profile
+S0954,Nikhil,18,8.32,BCA,2,67,67,95,62,70,83,77,Software Development,Building Applications,Problem Solving,Web Development,0,11,Remote,Software Developer,Software Developer,Strong programming and problem-solving profile
+S0955,Rahul,22,7.19,B.Tech IT,2,69,45,87,60,47,48,46,Technology,User Research,UI Design,Design,4,12,Hybrid,UI/UX Designer,UI/UX Designer,Strong creativity and communication profile
+S0956,Yash,22,8.18,BCA,3,89,81,97,61,86,95,100,Design,User Research,Creativity,Figma,6,1,Hybrid,UI/UX Designer,UI/UX Designer,Strong creativity and communication profile
+S0957,Aditya,18,6.98,B.Tech IT,2,98,100,54,70,47,100,94,AI/ML,Research,Statistics,Machine Learning,1,1,Hybrid,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0958,Rahul,22,6.23,B.Tech CE,4,63,64,61,73,83,74,68,Technology,Infrastructure,DevOps,Azure,1,9,On-site,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0959,Riya,24,9.45,B.Tech CE,3,95,100,64,74,67,94,100,AI/ML,Model Building,Deep Learning,Deep Learning,0,7,Hybrid,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0960,Riya,19,6.78,B.Tech CSE,4,75,97,68,68,74,88,100,Cloud Computing,Infrastructure,Networking,Azure,0,0,Hybrid,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0961,Ananya,22,9.75,B.Tech IT,2,34,70,59,46,40,37,73,Technology,Deployment,DevOps,Cloud Computing,3,0,On-site,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0962,Diya,18,9.39,B.Tech CSE,2,38,61,90,79,58,78,64,Technology,Threat Analysis,Cybersecurity,Cybersecurity,0,2,Hybrid,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0963,Yash,20,7.67,B.Sc CS,3,62,53,66,53,90,61,61,Software Development,Building Applications,DSA,DSA,6,7,Remote,Software Developer,Software Developer,Strong programming and problem-solving profile
+S0964,Nikhil,23,6.11,B.Tech CSE,4,84,100,67,69,83,95,78,Business,Product Planning,Communication,Project Management,2,10,On-site,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0965,Ishaan,21,6.17,B.Sc CS,4,56,55,89,77,42,59,71,Research,Model Building,Python,AI,2,10,On-site,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0966,Yash,20,6.56,B.Tech CE,3,62,82,84,79,46,87,74,Data Science,Data Analysis,Python,Data Science,3,9,On-site,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0967,Sanya,21,7.0,B.Tech CSE,3,75,96,81,67,87,91,85,Technology,Coding,Problem Solving,Programming,1,9,Hybrid,Software Developer,Software Developer,Strong programming and problem-solving profile
+S0968,Diya,20,7.25,B.Tech CSE,2,87,100,59,41,35,82,100,Technology,Infrastructure,Cloud Computing,Azure,1,6,Hybrid,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0969,Aanya,23,6.71,B.Sc CS,4,60,57,63,46,64,58,61,Cloud Computing,Infrastructure,Linux,Azure,2,1,Remote,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0970,Ved,22,9.47,B.Sc CS,3,75,41,86,66,88,56,39,Software Development,Coding,Problem Solving,DSA,0,6,Hybrid,Software Developer,Software Developer,Strong programming and problem-solving profile
+S0971,Ved,21,7.23,B.Sc CS,2,49,76,59,58,88,57,73,Business,Product Planning,Project Management,Project Management,1,6,Remote,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0972,Tanvi,19,6.3,BCA,3,80,66,56,91,35,86,64,AI/ML,Model Building,Python,Deep Learning,0,1,Hybrid,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0973,Diya,18,7.34,B.Sc CS,2,76,59,56,52,62,83,60,Technology,Security Testing,Cybersecurity,Ethical Hacking,0,6,Remote,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0974,Sanya,23,9.7,B.Tech CSE,4,86,82,79,63,56,96,77,Data Science,Research,Python,Machine Learning,0,12,Hybrid,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0975,Arjun,22,9.45,BCA,2,100,84,89,78,89,80,78,Research,Research,Deep Learning,Machine Learning,5,1,On-site,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0976,Arjun,23,9.52,B.Tech CSE,2,67,54,45,43,46,73,67,Cybersecurity,Security Testing,Cybersecurity,Cybersecurity,2,4,Hybrid,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0977,Nikhil,22,8.29,B.Tech CSE,4,81,100,53,87,90,90,84,Cloud Computing,Infrastructure,Cloud Computing,AWS,0,10,Remote,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0978,Kavya,20,8.73,B.Tech IT,2,63,61,53,48,80,64,84,Software Development,Building Applications,DSA,DSA,3,4,Hybrid,Software Developer,Software Developer,Strong programming and problem-solving profile
+S0979,Riya,22,6.36,B.Sc CS,2,42,41,90,90,73,52,68,AI/ML,Model Building,Python,AI,1,9,Remote,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0980,Ishaan,18,9.59,B.Tech IT,3,74,100,78,64,90,100,75,Business,Communication,Communication,Data Analysis,3,6,Remote,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0981,Riya,22,9.36,BCA,3,68,96,57,47,61,94,79,Technology,Security Testing,Problem Solving,Cybersecurity,5,6,Remote,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0982,Meera,23,6.14,BCA,3,95,100,70,63,58,84,94,Data Science,Research,Statistics,Machine Learning,1,9,Hybrid,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0983,Riya,19,7.65,B.Tech IT,2,46,50,90,71,45,47,42,Technology,Designing Interfaces,Creativity,UI/UX,6,6,On-site,UI/UX Designer,UI/UX Designer,Strong creativity and communication profile
+S0984,Aanya,22,8.79,B.Sc CS,4,83,86,65,57,78,71,72,Cybersecurity,Threat Analysis,Linux,Ethical Hacking,1,11,Hybrid,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0985,Sanya,19,9.38,B.Tech IT,3,100,100,69,56,49,89,100,Data Science,Data Analysis,Statistics,Data Science,1,0,On-site,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0986,Krish,20,9.28,BCA,4,47,56,68,94,77,58,75,Research,Research,Deep Learning,Deep Learning,3,9,On-site,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0987,Krish,21,7.47,B.Sc CS,4,88,100,57,63,50,86,100,Technology,Infrastructure,DevOps,AWS,2,2,Remote,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0988,Meera,22,6.33,B.Tech CE,2,66,72,46,74,79,97,65,Technology,Security Testing,Cybersecurity,Networking,4,6,Hybrid,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0989,Nikhil,24,8.73,B.Tech IT,3,66,69,60,40,64,88,82,Cloud Computing,Deployment,Cloud Computing,Azure,0,10,Hybrid,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0990,Sanya,22,7.57,BCA,2,61,75,71,92,42,65,70,AI/ML,Model Building,Python,AI,5,10,On-site,AI/ML Engineer,AI/ML Engineer,"Strong programming, analytical and technical profile"
+S0991,Sanya,18,9.48,B.Sc CS,3,91,100,67,50,44,99,78,AI/ML,Data Analysis,Statistics,Data Science,6,10,Hybrid,Data Scientist,Data Scientist,Strong analytical and technical profile
+S0992,Ishaan,23,9.67,B.Tech IT,4,86,88,74,56,52,99,93,Technology,Threat Analysis,Linux,Cybersecurity,3,7,Hybrid,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0993,Krish,18,8.45,B.Tech IT,4,90,83,88,60,61,81,90,Technology,Security Testing,Problem Solving,Ethical Hacking,0,0,Hybrid,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0994,Diya,23,6.49,B.Tech CE,2,100,92,62,54,36,100,80,Technology,User Research,UX Research,UI/UX,3,0,On-site,UI/UX Designer,UI/UX Designer,Strong creativity and communication profile
+S0995,Aditya,21,9.78,B.Tech IT,2,77,79,95,47,84,76,68,Cloud Computing,Infrastructure,DevOps,Cloud Computing,2,5,On-site,Cloud Engineer,Cloud Engineer,Strong technical and infrastructure-oriented profile
+S0996,Kavya,20,6.49,B.Tech CE,4,85,83,91,41,73,98,88,Technology,Security Testing,Linux,Cybersecurity,1,2,On-site,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"
+S0997,Kavya,24,7.35,B.Tech CSE,2,53,84,88,78,82,52,44,Management,Leadership,Communication,Agile,2,0,Hybrid,Product Manager,Product Manager,"Strong leadership, communication and problem-solving profile"
+S0998,Tanvi,24,6.6,B.Tech CSE,3,35,58,86,42,67,57,59,Business,Business Analysis,Communication,Excel,0,2,Hybrid,Business Analyst,Business Analyst,Strong analytical and communication profile
+S0999,Rahul,23,8.9,B.Sc CS,3,84,74,80,83,70,81,75,AI/ML,Research,Statistics,Data Science,3,12,Hybrid,Data Scientist,Data Scientist,Strong analytical and technical profile
+S1000,Ananya,24,8.31,B.Tech CE,2,49,74,58,84,44,61,62,Technology,Security Testing,Linux,Cybersecurity,5,5,Hybrid,Cybersecurity Analyst,Cybersecurity Analyst,"Strong technical, analytical and security-oriented profile"

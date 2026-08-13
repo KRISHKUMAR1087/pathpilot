@@ -1,0 +1,7 @@
+streamlit
+requests
+pytesseract
+Pillow
+pandas
+plotly
+reportlab
