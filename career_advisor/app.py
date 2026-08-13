@@ -36,13 +36,59 @@ st.markdown("""
         font-family: 'Plus Jakarta Sans', sans-serif;
     }
     
+    /* Hide Default Streamlit Elements */
+    header {visibility: hidden;}
+    footer {visibility: hidden;}
+    #MainMenu {visibility: hidden;}
+
+    /* Enhanced Streamlit Inputs */
+    .stTextInput>div>div>input, .stSelectbox>div>div>div, .stNumberInput>div>div>input, .stTextArea>div>div>textarea {
+        background-color: #1E293B !important;
+        border: 1px solid #334155 !important;
+        border-radius: 8px !important;
+        color: #F8FAFC !important;
+        transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+    .stTextInput>div>div>input:focus, .stSelectbox>div>div>div:focus, .stNumberInput>div>div>input:focus, .stTextArea>div>div>textarea:focus {
+        border-color: #14B8A6 !important;
+        box-shadow: 0 0 0 2px rgba(20, 184, 166, 0.25) !important;
+    }
+
+    /* Enhanced Buttons */
+    .stButton>button {
+        background: linear-gradient(135deg, #14B8A6 0%, #06B6D4 100%) !important;
+        color: #0F172A !important;
+        font-weight: 700 !important;
+        border: none !important;
+        border-radius: 8px !important;
+        padding: 0.6rem 1.5rem !important;
+        transition: all 0.2s ease !important;
+    }
+    .stButton>button:hover {
+        transform: translateY(-2px) !important;
+        box-shadow: 0 10px 15px -3px rgba(20, 184, 166, 0.3) !important;
+        color: #0F172A !important;
+    }
+    .stButton>button:active {
+        transform: translateY(0) !important;
+    }
+
+    /* File Uploader styling */
+    .stFileUploader>div>div>div>button {
+        color: white !important;
+        border: 1px solid #14B8A6 !important;
+        background: transparent !important;
+    }
+    .stFileUploader>div>div>div>button:hover {
+        background: rgba(20, 184, 166, 0.1) !important;
+    }
+
     /* Elegant metric card customization overrides */
     div[data-testid="stMetricValue"] {
         font-size: 2.2rem;
         font-weight: 700;
         color: #14B8A6; /* Teal 500 */
     }
-    
     div[data-testid="stMetricLabel"] {
         font-size: 0.9rem;
         font-weight: 600;
@@ -55,61 +101,64 @@ st.markdown("""
     .stAlert {
         border-radius: 12px;
         border: none;
-        box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05);
+        box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1);
+        background-color: rgba(30, 41, 59, 0.6);
+        backdrop-filter: blur(8px);
     }
     
     /* Custom Title layout styling */
     .app-title-container {
         background: linear-gradient(135deg, #0F172A 0%, #1E293B 100%);
-        padding: 3rem;
-        border-radius: 18px;
+        padding: 3.5rem 3rem;
+        border-radius: 20px;
         color: white;
-        margin-bottom: 2rem;
-        border: 1px solid rgba(255, 255, 255, 0.08);
-        box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.3);
+        margin-bottom: 2.5rem;
+        border: 1px solid rgba(255, 255, 255, 0.06);
+        box-shadow: 0 15px 35px -10px rgba(0, 0, 0, 0.4);
         position: relative;
         overflow: hidden;
     }
     .app-title-container::after {
         content: '';
         position: absolute;
-        bottom: 0;
-        right: 0;
-        width: 300px;
-        height: 300px;
-        background: radial-gradient(circle, rgba(20, 184, 166, 0.15) 0%, rgba(0,0,0,0) 70%);
+        bottom: -50px;
+        right: -50px;
+        width: 350px;
+        height: 350px;
+        background: radial-gradient(circle, rgba(20, 184, 166, 0.12) 0%, rgba(0,0,0,0) 70%);
         z-index: 1;
     }
-    
     .app-title-container h1 {
         margin: 0;
         font-weight: 800;
-        font-size: 3rem;
+        font-size: 3.2rem;
         color: white !important;
         font-family: 'Outfit', sans-serif;
+        letter-spacing: -0.02em;
     }
-    
     .app-title-container p {
-        margin: 0.75rem 0 0 0;
+        margin: 1rem 0 0 0;
         color: #94A3B8;
-        font-size: 1.2rem;
+        font-size: 1.25rem;
+        font-weight: 400;
     }
 
     /* Custom Glassmorphic Card Container */
     .custom-card {
-        background: rgba(30, 41, 59, 0.45); /* Slate 800 with transparency */
-        backdrop-filter: blur(8px);
-        -webkit-backdrop-filter: blur(8px);
-        border: 1px solid rgba(255, 255, 255, 0.08);
+        background: rgba(30, 41, 59, 0.45);
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.05);
         border-radius: 16px;
-        padding: 1.5rem;
+        padding: 1.75rem;
         margin-bottom: 1.5rem;
-        box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.3);
-        transition: transform 0.2s ease, border-color 0.2s ease;
+        box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.2);
+        transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
     }
     .custom-card:hover {
         transform: translateY(-4px);
-        border-color: rgba(20, 184, 166, 0.3); /* Teal 500 border highlight */
+        border-color: rgba(20, 184, 166, 0.3);
+        box-shadow: 0 15px 35px -5px rgba(0, 0, 0, 0.3);
     }
 
     /* Custom Metric Grid UI */
@@ -120,19 +169,19 @@ st.markdown("""
         margin-bottom: 2rem;
     }
     .custom-metric-card {
-        background: linear-gradient(135deg, rgba(30, 41, 59, 0.6) 0%, rgba(15, 23, 42, 0.6) 100%);
+        background: linear-gradient(135deg, rgba(30, 41, 59, 0.7) 0%, rgba(15, 23, 42, 0.7) 100%);
         backdrop-filter: blur(12px);
         -webkit-backdrop-filter: blur(12px);
-        border: 1px solid rgba(255, 255, 255, 0.08);
+        border: 1px solid rgba(255, 255, 255, 0.05);
         border-radius: 16px;
         padding: 1.5rem;
-        box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.2);
+        box-shadow: 0 10px 20px -5px rgba(0, 0, 0, 0.2);
         position: relative;
         overflow: hidden;
-        transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+        transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
     }
     .custom-metric-card:hover {
-        transform: translateY(-4px);
+        transform: translateY(-5px);
         box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.3);
         border-color: rgba(20, 184, 166, 0.4);
     }
@@ -179,7 +228,7 @@ st.markdown("""
         top: 0.5rem;
         bottom: 0.5rem;
         width: 2px;
-        background: linear-gradient(to bottom, #14B8A6 0%, #06B6D4 100%);
+        background: linear-gradient(to bottom, rgba(20, 184, 166, 0.5) 0%, rgba(6, 182, 212, 0.5) 100%);
     }
     .timeline-item {
         position: relative;
@@ -205,35 +254,36 @@ st.markdown("""
         font-size: 0.85rem;
         box-shadow: 0 0 8px rgba(20, 184, 166, 0.3);
         z-index: 1;
-        transition: transform 0.2s ease, background-color 0.2s ease, color 0.2s ease;
+        transition: all 0.3s ease;
     }
     .timeline-item:hover .timeline-badge {
         transform: scale(1.15);
         background: #14B8A6;
         color: #0F172A;
+        box-shadow: 0 0 12px rgba(20, 184, 166, 0.6);
     }
     .timeline-content {
         background: rgba(30, 41, 59, 0.3);
         border: 1px solid rgba(255, 255, 255, 0.05);
         border-radius: 12px;
-        padding: 1rem;
-        transition: background-color 0.2s ease, border-color 0.2s ease;
+        padding: 1.25rem;
+        transition: all 0.3s ease;
     }
     .timeline-content:hover {
-        background: rgba(30, 41, 59, 0.45);
-        border-color: rgba(255, 255, 255, 0.08);
+        background: rgba(30, 41, 59, 0.5);
+        border-color: rgba(20, 184, 166, 0.2);
     }
     .timeline-content h4 {
-        margin: 0 0 0.3rem 0;
+        margin: 0 0 0.4rem 0;
         color: #F8FAFC;
-        font-size: 1rem;
+        font-size: 1.05rem;
         font-weight: 700;
     }
     .timeline-content p {
         margin: 0;
         color: #94A3B8;
-        font-size: 0.9rem;
-        line-height: 1.4;
+        font-size: 0.95rem;
+        line-height: 1.5;
     }
 
     /* Course Cards UI Grid */
@@ -245,26 +295,25 @@ st.markdown("""
     }
     .course-card {
         background: rgba(30, 41, 59, 0.45);
-        border: 1px solid rgba(255, 255, 255, 0.06);
+        border: 1px solid rgba(255, 255, 255, 0.05);
         border-radius: 16px;
         padding: 1.5rem;
-        box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
         display: flex;
         flex-direction: column;
         justify-content: space-between;
-        transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
-        min-height: 180px;
+        transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        min-height: 190px;
     }
     .course-card:hover {
-        transform: translateY(-4px);
-        border-color: rgba(2, 132, 199, 0.3);
-        box-shadow: 0 15px 30px -10px rgba(2, 132, 199, 0.2);
+        transform: translateY(-6px);
+        border-color: rgba(2, 132, 199, 0.4);
+        box-shadow: 0 20px 30px -10px rgba(2, 132, 199, 0.25);
     }
     .course-title {
-        font-size: 1.05rem;
+        font-size: 1.1rem;
         font-weight: 700;
         color: #FFFFFF;
-        margin: 0.5rem 0 1rem 0;
+        margin: 0.75rem 0 1rem 0;
         line-height: 1.35;
         font-family: 'Outfit', sans-serif;
     }
@@ -273,27 +322,27 @@ st.markdown("""
         font-size: 0.7rem;
         font-weight: 700;
         text-transform: uppercase;
-        padding: 0.2rem 0.55rem;
+        padding: 0.25rem 0.6rem;
         border-radius: 9999px;
         letter-spacing: 0.05em;
     }
     .badge-coursera {
-        background-color: rgba(37, 99, 235, 0.12);
+        background-color: rgba(37, 99, 235, 0.15);
         color: #60A5FA;
         border: 1px solid rgba(37, 99, 235, 0.25);
     }
     .badge-youtube {
-        background-color: rgba(220, 38, 38, 0.12);
+        background-color: rgba(220, 38, 38, 0.15);
         color: #F87171;
         border: 1px solid rgba(220, 38, 38, 0.25);
     }
     .badge-nptel {
-        background-color: rgba(217, 119, 6, 0.12);
+        background-color: rgba(217, 119, 6, 0.15);
         color: #FBBF24;
         border: 1px solid rgba(217, 119, 6, 0.25);
     }
     .badge-default {
-        background-color: rgba(71, 85, 105, 0.12);
+        background-color: rgba(71, 85, 105, 0.15);
         color: #94A3B8;
         border: 1px solid rgba(71, 85, 105, 0.25);
     }
@@ -304,11 +353,11 @@ st.markdown("""
         background: #0284C7;
         color: white !important;
         text-decoration: none !important;
-        padding: 0.55rem 1rem;
+        padding: 0.6rem 1rem;
         border-radius: 8px;
         font-weight: 600;
         font-size: 0.85rem;
-        transition: background-color 0.2s ease, box-shadow 0.2s ease;
+        transition: all 0.2s ease;
         border: none;
         cursor: pointer;
         text-align: center;
@@ -316,7 +365,7 @@ st.markdown("""
     }
     .course-link-btn:hover {
         background: #0369A1;
-        box-shadow: 0 0 10px rgba(3, 105, 161, 0.4);
+        box-shadow: 0 0 12px rgba(3, 105, 161, 0.5);
     }
 
     /* Custom Skill Gap Pill Badges */
@@ -329,17 +378,18 @@ st.markdown("""
     .custom-skill-badge {
         background-color: rgba(239, 68, 68, 0.1);
         color: #F87171;
-        border: 1px solid rgba(239, 68, 68, 0.2);
+        border: 1px solid rgba(239, 68, 68, 0.25);
         border-radius: 9999px;
-        padding: 0.35rem 0.9rem;
-        font-size: 0.82rem;
+        padding: 0.4rem 1rem;
+        font-size: 0.85rem;
         font-weight: 600;
-        transition: transform 0.2s ease;
+        transition: all 0.2s ease;
         display: inline-flex;
         align-items: center;
     }
     .custom-skill-badge:hover {
         transform: scale(1.05);
+        background-color: rgba(239, 68, 68, 0.15);
     }
 </style>
 """, unsafe_allow_html=True)
@@ -381,6 +431,21 @@ navigation = st.sidebar.radio(
     "Navigate to:",
     ["🏠 Home", "📋 Analyze Profile", "📄 Upload Document (OCR)", "📁 Batch CSV Upload", "📊 Analytics Dashboard", "📑 PDF Report"]
 )
+
+st.sidebar.markdown("---")
+st.sidebar.subheader("🤖 AI Backend Model")
+provider = st.sidebar.selectbox("AI Provider", ["Gemini (Cloud)", "Ollama (Local)"])
+
+if provider == "Gemini (Cloud)":
+    ai_provider = "Gemini"
+    ai_model = "gemini-3.5-flash"
+    st.sidebar.success("Using Google Gemini 3.5 Flash")
+else:
+    ai_provider = "Ollama"
+    installed_models = gemini_helper.get_ollama_models()
+    ai_model = st.sidebar.selectbox("Select Local Model", installed_models)
+    st.sidebar.info(f"Active model: {ai_model}")
+
 
 # Helper Function: display_ai_results with premium rendering components
 def display_ai_results(ai_result, student_name):
@@ -586,9 +651,9 @@ elif navigation == "📋 Analyze Profile":
             "career_goal": career_goal
         }
         
-        with st.spinner("🤖 Gemini AI is analyzing your profile... Please wait"):
+        with st.spinner(f"🤖 {ai_provider} AI is analyzing your profile... Please wait"):
             try:
-                ai_result = gemini_helper.analyze_career(student_data)
+                ai_result = gemini_helper.analyze_career(student_data, provider=ai_provider, model=ai_model)
                 record_id = db_helper.save_profile(student_data, ai_result)
                 
                 # Store in session state for download page
@@ -621,7 +686,7 @@ elif navigation == "📄 Upload Document (OCR)":
         col1, col2 = st.columns([1, 1])
         
         with col1:
-            st.image(uploaded_file, caption="Uploaded Document", use_column_width=True)
+            st.image(uploaded_file, caption="Uploaded Document", use_container_width=True)
             
         with st.spinner("🔍 Extracting text with Tesseract OCR..."):
             try:
@@ -638,10 +703,10 @@ elif navigation == "📄 Upload Document (OCR)":
             
         if extracted_text and len(extracted_text) > 20:
             st.markdown("---")
-            if st.button("🤖 Analyze This Document with Gemini AI", use_container_width=True):
-                with st.spinner("Gemini AI is analyzing the extracted content..."):
+            if st.button(f"🤖 Analyze This Document with {ai_provider} AI", use_container_width=True):
+                with st.spinner(f"{ai_provider} AI is analyzing the extracted content..."):
                     try:
-                        ai_result = gemini_helper.analyze_from_ocr(extracted_text)
+                        ai_result = gemini_helper.analyze_from_ocr(extracted_text, provider=ai_provider, model=ai_model)
                         
                         # Extractions display
                         if "extracted_profile" in ai_result:
@@ -717,7 +782,7 @@ elif navigation == "📁 Batch CSV Upload":
                 }
                 
                 try:
-                    ai_result = gemini_helper.analyze_career(student_data)
+                    ai_result = gemini_helper.analyze_career(student_data, provider=ai_provider, model=ai_model)
                     db_helper.save_profile(student_data, ai_result)
                     
                     results.append({
