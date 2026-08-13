@@ -28,30 +28,30 @@ st.set_page_config(
 # Custom premium styling using injected CSS
 st.markdown("""
 <style>
-    /* Import Google Font */
-    @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap');
+    /* Import Google Fonts */
+    @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Outfit:wght@300;400;500;600;700;800&display=swap');
     
-    /* General Font override */
+    /* General Font Override */
     html, body, [class*="css"] {
         font-family: 'Plus Jakarta Sans', sans-serif;
     }
     
-    /* Elegant metric card customization */
+    /* Elegant metric card customization overrides */
     div[data-testid="stMetricValue"] {
         font-size: 2.2rem;
         font-weight: 700;
-        color: #0F766E; /* Teal 700 */
+        color: #14B8A6; /* Teal 500 */
     }
     
     div[data-testid="stMetricLabel"] {
         font-size: 0.9rem;
         font-weight: 600;
-        color: #64748B; /* Slate 500 */
+        color: #94A3B8; /* Slate 400 */
         text-transform: uppercase;
         letter-spacing: 0.05em;
     }
 
-    /* Style blockquotes & highlights */
+    /* Style alert boxes */
     .stAlert {
         border-radius: 12px;
         border: none;
@@ -60,40 +60,319 @@ st.markdown("""
     
     /* Custom Title layout styling */
     .app-title-container {
-        background: linear-gradient(135deg, #0F766E 0%, #0284C7 100%);
-        padding: 2.5rem;
-        border-radius: 16px;
+        background: linear-gradient(135deg, #0F172A 0%, #1E293B 100%);
+        padding: 3rem;
+        border-radius: 18px;
         color: white;
         margin-bottom: 2rem;
-        box-shadow: 0 10px 15px -3px rgba(15,118,110,0.2);
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.3);
+        position: relative;
+        overflow: hidden;
+    }
+    .app-title-container::after {
+        content: '';
+        position: absolute;
+        bottom: 0;
+        right: 0;
+        width: 300px;
+        height: 300px;
+        background: radial-gradient(circle, rgba(20, 184, 166, 0.15) 0%, rgba(0,0,0,0) 70%);
+        z-index: 1;
     }
     
     .app-title-container h1 {
         margin: 0;
         font-weight: 800;
-        font-size: 2.8rem;
+        font-size: 3rem;
         color: white !important;
+        font-family: 'Outfit', sans-serif;
     }
     
     .app-title-container p {
-        margin: 0.5rem 0 0 0;
-        opacity: 0.9;
+        margin: 0.75rem 0 0 0;
+        color: #94A3B8;
         font-size: 1.2rem;
     }
 
-    /* Info card helper class */
-    .info-card {
-        background-color: #F8FAFC;
+    /* Custom Glassmorphic Card Container */
+    .custom-card {
+        background: rgba(30, 41, 59, 0.45); /* Slate 800 with transparency */
+        backdrop-filter: blur(8px);
+        -webkit-backdrop-filter: blur(8px);
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        border-radius: 16px;
         padding: 1.5rem;
+        margin-bottom: 1.5rem;
+        box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.3);
+        transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+    .custom-card:hover {
+        transform: translateY(-4px);
+        border-color: rgba(20, 184, 166, 0.3); /* Teal 500 border highlight */
+    }
+
+    /* Custom Metric Grid UI */
+    .metric-container {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 1.5rem;
+        margin-bottom: 2rem;
+    }
+    .custom-metric-card {
+        background: linear-gradient(135deg, rgba(30, 41, 59, 0.6) 0%, rgba(15, 23, 42, 0.6) 100%);
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        border-radius: 16px;
+        padding: 1.5rem;
+        box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.2);
+        position: relative;
+        overflow: hidden;
+        transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+    }
+    .custom-metric-card:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.3);
+        border-color: rgba(20, 184, 166, 0.4);
+    }
+    .custom-metric-card::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 4px;
+        height: 100%;
+        background: linear-gradient(to bottom, #14B8A6, #06B6D4);
+    }
+    .metric-label {
+        font-size: 0.82rem;
+        font-weight: 700;
+        color: #94A3B8;
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+        margin-bottom: 0.5rem;
+    }
+    .metric-value {
+        font-size: 2.2rem;
+        font-weight: 800;
+        font-family: 'Outfit', sans-serif;
+        color: #FFFFFF;
+        line-height: 1.1;
+    }
+    .metric-sub {
+        font-size: 0.8rem;
+        color: #64748B;
+        margin-top: 0.5rem;
+    }
+
+    /* Career Roadmap CSS Timeline */
+    .timeline {
+        position: relative;
+        padding-left: 2.5rem;
+        margin: 1.5rem 0;
+    }
+    .timeline::before {
+        content: '';
+        position: absolute;
+        left: 0.9rem;
+        top: 0.5rem;
+        bottom: 0.5rem;
+        width: 2px;
+        background: linear-gradient(to bottom, #14B8A6 0%, #06B6D4 100%);
+    }
+    .timeline-item {
+        position: relative;
+        margin-bottom: 1.5rem;
+    }
+    .timeline-item:last-child {
+        margin-bottom: 0.5rem;
+    }
+    .timeline-badge {
+        position: absolute;
+        left: -2.5rem;
+        top: 0.1rem;
+        width: 2rem;
+        height: 2rem;
+        border-radius: 50%;
+        background: #0F172A;
+        border: 2px solid #14B8A6;
+        color: #14B8A6;
+        font-weight: 700;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 0.85rem;
+        box-shadow: 0 0 8px rgba(20, 184, 166, 0.3);
+        z-index: 1;
+        transition: transform 0.2s ease, background-color 0.2s ease, color 0.2s ease;
+    }
+    .timeline-item:hover .timeline-badge {
+        transform: scale(1.15);
+        background: #14B8A6;
+        color: #0F172A;
+    }
+    .timeline-content {
+        background: rgba(30, 41, 59, 0.3);
+        border: 1px solid rgba(255, 255, 255, 0.05);
         border-radius: 12px;
-        border-left: 5px solid #0F766E;
-        box-shadow: 0 1px 3px rgba(0,0,0,0.05);
-        margin-bottom: 1rem;
+        padding: 1rem;
+        transition: background-color 0.2s ease, border-color 0.2s ease;
+    }
+    .timeline-content:hover {
+        background: rgba(30, 41, 59, 0.45);
+        border-color: rgba(255, 255, 255, 0.08);
+    }
+    .timeline-content h4 {
+        margin: 0 0 0.3rem 0;
+        color: #F8FAFC;
+        font-size: 1rem;
+        font-weight: 700;
+    }
+    .timeline-content p {
+        margin: 0;
+        color: #94A3B8;
+        font-size: 0.9rem;
+        line-height: 1.4;
+    }
+
+    /* Course Cards UI Grid */
+    .course-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+        gap: 1.5rem;
+        margin: 1.5rem 0;
+    }
+    .course-card {
+        background: rgba(30, 41, 59, 0.45);
+        border: 1px solid rgba(255, 255, 255, 0.06);
+        border-radius: 16px;
+        padding: 1.5rem;
+        box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+        min-height: 180px;
+    }
+    .course-card:hover {
+        transform: translateY(-4px);
+        border-color: rgba(2, 132, 199, 0.3);
+        box-shadow: 0 15px 30px -10px rgba(2, 132, 199, 0.2);
+    }
+    .course-title {
+        font-size: 1.05rem;
+        font-weight: 700;
+        color: #FFFFFF;
+        margin: 0.5rem 0 1rem 0;
+        line-height: 1.35;
+        font-family: 'Outfit', sans-serif;
+    }
+    .course-platform-badge {
+        align-self: flex-start;
+        font-size: 0.7rem;
+        font-weight: 700;
+        text-transform: uppercase;
+        padding: 0.2rem 0.55rem;
+        border-radius: 9999px;
+        letter-spacing: 0.05em;
+    }
+    .badge-coursera {
+        background-color: rgba(37, 99, 235, 0.12);
+        color: #60A5FA;
+        border: 1px solid rgba(37, 99, 235, 0.25);
+    }
+    .badge-youtube {
+        background-color: rgba(220, 38, 38, 0.12);
+        color: #F87171;
+        border: 1px solid rgba(220, 38, 38, 0.25);
+    }
+    .badge-nptel {
+        background-color: rgba(217, 119, 6, 0.12);
+        color: #FBBF24;
+        border: 1px solid rgba(217, 119, 6, 0.25);
+    }
+    .badge-default {
+        background-color: rgba(71, 85, 105, 0.12);
+        color: #94A3B8;
+        border: 1px solid rgba(71, 85, 105, 0.25);
+    }
+    .course-link-btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        background: #0284C7;
+        color: white !important;
+        text-decoration: none !important;
+        padding: 0.55rem 1rem;
+        border-radius: 8px;
+        font-weight: 600;
+        font-size: 0.85rem;
+        transition: background-color 0.2s ease, box-shadow 0.2s ease;
+        border: none;
+        cursor: pointer;
+        text-align: center;
+        margin-top: 1rem;
+    }
+    .course-link-btn:hover {
+        background: #0369A1;
+        box-shadow: 0 0 10px rgba(3, 105, 161, 0.4);
+    }
+
+    /* Custom Skill Gap Pill Badges */
+    .skill-badges-container {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.75rem;
+        margin: 1rem 0;
+    }
+    .custom-skill-badge {
+        background-color: rgba(239, 68, 68, 0.1);
+        color: #F87171;
+        border: 1px solid rgba(239, 68, 68, 0.2);
+        border-radius: 9999px;
+        padding: 0.35rem 0.9rem;
+        font-size: 0.82rem;
+        font-weight: 600;
+        transition: transform 0.2s ease;
+        display: inline-flex;
+        align-items: center;
+    }
+    .custom-skill-badge:hover {
+        transform: scale(1.05);
     }
 </style>
 """, unsafe_allow_html=True)
 
-# Sidebar UI Navigation
+# Helper function to render glassmorphic metric cards
+def render_metric_cards(stats):
+    html_code = f"""
+    <div class="metric-container">
+        <div class="custom-metric-card">
+            <div class="metric-label">Total Profiles</div>
+            <div class="metric-value">{stats['total']}</div>
+            <div class="metric-sub">Analyzed students in DB</div>
+        </div>
+        <div class="custom-metric-card">
+            <div class="metric-label">Average CGPA</div>
+            <div class="metric-value">{stats['avg_cgpa']}</div>
+            <div class="metric-sub">Across all profiles</div>
+        </div>
+        <div class="custom-metric-card">
+            <div class="metric-label">Most Recommended</div>
+            <div class="metric-value" style="font-size: 1.5rem; margin-top: 0.3rem; font-weight: 700; color: #14B8A6;">{stats['top_career']}</div>
+            <div class="metric-sub">Top suggested career path</div>
+        </div>
+        <div class="custom-metric-card">
+            <div class="metric-label">Top Branch</div>
+            <div class="metric-value">{stats['top_branch']}</div>
+            <div class="metric-sub">Most active student group</div>
+        </div>
+    </div>
+    """
+    st.markdown(html_code, unsafe_allow_html=True)
+
+# Sidebar Navigation
 st.sidebar.title("🎓 Career Advisor")
 st.sidebar.markdown("**CHARUSAT University**\n*TCS Use Case 15*")
 st.sidebar.markdown("---")
@@ -103,10 +382,17 @@ navigation = st.sidebar.radio(
     ["🏠 Home", "📋 Analyze Profile", "📄 Upload Document (OCR)", "📁 Batch CSV Upload", "📊 Analytics Dashboard", "📑 PDF Report"]
 )
 
-# Helper Function: display_ai_results
+# Helper Function: display_ai_results with premium rendering components
 def display_ai_results(ai_result, student_name):
     st.success(f"✅ Analysis Complete for {student_name}!")
-    st.info(f"📌 **Summary:** {ai_result['summary']}")
+    
+    # Styled Summary Card
+    st.markdown(f"""
+    <div class="custom-card" style="border-left: 5px solid #14B8A6;">
+        <h3 style="margin-top: 0; color: #14B8A6; font-family: 'Outfit', sans-serif;">📌 Personalized Summary</h3>
+        <p style="font-size: 1.02rem; line-height: 1.5; color: #E2E8F0; margin: 0;">{ai_result['summary']}</p>
+    </div>
+    """, unsafe_allow_html=True)
     
     st.subheader("🎯 Top Career Recommendations")
     top_careers = ai_result.get("top_careers", [])
@@ -118,29 +404,75 @@ def display_ai_results(ai_result, student_name):
         
         with st.expander(f"#{i+1} {title} — {match_score}% Match", expanded=(i == 0)):
             st.progress(match_score / 100.0)
-            st.write(f"**Why this fits:** {reason}")
-            st.write("**5-Step Roadmap:**")
+            st.markdown(f"**Why this fits:** {reason}")
+            st.markdown("<div style='margin-top: 10px; font-weight: bold;'>5-Step Roadmap:</div>", unsafe_allow_html=True)
+            
+            # CSS Vertical Timeline
+            roadmap_html = '<div class="timeline">'
             for step_idx, step in enumerate(roadmap):
-                st.write(f"{step_idx + 1}. {step}")
+                if ":" in step:
+                    step_title, step_desc = step.split(":", 1)
+                    step_title = step_title.strip()
+                    step_desc = step_desc.strip()
+                else:
+                    step_title = f"Step {step_idx+1}"
+                    step_desc = step
                 
+                roadmap_html += f"""
+                <div class="timeline-item">
+                    <div class="timeline-badge">{step_idx+1}</div>
+                    <div class="timeline-content">
+                        <h4>{step_title}</h4>
+                        <p>{step_desc}</p>
+                    </div>
+                </div>
+                """
+            roadmap_html += '</div>'
+            st.markdown(roadmap_html, unsafe_allow_html=True)
+            
     st.subheader("⚠️ Skill Gaps to Address")
     skill_gaps = ai_result.get("skill_gaps", [])
     if skill_gaps:
-        cols = st.columns(len(skill_gaps))
-        for idx, gap in enumerate(skill_gaps):
-            with cols[idx]:
-                st.error(gap)
+        # Sleek Pill Tags
+        skill_gaps_html = '<div class="skill-badges-container">'
+        for gap in skill_gaps:
+            skill_gaps_html += f'<div class="custom-skill-badge">⚠️ {gap}</div>'
+        skill_gaps_html += '</div>'
+        st.markdown(skill_gaps_html, unsafe_allow_html=True)
     else:
         st.success("No significant skill gaps found!")
         
     st.subheader("📚 Recommended Courses")
     courses = ai_result.get("recommended_courses", [])
     if courses:
+        # Responsive CSS Grid
+        courses_html = '<div class="course-grid">'
         for course in courses:
             c_name = course.get("name", "Course Name")
             c_platform = course.get("platform", "Platform")
             c_url = course.get("url", "#")
-            st.markdown(f"• **{c_name}** ({c_platform}) — [Course Link]({c_url})")
+            
+            pf = c_platform.lower()
+            if "coursera" in pf:
+                badge_class = "badge-coursera"
+            elif "youtube" in pf:
+                badge_class = "badge-youtube"
+            elif "nptel" in pf:
+                badge_class = "badge-nptel"
+            else:
+                badge_class = "badge-default"
+                
+            courses_html += f"""
+            <div class="course-card">
+                <div>
+                    <span class="course-platform-badge {badge_class}">{c_platform}</span>
+                    <h3 class="course-title">{c_name}</h3>
+                </div>
+                <a href="{c_url}" target="_blank" class="course-link-btn">Explore Course ↗</a>
+            </div>
+            """
+        courses_html += '</div>'
+        st.markdown(courses_html, unsafe_allow_html=True)
     else:
         st.write("No recommended courses found.")
 
@@ -148,33 +480,40 @@ def display_ai_results(ai_result, student_name):
 if navigation == "🏠 Home":
     st.markdown("""
         <div class="app-title-container">
+            <div style="background-color: rgba(20, 184, 166, 0.15); display: inline-block; padding: 4px 12px; border-radius: 9999px; border: 1px solid rgba(20, 184, 166, 0.3); font-size: 0.8rem; text-transform: uppercase; font-weight: 700; color: #14B8A6; margin-bottom: 12px; letter-spacing: 0.05em;">AI-Powered Career Counselor</div>
             <h1>🎓 AI Career Path Advisor</h1>
-            <p>Smart guidance system for engineering students | Powered by Google Gemini AI</p>
+            <p>Smart guidance system for engineering students | CHARUSAT University</p>
         </div>
     """, unsafe_allow_html=True)
     
     stats = db_helper.get_stats()
+    render_metric_cards(stats)
     
-    col1, col2, col3, col4 = st.columns(4)
-    with col1:
-        st.metric("Total Analyzed", stats["total"])
-    with col2:
-        st.metric("Avg CGPA", stats["avg_cgpa"])
-    with col3:
-        st.metric("Most Popular Career", stats["top_career"])
-    with col4:
-        st.metric("Top Branch", stats["top_branch"])
-        
     st.markdown("---")
     st.subheader("🚀 What This System Does")
     
     c1, c2, c3 = st.columns(3)
     with c1:
-        st.info("🤖 **AI Career Analysis**\n\nGet highly personalized career roadmap recommendations, skill gap assessments, and online course links based on your academic profile.")
+        st.markdown("""
+        <div class="custom-card" style="min-height: 200px;">
+            <h3 style="color: #14B8A6; margin-top:0; font-family: 'Outfit', sans-serif;">🤖 AI Career Analysis</h3>
+            <p style="color: #94A3B8; font-size: 0.95rem; line-height: 1.5; margin: 0;">Get highly personalized career roadmap recommendations, skill gap assessments, and online course links based on your academic profile.</p>
+        </div>
+        """, unsafe_allow_html=True)
     with c2:
-        st.info("📄 **OCR Document Scan**\n\nUpload your academic marksheet or certificates and automatically parse the information for AI recommendations.")
+        st.markdown("""
+        <div class="custom-card" style="min-height: 200px;">
+            <h3 style="color: #06B6D4; margin-top:0; font-family: 'Outfit', sans-serif;">📄 OCR Document Scan</h3>
+            <p style="color: #94A3B8; font-size: 0.95rem; line-height: 1.5; margin: 0;">Upload your academic marksheet or certificates and automatically parse the information for AI recommendations.</p>
+        </div>
+        """, unsafe_allow_html=True)
     with c3:
-        st.info("📊 **Analytics Dashboard**\n\nExplore statistical profiles and aggregate trends of students, top branch counts, and in-demand skills in real time.")
+        st.markdown("""
+        <div class="custom-card" style="min-height: 200px;">
+            <h3 style="color: #6366F1; margin-top:0; font-family: 'Outfit', sans-serif;">📊 Analytics Dashboard</h3>
+            <p style="color: #94A3B8; font-size: 0.95rem; line-height: 1.5; margin: 0;">Explore statistical profiles and aggregate trends of students, top branch counts, and in-demand skills in real time.</p>
+        </div>
+        """, unsafe_allow_html=True)
         
     st.markdown("---")
     st.subheader("📋 Recent Analyses")
@@ -310,7 +649,7 @@ elif navigation == "📄 Upload Document (OCR)":
                             st.markdown("### 📌 Extracted Student Info")
                             c1, c2, c3 = st.columns(3)
                             c1.metric("Name", profile.get("name", "Unknown"))
-                            c2.metric("Branch", profile.get("branch", "Unknown"))
+                            c1.metric("Branch", profile.get("branch", "Unknown"))
                             c2.metric("CGPA", profile.get("cgpa", "Unknown"))
                             
                         # Format and save profile
@@ -428,12 +767,7 @@ elif navigation == "📊 Analytics Dashboard":
         st.stop()
         
     stats = db_helper.get_stats()
-    
-    c1, c2, c3, c4 = st.columns(4)
-    c1.metric("👥 Total Profiles", stats["total"])
-    c2.metric("📊 Avg CGPA", stats["avg_cgpa"])
-    c3.metric("🏆 Top Career", stats["top_career"])
-    c4.metric("🏫 Top Branch", stats["top_branch"])
+    render_metric_cards(stats)
     
     st.markdown("---")
     
@@ -485,7 +819,7 @@ elif navigation == "📊 Analytics Dashboard":
             career_counts_df,
             x="Career Path",
             y="Students Count",
-            color_discrete_sequence=["#0F766E"],
+            color_discrete_sequence=["#14B8A6"],
             labels={"Career Path": "Career Title", "Students Count": "Number of Students"}
         )
         fig1.update_layout(plot_bgcolor="rgba(0,0,0,0)", paper_bgcolor="rgba(0,0,0,0)")
@@ -510,7 +844,7 @@ elif navigation == "📊 Analytics Dashboard":
             skills_df,
             x="Skill",
             y="Frequency",
-            color_discrete_sequence=["#0284C7"]
+            color_discrete_sequence=["#06B6D4"]
         )
         fig3.update_layout(plot_bgcolor="rgba(0,0,0,0)", paper_bgcolor="rgba(0,0,0,0)")
         st.plotly_chart(fig3, use_container_width=True)
@@ -598,7 +932,7 @@ elif navigation == "📑 PDF Report":
                 pdf_bytes = pdf_helper.generate_pdf(profile, ai_result)
                 
                 st.download_button(
-                    label="⬇| Click to Download PDF",
+                    label="⬇️ Click to Download PDF",
                     data=pdf_bytes,
                     file_name=f"career_report_{profile['name'].replace(' ', '_')}.pdf",
                     mime="application/pdf",
